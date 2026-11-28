@@ -154,6 +154,26 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/dongzuopian/30100.html'>
+            饥饿游戏：收获日出            </a></li>
+                    <li><a href='/donghuapian/30095.html'>
+            名侦探柯南：高速公路的堕天使            </a></li>
+                    <li><a href='/donghuapian/29199.html'>
+            择日飞升            </a></li>
+                    <li><a href='/donghuapian/27821.html'>
+            光阴之外            </a></li>
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
+                    <li><a href='/juqingpian/30099.html'>
+            卡西莫多：巴黎灵魂            </a></li>
+                    <li><a href='/juqingpian/30098.html'>
+            逝去的孩子            </a></li>
+                    <li><a href='/jilupian/30097.html'>
+            泰森·富里：重量级拳王            </a></li>
+                    <li><a href='/juqingpian/30096.html'>
+            大女孩不哭            </a></li>
+                    <li><a href='/donghuapian/30094.html'>
+            童话继姐妹            </a></li>
                     <li><a href='/juqingpian/30090.html'>
             误杀瞒天记3            </a></li>
                     <li><a href='/xijupian/29485.html'>
@@ -174,28 +194,28 @@ document.getElementById(obj).style.display="none";
             最后的晚餐            </a></li>
                     <li><a href='/xijupian/30086.html'>
             你是电影            </a></li>
-                    <li><a href='/juqingpian/30085.html'>
-            黑牢城            </a></li>
-                    <li><a href='/juqingpian/30084.html'>
-            随机访客            </a></li>
-                    <li><a href='/donghuapian/18878.html'>
-            诛仙动画[第四季]            </a></li>
-                    <li><a href='/donghuapian/29236.html'>
-            东大高武学院            </a></li>
-                    <li><a href='/donghuapian/23320.html'>
-            逆天邪神[第二季]            </a></li>
-                    <li><a href='/zhanzhengpian/30082.html'>
-            蚊子杯：最后一役            </a></li>
-                    <li><a href='/kehuanpian/zzx.html'>
-            蜘蛛侠：崭新之日            </a></li>
-                    <li><a href='/dongzuopian/29052.html'>
-            公民义警            </a></li>
-                    <li><a href='/dongzuopian/30081.html'>
-            仰天一笑            </a></li>
-                    <li><a href='/dongzuopian/30080.html'>
-            尘缘2026            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30020.html'>
+            多喜一家人            </a></li>
+                    <li><a href='/dianshiju/guoju/30018.html'>
+            十万狂花入梦来            </a></li>
+                    <li><a href='/dianshiju/guoju/30089.html'>
+            风生水起            </a></li>
+                    <li><a href='/dianshiju/guoju/30083.html'>
+            不为人知的故事            </a></li>
+                    <li><a href='/dianshiju/guoju/30059.html'>
+            宝珠            </a></li>
+                    <li><a href='/dianshiju/oumeiju/26531.html'>
+            嗜血法医：杀魔复生 第二季            </a></li>
+                    <li><a href='/dianshiju/oumeiju/19727.html'>
+            塔尔萨之王[第四季]            </a></li>
+                    <li><a href='/dianshiju/oumeiju/22560.html'>
+            波西·杰克逊 第三季            </a></li>
+                    <li><a href='/dianshiju/guoju/30036.html'>
+            无声的回响            </a></li>
+                    <li><a href='/dianshiju/guoju/30034.html'>
+            两京十五日            </a></li>
                     <li><a href='/dianshiju/oumeiju/27180.html'>
             狩猎之妻[第1-2季全]            </a></li>
                     <li><a href='/dianshiju/oumeiju/29824.html'>
@@ -210,34 +230,30 @@ document.getElementById(obj).style.display="none";
             再婚皇后[全集]            </a></li>
                     <li><a href='/dianshiju/rihanju/29921.html'>
             暑假[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30089.html'>
-            风生水起            </a></li>
                     <li><a href='/dianshiju/guoju/30035.html'>
             重生密码[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30020.html'>
-            多喜一家人            </a></li>
-                    <li><a href='/dianshiju/guoju/30018.html'>
-            十万狂花入梦来            </a></li>
-                    <li><a href='/dianshiju/guoju/30083.html'>
-            不为人知的故事            </a></li>
-                    <li><a href='/dianshiju/guoju/30036.html'>
-            无声的回响            </a></li>
-                    <li><a href='/dianshiju/guoju/30034.html'>
-            两京十五日            </a></li>
-                    <li><a href='/dianshiju/guoju/30059.html'>
-            宝珠            </a></li>
                     <li><a href='/dianshiju/oumeiju/30070.html'>
             挖[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/24321.html'>
             上帝之城：斗争蔓延[第二季]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/24933.html'>
-            乔治和曼迪的头婚生活 第三季            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30073.html'>
-            女性炼狱[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/29763.html'>
-            赤裸裸的人们            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dongzuopian/30100.html'>
+            饥饿游戏：收获日出            </a></li>
+                    <li><a href='/donghuapian/30095.html'>
+            名侦探柯南：高速公路的堕天使            </a></li>
+                    <li><a href='/dianshiju/oumeiju/19727.html'>
+            塔尔萨之王[第四季]            </a></li>
+                    <li><a href='/dianshiju/guoju/30036.html'>
+            无声的回响            </a></li>
+                    <li><a href='/dianshiju/guoju/30034.html'>
+            两京十五日            </a></li>
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
+                    <li><a href='/juqingpian/30096.html'>
+            大女孩不哭            </a></li>
+                    <li><a href='/donghuapian/30094.html'>
+            童话继姐妹            </a></li>
                     <li><a href='/juqingpian/30090.html'>
             误杀瞒天记3            </a></li>
                     <li><a href='/xijupian/29485.html'>
@@ -246,10 +262,6 @@ document.getElementById(obj).style.display="none";
             街头霸王2026            </a></li>
                     <li><a href='/donghuapian/30093.html'>
             愚者之夜[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30036.html'>
-            无声的回响            </a></li>
-                    <li><a href='/dianshiju/guoju/30034.html'>
-            两京十五日            </a></li>
                     <li><a href='/xijupian/30086.html'>
             你是电影            </a></li>
                     <li><a href='/zhanzhengpian/30082.html'>
@@ -266,18 +278,6 @@ document.getElementById(obj).style.display="none";
             峡湾            </a></li>
                     <li><a href='/juqingpian/30076.html'>
             繁殖者            </a></li>
-                    <li><a href='/juqingpian/30075.html'>
-            社交清算            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30070.html'>
-            挖[全集]            </a></li>
-                    <li><a href='/jilupian/30074.html'>
-            蓝色星球 第三季全            </a></li>
-                    <li><a href='/dianshiju/rihanju/30037.html'>
-            我的有罪之人[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/19100.html'>
-            指环王：力量之戒[第三季全]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30069.html'>
-            银翼杀手2099[全集]            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,206 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30100.html" class="zoom" rel="bookmark" title="饥饿游戏：收获日出">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4811.jpg" alt="饥饿游戏：收获日出" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30100.html" rel="bookmark" title="饥饿游戏：收获日出">饥饿游戏：收获日出</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　饥饿游戏：收获日出◉　译　　名　饥饿游戏 前传 / 饥饿游戏前传：黎明反击(港) / 饥饿游戏：黎明收割(台)◉　年　　代　2026◉　产　　地　美国◉　类　　别　                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-29</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30100.html#respond" title="《饥饿游戏：收获日出》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/30095.html" class="zoom" rel="bookmark" title="名侦探柯南：高速公路的堕天使">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4862.jpg" alt="名侦探柯南：高速公路的堕天使" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/30095.html" rel="bookmark" title="名侦探柯南：高速公路的堕天使">名侦探柯南：高速公路的堕天使</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　名侦探柯南：高速公路的堕天使◉　译　　名　Detective Conan: Fallen Angel of the Highway / 劇場版名探偵コナン 29 / 劇場版名探偵コナン ハイウェイの堕                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/30095.html#respond" title="《名侦探柯南：高速公路的堕天使》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/oumeiju/19727.html" class="zoom" rel="bookmark" title="塔尔萨之王[第四季]">
+                            
+								<img src="https://www.haibao123.xyz/01/0723.jpg" alt="塔尔萨之王[第四季]" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/oumeiju/19727.html" rel="bookmark" title="塔尔萨之王[第四季]">塔尔萨之王[第四季]</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ ◎译　　名　塔尔萨之王/堪萨斯城黑帮/Kansas City◎片　　名　Tulsa King◎年　　代　2022◎产　　地　美国◎类　　别　剧情/犯罪◎语　　言　英语◎上映日期　2022-11-1                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/19727.html#respond" title="《塔尔萨之王[第四季]》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30036.html" class="zoom" rel="bookmark" title="无声的回响">
+                            
+								<img src="https://img.dytt-tupian.com/upload/vod/20261120-1/ca6b2200fbed9ff355ffdbb9877992ce.webp" alt="无声的回响" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30036.html" rel="bookmark" title="无声的回响">无声的回响</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎片　　名:　无声的回响◎译　　名:　Silent Echoes◎年　　代:　2026◎产　　地:　中国大陆◎类　　别:　剧情 / 犯罪◎语　　言:　汉语普通话◎上映日期:　2026-11-20(                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30036.html#respond" title="《无声的回响》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30034.html" class="zoom" rel="bookmark" title="两京十五日">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4648.jpg" alt="两京十五日" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30034.html" rel="bookmark" title="两京十五日">两京十五日</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎片　　名:　两京十五日◎译　　名:　River of No Return◎年　　代:　2026◎产　　地:　中国大陆◎类　　别:　剧情 / 古装◎语　　言:　汉语普通话◎上映日期:　2026-1                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30034.html#respond" title="《两京十五日》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
+                            
+								<img src="https://tu.66tutup.com:667/2025/1945.jpg" alt="凡人修仙传" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/13804.html" rel="bookmark" title="凡人修仙传">凡人修仙传</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+平凡少年韩立出生贫困，为了让家人过上更好的生活，自愿前去七玄门参加入门考核，最终被墨大夫收入门下。 墨大夫一开始对韩立悉心培养、传授医术，让韩立对他非常感激，但随着一同入                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/13804.html#respond" title="《凡人修仙传》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30096.html" class="zoom" rel="bookmark" title="大女孩不哭">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4838.jpg" alt="大女孩不哭" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30096.html" rel="bookmark" title="大女孩不哭">大女孩不哭</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ ◉　片　　名　大女孩不哭◉　年　　代　2026◉　产　　地　新西兰◉　类　　别　剧情◉　语　　言　英语◉　片　　长　100分钟◉　上映日期　2026-01-24(圣丹斯电影节)◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30096.html#respond" title="《大女孩不哭》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/30094.html" class="zoom" rel="bookmark" title="童话继姐妹">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4683.jpg" alt="童话继姐妹" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/30094.html" rel="bookmark" title="童话继姐妹">童话继姐妹</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　童话继姐妹 Steps (2026)◉　译　　名　童话继姊妹 / 继姐妹◉　年　　代　2026◉　产　　地　美国 / 澳大利亚 / 加拿大◉　类　　别　喜剧 / 动画 / 歌舞                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-28</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/30094.html#respond" title="《童话继姐妹》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/juqingpian/30090.html" class="zoom" rel="bookmark" title="误杀瞒天记3">
@@ -402,56 +602,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/donghuapian/30093.html#respond" title="《愚者之夜[全集]》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30036.html" class="zoom" rel="bookmark" title="无声的回响">
-                            
-								<img src="https://img.dytt-tupian.com/upload/vod/20261120-1/ca6b2200fbed9ff355ffdbb9877992ce.webp" alt="无声的回响" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30036.html" rel="bookmark" title="无声的回响">无声的回响</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎片　　名:　无声的回响◎译　　名:　Silent Echoes◎年　　代:　2026◎产　　地:　中国大陆◎类　　别:　剧情 / 犯罪◎语　　言:　汉语普通话◎上映日期:　2026-11-20(                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-27</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30036.html#respond" title="《无声的回响》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30034.html" class="zoom" rel="bookmark" title="两京十五日">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4648.jpg" alt="两京十五日" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30034.html" rel="bookmark" title="两京十五日">两京十五日</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎片　　名:　两京十五日◎译　　名:　River of No Return◎年　　代:　2026◎产　　地:　中国大陆◎类　　别:　剧情 / 古装◎语　　言:　汉语普通话◎上映日期:　2026-1                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-27</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30034.html#respond" title="《两京十五日》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
     		</li><li class="post box row fixed-hight">
@@ -602,156 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/aiqingpian/30079.html#respond" title="《编个丈夫》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/aiqingpian/" title="查看爱情片中的全部文章" rel="category tag">爱情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30077.html" class="zoom" rel="bookmark" title="峡湾">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4809.jpg" alt="峡湾" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30077.html" rel="bookmark" title="峡湾">峡湾</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎译　 　名　　峡湾 / 完美家庭风暴(台) / 谁偷走了我的孩子(港)◎片 　　名　　Fjord◎年　 　代　　2026◎产　 　地　　罗马尼亚 / 法国 / 挪威 / 丹麦 / 芬兰 / 瑞典                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30077.html#respond" title="《峡湾》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30076.html" class="zoom" rel="bookmark" title="繁殖者">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4796.jpg" alt="繁殖者" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30076.html" rel="bookmark" title="繁殖者">繁殖者</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎译　 　名　　繁殖者 / 育种师◎片 　　名　　Breeder◎年　 　代　　2026◎产　 　地　　美国◎类　 　别　　惊悚◎语　 　言　　英语◎上映 日期　　2026-06-06(翠贝                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30076.html#respond" title="《繁殖者》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30075.html" class="zoom" rel="bookmark" title="社交清算">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4795.jpg" alt="社交清算" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30075.html" rel="bookmark" title="社交清算">社交清算</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎译　 　名　　社交清算 / The Social Network 2 / The Social Network Part II / 社交网络2 / 社交网络续集 / 社交网络：清算时刻 / 社群清算(台)◎片 　　名　　The Soc                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30075.html#respond" title="《社交清算》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/30070.html" class="zoom" rel="bookmark" title="挖[全集]">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4798.jpg" alt="挖[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/30070.html" rel="bookmark" title="挖[全集]">挖[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　挖◉　译　　名　Excavations / 发掘◉　年　　代　2026◉　产　　地　美国◉　类　　别　喜剧 / 冒险◉　语　　言　英语◉　上映日期　2026-11-23(美国)                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30070.html#respond" title="《挖[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/jilupian/30074.html" class="zoom" rel="bookmark" title="蓝色星球 第三季全">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4746.jpg" alt="蓝色星球 第三季全" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/jilupian/30074.html" rel="bookmark" title="蓝色星球 第三季全">蓝色星球 第三季全</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　蓝色星球 第三季◉　译　　名　Blue Planet III◉　年　　代　2026◉　产　　地　英国◉　类　　别　纪录片◉　语　　言　英语◉　片　　长　60分钟◉　上                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/jilupian/30074.html#respond" title="《蓝色星球 第三季全》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/jilupian/" title="查看纪录片中的全部文章" rel="category tag">纪录片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/rihanju/30037.html" class="zoom" rel="bookmark" title="我的有罪之人[全集]">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4649.jpg" alt="我的有罪之人[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/rihanju/30037.html" rel="bookmark" title="我的有罪之人[全集]">我的有罪之人[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-◎片　　名:　我的有罪之人◎译　　名:　Love in Disguise / Why Don&amp;amp;#39;t You Know I&amp;amp;#39;m a Woman? / 为什么不知道我是女人? / 为什么不知道是女人? / 伪装恋爱 / 你怎                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/rihanju/30037.html#respond" title="《我的有罪之人[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/rihanju/" title="查看日韩剧中的全部文章" rel="category tag">日韩剧</a></span> 
     				</div>
                </div>
     		</li>
