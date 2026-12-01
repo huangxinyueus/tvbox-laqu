@@ -154,6 +154,12 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/30105.html'>
+            JOJO的奇妙冒险 飙马野郎            </a></li>
+                    <li><a href='/donghuapian/14764.html'>
+            吞噬星空            </a></li>
+                    <li><a href='/donghuapian/29270.html'>
+            一斩苍穹            </a></li>
                     <li><a href='/donghuapian/21958.html'>
             仙逆            </a></li>
                     <li><a href='/dongzuopian/30052.html'>
@@ -188,56 +194,54 @@ document.getElementById(obj).style.display="none";
             大女孩不哭            </a></li>
                     <li><a href='/donghuapian/30094.html'>
             童话继姐妹            </a></li>
-                    <li><a href='/juqingpian/30090.html'>
-            误杀瞒天记3            </a></li>
-                    <li><a href='/xijupian/29485.html'>
-            欢迎来龙餐馆            </a></li>
-                    <li><a href='/dongzuopian/29872.html'>
-            街头霸王2026            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/oumeiju/14143.html'>
+            万物生灵[第七季全]            </a></li>
+                    <li><a href='/dianshiju/oumeiju/28202.html'>
+            实习医生风云 第十一季            </a></li>
+                    <li><a href='/dianshiju/oumeiju/30108.html'>
+            越来越糟[全集]            </a></li>
+                    <li><a href='/dianshiju/oumeiju/30107.html'>
+            扯淡电影史[全集]            </a></li>
+                    <li><a href='/dianshiju/rihanju/30106.html'>
+            朝九晚六            </a></li>
+                    <li><a href='/dianshiju/oumeiju/17645.html'>
+            镀金时代[第四季]            </a></li>
+                    <li><a href='/dianshiju/oumeiju/24321.html'>
+            上帝之城：斗争蔓延[第二季]            </a></li>
+                    <li><a href='/dianshiju/rihanju/29922.html'>
+            不着边际的你            </a></li>
+                    <li><a href='/dianshiju/rihanju/29790.html'>
+            百日谎言[全集]            </a></li>
+                    <li><a href='/dianshiju/rihanju/29923.html'>
+            韩剧[谎言]            </a></li>
+                    <li><a href='/dianshiju/rihanju/30071.html'>
+            好搭档2            </a></li>
+                    <li><a href='/dianshiju/rihanju/30072.html'>
+            代考风暴            </a></li>
+                    <li><a href='/dianshiju/rihanju/29763.html'>
+            赤裸裸的人们            </a></li>
+                    <li><a href='/dianshiju/guoju/30104.html'>
+            古乐风华录            </a></li>
+                    <li><a href='/dianshiju/guoju/30018.html'>
+            十万狂花入梦来            </a></li>
+                    <li><a href='/dianshiju/guoju/30059.html'>
+            宝珠            </a></li>
+                    <li><a href='/dianshiju/guoju/30089.html'>
+            风生水起            </a></li>
+                    <li><a href='/dianshiju/guoju/30020.html'>
+            多喜一家人            </a></li>
                     <li><a href='/dianshiju/guoju/30034.html'>
             两京十五日[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30036.html'>
             无声的回响[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30020.html'>
-            多喜一家人            </a></li>
-                    <li><a href='/dianshiju/guoju/30104.html'>
-            古乐风华录            </a></li>
-                    <li><a href='/dianshiju/guoju/30089.html'>
-            风生水起            </a></li>
-                    <li><a href='/dianshiju/guoju/30059.html'>
-            宝珠            </a></li>
-                    <li><a href='/dianshiju/guoju/30018.html'>
-            十万狂花入梦来            </a></li>
-                    <li><a href='/dianshiju/guoju/30083.html'>
-            不为人知的故事            </a></li>
-                    <li><a href='/dianshiju/oumeiju/26531.html'>
-            嗜血法医：杀魔复生 第二季            </a></li>
-                    <li><a href='/dianshiju/oumeiju/19727.html'>
-            塔尔萨之王[第四季]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/22560.html'>
-            波西·杰克逊 第三季            </a></li>
-                    <li><a href='/dianshiju/oumeiju/27180.html'>
-            狩猎之妻[第1-2季全]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/29824.html'>
-            独家黑幕 第二季全            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30092.html'>
-            豪门劫案[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30091.html'>
-            急症最前线[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/29922.html'>
-            不着边际的你            </a></li>
-                    <li><a href='/dianshiju/rihanju/29979.html'>
-            再婚皇后[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/29921.html'>
-            暑假[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30035.html'>
-            重生密码[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30070.html'>
-            挖[全集]            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/oumeiju/30108.html'>
+            越来越糟[全集]            </a></li>
+                    <li><a href='/dianshiju/rihanju/29923.html'>
+            韩剧[谎言]            </a></li>
                     <li><a href='/dianshiju/guoju/30034.html'>
             两京十五日[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30036.html'>
@@ -274,10 +278,6 @@ document.getElementById(obj).style.display="none";
             仰天一笑            </a></li>
                     <li><a href='/dongzuopian/30080.html'>
             尘缘2026            </a></li>
-                    <li><a href='/aiqingpian/30079.html'>
-            编个丈夫            </a></li>
-                    <li><a href='/juqingpian/30077.html'>
-            峡湾            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,56 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/oumeiju/30108.html" class="zoom" rel="bookmark" title="越来越糟[全集]">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4882.jpg" alt="越来越糟[全集]" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/oumeiju/30108.html" rel="bookmark" title="越来越糟[全集]">越来越糟[全集]</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　越来越糟 It Gets Worse◉　译　　名　破产室友◉　年　　代　2026◉　产　　地　英国 / 加拿大◉　类　　别　喜剧◉　语　　言　英语◉　片　　长　24分                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-01</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30108.html#respond" title="《越来越糟[全集]》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/rihanju/29923.html" class="zoom" rel="bookmark" title="韩剧[谎言]">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4318.jpg" alt="韩剧[谎言]" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/rihanju/29923.html" rel="bookmark" title="韩剧[谎言]">韩剧[谎言]</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎中 文 名:　谎言◎译　　名:　Liar / The Perfect Lie / 说谎者 / 谁在撒谎(韩国版)◎年　　代:　2026◎产　　地:　韩国◎类　　别:　剧情 / 爱情 / 悬疑◎语　　言:　                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-11-30</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/rihanju/29923.html#respond" title="《韩剧[谎言]》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/rihanju/" title="查看日韩剧中的全部文章" rel="category tag">日韩剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/dianshiju/guoju/30034.html" class="zoom" rel="bookmark" title="两京十五日[全集]">
@@ -702,56 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/kehuanpian/zzx.html#respond" title="《蜘蛛侠：崭新之日》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/kehuanpian/" title="查看科幻片中的全部文章" rel="category tag">科幻片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30081.html" class="zoom" rel="bookmark" title="仰天一笑">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4810.jpg" alt="仰天一笑" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30081.html" rel="bookmark" title="仰天一笑">仰天一笑</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎片 　　名　　仰天一笑◎年　 　代　　2026◎产　 　地　　中国大陆◎类　 　别　　喜剧 / 动作 / 冒险◎语　 　言　　汉语普通话◎上映 日期　　2026-11-24(中国大陆                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30081.html#respond" title="《仰天一笑》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30080.html" class="zoom" rel="bookmark" title="尘缘2026">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4800.jpg" alt="尘缘2026" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30080.html" rel="bookmark" title="尘缘2026">尘缘2026</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎译　 　名　　尘缘之幽冥殇◎片 　　名　　尘缘◎年　 　代　　2026◎产　 　地　　中国大陆◎类　 　别　　喜剧 / 动作 / 奇幻◎语　 　言　　汉语普通话◎上映 日期                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-26</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30080.html#respond" title="《尘缘2026》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
     		</li>
