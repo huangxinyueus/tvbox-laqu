@@ -1,10 +1,10 @@
 {
-  "spider": "./lib/spider.jar;md5;fa149671d3bfb3a718b98c77f47cef45",
+  "spider": "./lib/spider.jar;md5;dfd864bebe16bc5a121ef1f008430bb2",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <修复夸父扫码>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -265,28 +265,17 @@
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0
+      "changeable": 1
     },
     {
-      "key": "奥特",
-      "name": "🏝奥特┃多线",
+      "key": "皮蛋",
+      "name": "🏝皮蛋┃多线",
       "type": 3,
-      "api": "csp_AueteGuard",
+      "api": "csp_PianDiGuard",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
-    },
-    {
-      "key": "新6V",
-      "name": "🧲新6V┃磁力",
-      "type": 3,
-      "api": "csp_SixVGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "./lib/ext_config.txt"
     },
     {
       "key": "AiDj",
@@ -302,6 +291,17 @@
       "quickSearch": 1,
       "searchable": 1,
       "changeable": 0
+    },
+    {
+      "key": "新6V",
+      "name": "🧲新6V┃磁力",
+      "type": 3,
+      "api": "csp_SixVGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "https://www.xb6v.com/"
     },
     {
       "key": "Dm84",
@@ -540,7 +540,7 @@
       "name": "📚儿童┃启蒙",
       "type": 3,
       "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "./lib/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
       "style": {
         "type": "rect",
         "ratio": 1.597
