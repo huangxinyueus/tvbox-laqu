@@ -1,10 +1,10 @@
 {
-  "spider": "./lib/spider.jar;md5;dfd864bebe16bc5a121ef1f008430bb2",
+  "spider": "./lib/spider.jar;md5;5016465ca87e33ac85c3d8468a44fcd5",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix瓜子>",
+      "name": "片单┃ <Fix AI>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -35,7 +35,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       }
@@ -301,7 +301,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "ext": "https://www.xb6v.com/"
+      "ext": "./lib/ext_config.txt"
     },
     {
       "key": "Dm84",
@@ -540,7 +540,7 @@
       "name": "📚儿童┃启蒙",
       "type": 3,
       "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+      "ext": "./lib/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
       "style": {
         "type": "rect",
         "ratio": 1.597

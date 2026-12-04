@@ -322,7 +322,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "url": "https://app.95112475.xyz",
+        "url": "./lib/app.95112475.xyz",
         "dataKey": "5a9w6x58dsq6z3a6",
         "dataIv": "5a9w6x58dsq6z3a6"
       }
@@ -805,7 +805,7 @@
       "name": "农民 • 影视",
       "type": 3,
       "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200"
+      "ext": "./lib/vip.wwgz.cn:5200"
     },
     {
       "key": "枫叶影视",
@@ -1018,7 +1018,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://www.xb6v.com"
+      "ext": "./lib/www.xb6v.com"
     },
     {
       "key": "美剧迷",
