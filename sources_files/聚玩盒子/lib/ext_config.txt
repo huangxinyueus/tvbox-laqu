@@ -154,6 +154,26 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/21959.html'>
+            大主宰年番            </a></li>
+                    <li><a href='/donghuapian/21328.html'>
+            沧元图 第三季            </a></li>
+                    <li><a href='/donghuapian/21341.html'>
+            斗罗大陆2：绝世唐门            </a></li>
+                    <li><a href='/dongzuopian/30137.html'>
+            侦战            </a></li>
+                    <li><a href='/dongzuopian/30120.html'>
+            丢失的圣诞礼物            </a></li>
+                    <li><a href='/dongzuopian/30136.html'>
+            OK老板娘2            </a></li>
+                    <li><a href='/dongzuopian/30135.html'>
+            绅士2025            </a></li>
+                    <li><a href='/kongbupian/30134.html'>
+            好莱坞地狱            </a></li>
+                    <li><a href='/kongbupian/30133.html'>
+            海怪侵袭            </a></li>
+                    <li><a href='/juqingpian/30132.html'>
+            牢笼之网            </a></li>
                     <li><a href='/donghuapian/18878.html'>
             诛仙动画[第四季]            </a></li>
                     <li><a href='/donghuapian/29236.html'>
@@ -174,38 +194,20 @@ document.getElementById(obj).style.display="none";
             舞向巅峰            </a></li>
                     <li><a href='/juqingpian/30124.html'>
             铁律破茧            </a></li>
-                    <li><a href='/juqingpian/30123.html'>
-            赢得你的天堂            </a></li>
-                    <li><a href='/juqingpian/30122.html'>
-            认识你            </a></li>
-                    <li><a href='/juqingpian/30121.html'>
-            LAST MAN -初恋-            </a></li>
-                    <li><a href='/dongzuopian/30120.html'>
-            丢失的圣诞礼物            </a></li>
-                    <li><a href='/aiqingpian/30119.html'>
-            重返心动圣诞            </a></li>
-                    <li><a href='/donghuapian/29600.html'>
-            灵境行者            </a></li>
-                    <li><a href='/aiqingpian/30115.html'>
-            幸福圣诞在迪士尼：愿望成真之旅            </a></li>
-                    <li><a href='/kongbupian/30114.html'>
-            埃德蒙·肯珀            </a></li>
-                    <li><a href='/juqingpian/30113.html'>
-            鲸口脱险            </a></li>
-                    <li><a href='/juqingpian/30112.html'>
-            每时每刻2026            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/dianshiju/guoju/30131.html'>
-            此刻的生活            </a></li>
                     <li><a href='/dianshiju/guoju/30089.html'>
-            风生水起            </a></li>
+            风生水起[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30083.html'>
             不为人知的故事            </a></li>
                     <li><a href='/dianshiju/guoju/30104.html'>
             古乐风华录            </a></li>
                     <li><a href='/dianshiju/guoju/30020.html'>
             多喜一家人            </a></li>
+                    <li><a href='/dianshiju/guoju/30018.html'>
+            十万狂花入梦来[全集]            </a></li>
+                    <li><a href='/dianshiju/guoju/30131.html'>
+            此刻的生活            </a></li>
                     <li><a href='/dianshiju/oumeiju/30118.html'>
             好老板[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/24218.html'>
@@ -222,8 +224,6 @@ document.getElementById(obj).style.display="none";
             甜豌豆[第1-2季全]            </a></li>
                     <li><a href='/dianshiju/oumeiju/30116.html'>
             核潜密令[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30018.html'>
-            十万狂花入梦来[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30059.html'>
             宝珠[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/14143.html'>
@@ -238,12 +238,16 @@ document.getElementById(obj).style.display="none";
             朝九晚六            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dongzuopian/30137.html'>
+            侦战            </a></li>
+                    <li><a href='/dongzuopian/30120.html'>
+            丢失的圣诞礼物            </a></li>
+                    <li><a href='/kongbupian/30134.html'>
+            好莱坞地狱            </a></li>
                     <li><a href='/donghuapian/30130.html'>
             去你的岛            </a></li>
                     <li><a href='/dongzuopian/30127.html'>
             蛇窝            </a></li>
-                    <li><a href='/dongzuopian/30120.html'>
-            丢失的圣诞礼物            </a></li>
                     <li><a href='/aiqingpian/30119.html'>
             重返心动圣诞            </a></li>
                     <li><a href='/dianshiju/oumeiju/30117.html'>
@@ -274,10 +278,6 @@ document.getElementById(obj).style.display="none";
             名侦探柯南：高速公路的堕天使            </a></li>
                     <li><a href='/dianshiju/oumeiju/19727.html'>
             塔尔萨之王[第四季]            </a></li>
-                    <li><a href='/donghuapian/13804.html'>
-            凡人修仙传            </a></li>
-                    <li><a href='/juqingpian/30096.html'>
-            大女孩不哭            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,81 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30137.html" class="zoom" rel="bookmark" title="侦战">
+                            
+								<img src="https://www.66tutup.com/2026/5007.jpg" alt="侦战" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30137.html" rel="bookmark" title="侦战">侦战</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ ◉　片　　名　侦战◉　译　　名　Mastermind◉　年　　代　2026◉　产　　地　中国香港 / 中国大陆◉　类　　别　剧情 / 动作 / 悬疑◉　语　　言　粤语 / 汉语普通话◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-04</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30137.html#respond" title="《侦战》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30120.html" class="zoom" rel="bookmark" title="丢失的圣诞礼物">
+                            
+								<img src="https://www.66tutup.com/2026/4940.jpg" alt="丢失的圣诞礼物" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30120.html" rel="bookmark" title="丢失的圣诞礼物">丢失的圣诞礼物</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　丢失的圣诞礼物 The Man With The Bag◉　年　　代　2026◉　产　　地　美国◉　类　　别　喜剧 / 动作◉　语　　言　英语◉　片　　长　113分钟◉　上映                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-04</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30120.html#respond" title="《丢失的圣诞礼物》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kongbupian/30134.html" class="zoom" rel="bookmark" title="好莱坞地狱">
+                            
+								<img src="https://www.66tutup.com/2026/4985.jpg" alt="好莱坞地狱" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kongbupian/30134.html" rel="bookmark" title="好莱坞地狱">好莱坞地狱</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　好莱坞地狱 Cutthroat ◉　译　　名　Hollywood Hells / 割喉片场◉　年　　代　2026◉　产　　地　美国◉　类　　别　惊悚 / 恐怖◉　语　　言　英语◉　                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-04</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kongbupian/30134.html#respond" title="《好莱坞地狱》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kongbupian/" title="查看恐怖片中的全部文章" rel="category tag">恐怖片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/donghuapian/30130.html" class="zoom" rel="bookmark" title="去你的岛">
@@ -351,31 +426,6 @@ document.getElementById(obj).style.display="none";
                         <span class="info_date info_ico">2026-12-04</span>
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dongzuopian/30127.html#respond" title="《蛇窝》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30120.html" class="zoom" rel="bookmark" title="丢失的圣诞礼物">
-                            
-								<img src="https://www.66tutup.com/2026/4940.jpg" alt="丢失的圣诞礼物" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30120.html" rel="bookmark" title="丢失的圣诞礼物">丢失的圣诞礼物</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　丢失的圣诞礼物 The Man With The Bag◉　年　　代　2026◉　产　　地　美国◉　类　　别　喜剧 / 动作◉　语　　言　英语◉　片　　长　113分钟◉　上映                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-03</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30120.html#respond" title="《丢失的圣诞礼物》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
@@ -702,56 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dongzuopian/30100.html#respond" title="《饥饿游戏：收获日出》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/donghuapian/30095.html" class="zoom" rel="bookmark" title="名侦探柯南：高速公路的堕天使">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4862.jpg" alt="名侦探柯南：高速公路的堕天使" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/donghuapian/30095.html" rel="bookmark" title="名侦探柯南：高速公路的堕天使">名侦探柯南：高速公路的堕天使</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　名侦探柯南：高速公路的堕天使◉　译　　名　Detective Conan: Fallen Angel of the Highway / 劇場版名探偵コナン 29 / 劇場版名探偵コナン ハイウェイの堕                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-28</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/donghuapian/30095.html#respond" title="《名侦探柯南：高速公路的堕天使》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/19727.html" class="zoom" rel="bookmark" title="塔尔萨之王[第四季]">
-                            
-								<img src="https://www.haibao123.xyz/01/0723.jpg" alt="塔尔萨之王[第四季]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/19727.html" rel="bookmark" title="塔尔萨之王[第四季]">塔尔萨之王[第四季]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
- ◎译　　名　塔尔萨之王/堪萨斯城黑帮/Kansas City◎片　　名　Tulsa King◎年　　代　2022◎产　　地　美国◎类　　别　剧情/犯罪◎语　　言　英语◎上映日期　2022-11-1                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-28</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/19727.html#respond" title="《塔尔萨之王[第四季]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
     				</div>
                </div>
     		</li>
