@@ -154,6 +154,8 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
                     <li><a href='/donghuapian/21959.html'>
             大主宰年番            </a></li>
                     <li><a href='/donghuapian/21328.html'>
@@ -192,8 +194,6 @@ document.getElementById(obj).style.display="none";
             琼和约翰            </a></li>
                     <li><a href='/jilupian/30125.html'>
             舞向巅峰            </a></li>
-                    <li><a href='/juqingpian/30124.html'>
-            铁律破茧            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30089.html'>
@@ -238,6 +238,8 @@ document.getElementById(obj).style.display="none";
             朝九晚六            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
                     <li><a href='/dongzuopian/30137.html'>
             侦战            </a></li>
                     <li><a href='/dongzuopian/30120.html'>
@@ -276,8 +278,6 @@ document.getElementById(obj).style.display="none";
             饥饿游戏：收获日出            </a></li>
                     <li><a href='/donghuapian/30095.html'>
             名侦探柯南：高速公路的堕天使            </a></li>
-                    <li><a href='/dianshiju/oumeiju/19727.html'>
-            塔尔萨之王[第四季]            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,31 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
+                            
+								<img src="https://tu.66tutup.com:667/2025/1945.jpg" alt="凡人修仙传" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/13804.html" rel="bookmark" title="凡人修仙传">凡人修仙传</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+平凡少年韩立出生贫困，为了让家人过上更好的生活，自愿前去七玄门参加入门考核，最终被墨大夫收入门下。 墨大夫一开始对韩立悉心培养、传授医术，让韩立对他非常感激，但随着一同入                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-05</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/13804.html#respond" title="《凡人修仙传》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/dongzuopian/30137.html" class="zoom" rel="bookmark" title="侦战">
@@ -726,31 +751,6 @@ document.getElementById(obj).style.display="none";
                         <span class="info_date info_ico">2026-11-29</span>
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dongzuopian/30052.html#respond" title="《泥面人》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30100.html" class="zoom" rel="bookmark" title="饥饿游戏：收获日出">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4811.jpg" alt="饥饿游戏：收获日出" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30100.html" rel="bookmark" title="饥饿游戏：收获日出">饥饿游戏：收获日出</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　饥饿游戏：收获日出◉　译　　名　饥饿游戏 前传 / 饥饿游戏前传：黎明反击(港) / 饥饿游戏：黎明收割(台)◉　年　　代　2026◉　产　　地　美国◉　类　　别　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-11-29</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30100.html#respond" title="《饥饿游戏：收获日出》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
