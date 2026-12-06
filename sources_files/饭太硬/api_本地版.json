@@ -1,10 +1,10 @@
 {
-  "spider": "./lib/spider.jar;md5;a9d8ba6bf7504911dd5f7ad01f4efad8",
+  "spider": "./lib/spider.jar;md5;95f26899d1e3329c032aff66d595eed2",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix AI>",
+      "name": "片单┃ <修复嘟嘟>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
