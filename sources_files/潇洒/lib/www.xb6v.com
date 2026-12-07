@@ -154,6 +154,10 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/17003.html'>
+            斗破苍穹 第5季全            </a></li>
+                    <li><a href='/donghuapian/20280.html'>
+            师兄啊师兄/我师兄实在太稳健了[全集]            </a></li>
                     <li><a href='/dongzuopian/30100.html'>
             饥饿游戏：收获日出            </a></li>
                     <li><a href='/donghuapian/27821.html'>
@@ -190,10 +194,6 @@ document.getElementById(obj).style.display="none";
             沧元图 第三季            </a></li>
                     <li><a href='/donghuapian/21341.html'>
             斗罗大陆2：绝世唐门            </a></li>
-                    <li><a href='/dongzuopian/30137.html'>
-            侦战            </a></li>
-                    <li><a href='/dongzuopian/30120.html'>
-            丢失的圣诞礼物            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30131.html'>
@@ -409,7 +409,7 @@ document.getElementById(obj).style.display="none";
                 	                    <div class="thumbnail">
                         <a href="/xijupian/30142.html" class="zoom" rel="bookmark" title="疯狂魔幻墨西哥">
                             
-								<img src="/e/data/tmp/titlepic/0f3df81ecf44e48042acca03dc2e3ea3.jpg" alt="疯狂魔幻墨西哥" />                                  
+								<img src="/e/data/tmp/titlepic/f81a451177d9c3b4f2d9ec7c937ea385.jpg" alt="疯狂魔幻墨西哥" />                                  
                         </a>
                     </div>
                     <div class="article">
@@ -759,7 +759,7 @@ document.getElementById(obj).style.display="none";
 		<div class="clear"></div>
 		</div>
 	</div>
-	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a>&nbsp;<a href="/index_6.html">6</a>&nbsp;<a href="/index_7.html">7</a><a href="/index_2.html" class="next">下一页</a><a href="/index_7.html" class="next">尾页</a></div></div>
+	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a>&nbsp;<a href="/index_6.html">6</a><a href="/index_2.html" class="next">下一页</a><a href="/index_6.html" class="next">尾页</a></div></div>
 <div class="clear"></div>
 
 
