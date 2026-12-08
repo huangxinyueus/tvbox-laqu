@@ -154,6 +154,16 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/14194.html'>
+            武动乾坤动画版[第七季]            </a></li>
+                    <li><a href='/donghuapian/30149.html'>
+            火旺            </a></li>
+                    <li><a href='/donghuapian/14764.html'>
+            吞噬星空            </a></li>
+                    <li><a href='/donghuapian/29270.html'>
+            一斩苍穹            </a></li>
+                    <li><a href='/donghuapian/21958.html'>
+            仙逆            </a></li>
                     <li><a href='/donghuapian/17003.html'>
             斗破苍穹 第5季全            </a></li>
                     <li><a href='/donghuapian/20280.html'>
@@ -184,26 +194,18 @@ document.getElementById(obj).style.display="none";
             你最后留下的歌            </a></li>
                     <li><a href='/aiqingpian/30139.html'>
             风雪同舟            </a></li>
-                    <li><a href='/aiqingpian/30138.html'>
-            爱情咖啡师            </a></li>
-                    <li><a href='/donghuapian/13804.html'>
-            凡人修仙传            </a></li>
-                    <li><a href='/donghuapian/21959.html'>
-            大主宰年番            </a></li>
-                    <li><a href='/donghuapian/21328.html'>
-            沧元图 第三季            </a></li>
-                    <li><a href='/donghuapian/21341.html'>
-            斗罗大陆2：绝世唐门            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30148.html'>
+            疾风劲草            </a></li>
                     <li><a href='/dianshiju/guoju/30131.html'>
             此刻的生活            </a></li>
-                    <li><a href='/dianshiju/guoju/30083.html'>
-            不为人知的故事            </a></li>
                     <li><a href='/dianshiju/guoju/30104.html'>
             古乐风华录            </a></li>
                     <li><a href='/dianshiju/guoju/30020.html'>
             多喜一家人            </a></li>
+                    <li><a href='/dianshiju/guoju/30083.html'>
+            不为人知的故事            </a></li>
                     <li><a href='/dianshiju/guoju/30089.html'>
             风生水起[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30018.html'>
@@ -234,10 +236,10 @@ document.getElementById(obj).style.display="none";
             越来越糟[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/30107.html'>
             扯淡电影史[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/30106.html'>
-            朝九晚六            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30148.html'>
+            疾风劲草            </a></li>
                     <li><a href='/dongzuopian/30100.html'>
             饥饿游戏：收获日出            </a></li>
                     <li><a href='/juqingpian/30145.html'>
@@ -272,8 +274,6 @@ document.getElementById(obj).style.display="none";
             七犬特攻·沙漠惊天            </a></li>
                     <li><a href='/dongzuopian/30110.html'>
             多萝西            </a></li>
-                    <li><a href='/dianshiju/guoju/30059.html'>
-            宝珠[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/30108.html'>
             越来越糟[全集]            </a></li>
                     <li><a href='/dianshiju/rihanju/29923.html'>
@@ -305,6 +305,31 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30148.html" class="zoom" rel="bookmark" title="疾风劲草">
+                            
+								<img src="https://www.66tutup.com/2026/5010.jpg" alt="疾风劲草" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30148.html" rel="bookmark" title="疾风劲草">疾风劲草</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　疾风劲草◉　译　　名　Clandestine Mission / 隐者无形◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 悬疑 / 犯罪◉　语　　言　汉语普                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-08</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30148.html#respond" title="《疾风劲草》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/dongzuopian/30100.html" class="zoom" rel="bookmark" title="饥饿游戏：收获日出">
@@ -409,7 +434,7 @@ document.getElementById(obj).style.display="none";
                 	                    <div class="thumbnail">
                         <a href="/xijupian/30142.html" class="zoom" rel="bookmark" title="疯狂魔幻墨西哥">
                             
-								<img src="/e/data/tmp/titlepic/f81a451177d9c3b4f2d9ec7c937ea385.jpg" alt="疯狂魔幻墨西哥" />                                  
+								<img src="/e/data/tmp/titlepic/0f3df81ecf44e48042acca03dc2e3ea3.jpg" alt="疯狂魔幻墨西哥" />                                  
                         </a>
                     </div>
                     <div class="article">
@@ -727,31 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dongzuopian/30110.html#respond" title="《多萝西》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30059.html" class="zoom" rel="bookmark" title="宝珠[全集]">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4747.jpg" alt="宝珠[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30059.html" rel="bookmark" title="宝珠[全集]">宝珠[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　宝珠◉　译　　名　宝珠之驯夫记◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　爱情 / 古装◉　语　　言　汉语普通话◉　片　　长　35分钟◉　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-01</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30059.html#respond" title="《宝珠[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
     		</li>
