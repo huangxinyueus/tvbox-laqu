@@ -154,6 +154,24 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/20991.html'>
+            遮天 动画版            </a></li>
+                    <li><a href='/donghuapian/15179.html'>
+            一念永恒 第四季            </a></li>
+                    <li><a href='/kongbupian/30156.html'>
+            夜行司机            </a></li>
+                    <li><a href='/juqingpian/30155.html'>
+            相信我，我是医生            </a></li>
+                    <li><a href='/juqingpian/30154.html'>
+            疯了！我女友是女性主义者            </a></li>
+                    <li><a href='/juqingpian/30153.html'>
+            猴神化身            </a></li>
+                    <li><a href='/juqingpian/30152.html'>
+            狼月惊魂            </a></li>
+                    <li><a href='/jilupian/30151.html'>
+            副司令马科斯：世界可以不一样            </a></li>
+                    <li><a href='/jilupian/30150.html'>
+            奥特曼起源            </a></li>
                     <li><a href='/donghuapian/14194.html'>
             武动乾坤动画版[第七季]            </a></li>
                     <li><a href='/donghuapian/30149.html'>
@@ -176,36 +194,18 @@ document.getElementById(obj).style.display="none";
             择日飞升            </a></li>
                     <li><a href='/donghuapian/24756.html'>
             牧神记            </a></li>
-                    <li><a href='/juqingpian/30147.html'>
-            临终祷文            </a></li>
-                    <li><a href='/juqingpian/30146.html'>
-            不久，就要永别了            </a></li>
-                    <li><a href='/juqingpian/30145.html'>
-            狗与我            </a></li>
-                    <li><a href='/juqingpian/30144.html'>
-            悲伤女孩            </a></li>
-                    <li><a href='/juqingpian/30143.html'>
-            我的妻子哭了            </a></li>
-                    <li><a href='/xijupian/30142.html'>
-            疯狂魔幻墨西哥            </a></li>
-                    <li><a href='/kongbupian/30141.html'>
-            深髓邪杀            </a></li>
-                    <li><a href='/aiqingpian/30140.html'>
-            你最后留下的歌            </a></li>
-                    <li><a href='/aiqingpian/30139.html'>
-            风雪同舟            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/dianshiju/guoju/30148.html'>
-            疾风劲草            </a></li>
+                    <li><a href='/dianshiju/guoju/30083.html'>
+            不为人知的故事[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30131.html'>
             此刻的生活            </a></li>
                     <li><a href='/dianshiju/guoju/30104.html'>
             古乐风华录            </a></li>
+                    <li><a href='/dianshiju/guoju/30148.html'>
+            疾风劲草            </a></li>
                     <li><a href='/dianshiju/guoju/30020.html'>
             多喜一家人            </a></li>
-                    <li><a href='/dianshiju/guoju/30083.html'>
-            不为人知的故事            </a></li>
                     <li><a href='/dianshiju/guoju/30089.html'>
             风生水起[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30018.html'>
@@ -240,6 +240,10 @@ document.getElementById(obj).style.display="none";
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30148.html'>
             疾风劲草            </a></li>
+                    <li><a href='/kongbupian/30156.html'>
+            夜行司机            </a></li>
+                    <li><a href='/juqingpian/30154.html'>
+            疯了！我女友是女性主义者            </a></li>
                     <li><a href='/dongzuopian/30100.html'>
             饥饿游戏：收获日出            </a></li>
                     <li><a href='/juqingpian/30145.html'>
@@ -274,10 +278,6 @@ document.getElementById(obj).style.display="none";
             七犬特攻·沙漠惊天            </a></li>
                     <li><a href='/dongzuopian/30110.html'>
             多萝西            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30108.html'>
-            越来越糟[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/29923.html'>
-            韩剧[谎言]            </a></li>
                   </ul>
       </div>
     </div>
@@ -327,6 +327,56 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/guoju/30148.html#respond" title="《疾风劲草》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kongbupian/30156.html" class="zoom" rel="bookmark" title="夜行司机">
+                            
+								<img src="https://www.66tutup.com/2026/4918.jpg" alt="夜行司机" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kongbupian/30156.html" rel="bookmark" title="夜行司机">夜行司机</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　夜行司机 The Night Driver◉　年　　代　2026◉　产　　地　美国◉　类　　别　恐怖◉　语　　言　英语◉　上映日期　2026(未定)◉　IMDb评分　8.1 / 10                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-08</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kongbupian/30156.html#respond" title="《夜行司机》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kongbupian/" title="查看恐怖片中的全部文章" rel="category tag">恐怖片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30154.html" class="zoom" rel="bookmark" title="疯了！我女友是女性主义者">
+                            
+								<img src="https://www.66tutup.com/2026/4987.jpg" alt="疯了！我女友是女性主义者" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30154.html" rel="bookmark" title="疯了！我女友是女性主义者">疯了！我女友是女性主义者</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　疯了！我女友是女性主义者◉　译　　名　My Crazy Feminist Girlfriend / 我的疯狂女权女友 / 我那疯狂的女权主义女友◉　年　　代　2026◉　产　　地　日本                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-08</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30154.html#respond" title="《疯了！我女友是女性主义者》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
     				</div>
                </div>
     		</li><li class="post box row fixed-hight">
@@ -434,7 +484,7 @@ document.getElementById(obj).style.display="none";
                 	                    <div class="thumbnail">
                         <a href="/xijupian/30142.html" class="zoom" rel="bookmark" title="疯狂魔幻墨西哥">
                             
-								<img src="/e/data/tmp/titlepic/0f3df81ecf44e48042acca03dc2e3ea3.jpg" alt="疯狂魔幻墨西哥" />                                  
+								<img src="/e/data/tmp/titlepic/9bb4de8fa209b48a9480596365005b07.jpg" alt="疯狂魔幻墨西哥" />                                  
                         </a>
                     </div>
                     <div class="article">
@@ -702,56 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/juqingpian/30113.html#respond" title="《鲸口脱险》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30111.html" class="zoom" rel="bookmark" title="七犬特攻·沙漠惊天">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4907.jpg" alt="七犬特攻·沙漠惊天" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30111.html" rel="bookmark" title="七犬特攻·沙漠惊天">七犬特攻·沙漠惊天</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　七犬特攻&amp;amp;middot;沙漠惊天◉　译　　名　The Seven Dogs / 七犬特攻 / 七犬特攻：沙漠惊天◉　年　　代　2026◉　产　　地　沙特阿拉伯 / 埃及◉　类　　别                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-02</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30111.html#respond" title="《七犬特攻·沙漠惊天》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30110.html" class="zoom" rel="bookmark" title="多萝西">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4903.jpg" alt="多萝西" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30110.html" rel="bookmark" title="多萝西">多萝西</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　多萝西◉　年　　代　2026◉　产　　地　印度◉　类　　别　剧情 / 动作 / 爱情◉　语　　言　泰米尔语 / 泰卢固语 / 印地语 / 卡纳达语 / 马拉雅拉姆语◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-02</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30110.html#respond" title="《多萝西》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
     		</li>
