@@ -154,6 +154,14 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/juqingpian/30157.html'>
+            想你了            </a></li>
+                    <li><a href='/dongzuopian/30052.html'>
+            泥面人            </a></li>
+                    <li><a href='/dongzuopian/30137.html'>
+            侦战            </a></li>
+                    <li><a href='/juqingpian/29870.html'>
+            空枪            </a></li>
                     <li><a href='/donghuapian/20991.html'>
             遮天 动画版            </a></li>
                     <li><a href='/donghuapian/15179.html'>
@@ -186,14 +194,6 @@ document.getElementById(obj).style.display="none";
             斗破苍穹 第5季全            </a></li>
                     <li><a href='/donghuapian/20280.html'>
             师兄啊师兄/我师兄实在太稳健了[全集]            </a></li>
-                    <li><a href='/dongzuopian/30100.html'>
-            饥饿游戏：收获日出            </a></li>
-                    <li><a href='/donghuapian/27821.html'>
-            光阴之外            </a></li>
-                    <li><a href='/donghuapian/29199.html'>
-            择日飞升            </a></li>
-                    <li><a href='/donghuapian/24756.html'>
-            牧神记            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30083.html'>
@@ -238,6 +238,12 @@ document.getElementById(obj).style.display="none";
             扯淡电影史[全集]            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/juqingpian/30157.html'>
+            想你了            </a></li>
+                    <li><a href='/dongzuopian/30052.html'>
+            泥面人            </a></li>
+                    <li><a href='/dongzuopian/30137.html'>
+            侦战            </a></li>
                     <li><a href='/dianshiju/guoju/30148.html'>
             疾风劲草            </a></li>
                     <li><a href='/kongbupian/30156.html'>
@@ -256,8 +262,6 @@ document.getElementById(obj).style.display="none";
             疯狂魔幻墨西哥            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
-                    <li><a href='/dongzuopian/30137.html'>
-            侦战            </a></li>
                     <li><a href='/dongzuopian/30120.html'>
             丢失的圣诞礼物            </a></li>
                     <li><a href='/kongbupian/30134.html'>
@@ -274,10 +278,6 @@ document.getElementById(obj).style.display="none";
             核潜密令[全集]            </a></li>
                     <li><a href='/juqingpian/30113.html'>
             鲸口脱险            </a></li>
-                    <li><a href='/dongzuopian/30111.html'>
-            七犬特攻·沙漠惊天            </a></li>
-                    <li><a href='/dongzuopian/30110.html'>
-            多萝西            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,81 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30157.html" class="zoom" rel="bookmark" title="想你了">
+                            
+								<img src="https://www.66tutup.com/2026/5029.jpg" alt="想你了" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30157.html" rel="bookmark" title="想你了">想你了</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　想你了◉　译　　名　A Part of Me / 已经开始想你(中国版) / 我的女朋友◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情◉　语　　言　汉语                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-10</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30157.html#respond" title="《想你了》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30052.html" class="zoom" rel="bookmark" title="泥面人">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4687.jpg" alt="泥面人" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30052.html" rel="bookmark" title="泥面人">泥面人</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　泥面人 Clayface (2026)◉　译　　名　泥脸◉　年　　代　2026◉　产　　地　美国◉　类　　别　动作 / 惊悚 / 奇幻◉　语　　言　英语◉　片　　长　107                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-10</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30052.html#respond" title="《泥面人》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30137.html" class="zoom" rel="bookmark" title="侦战">
+                            
+								<img src="https://www.66tutup.com/2026/5007.jpg" alt="侦战" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30137.html" rel="bookmark" title="侦战">侦战</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ ◉　片　　名　侦战◉　译　　名　Mastermind◉　年　　代　2026◉　产　　地　中国香港 / 中国大陆◉　类　　别　剧情 / 动作 / 悬疑◉　语　　言　粤语 / 汉语普通话◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-10</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30137.html#respond" title="《侦战》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/dianshiju/guoju/30148.html" class="zoom" rel="bookmark" title="疾风劲草">
@@ -484,7 +559,7 @@ document.getElementById(obj).style.display="none";
                 	                    <div class="thumbnail">
                         <a href="/xijupian/30142.html" class="zoom" rel="bookmark" title="疯狂魔幻墨西哥">
                             
-								<img src="/e/data/tmp/titlepic/9bb4de8fa209b48a9480596365005b07.jpg" alt="疯狂魔幻墨西哥" />                                  
+								<img src="/e/data/tmp/titlepic/5b0ccd61c337416668f020cee252a5c2.jpg" alt="疯狂魔幻墨西哥" />                                  
                         </a>
                     </div>
                     <div class="article">
@@ -527,31 +602,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/donghuapian/13804.html#respond" title="《凡人修仙传》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30137.html" class="zoom" rel="bookmark" title="侦战">
-                            
-								<img src="https://www.66tutup.com/2026/5007.jpg" alt="侦战" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30137.html" rel="bookmark" title="侦战">侦战</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
- ◉　片　　名　侦战◉　译　　名　Mastermind◉　年　　代　2026◉　产　　地　中国香港 / 中国大陆◉　类　　别　剧情 / 动作 / 悬疑◉　语　　言　粤语 / 汉语普通话◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-04</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30137.html#respond" title="《侦战》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
     		</li><li class="post box row fixed-hight">
@@ -702,56 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30117.html#respond" title="《甜豌豆[第1-2季全]》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/30116.html" class="zoom" rel="bookmark" title="核潜密令[全集]">
-                            
-								<img src="https://www.66tutup.com/2026/4916.jpg" alt="核潜密令[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/30116.html" rel="bookmark" title="核潜密令[全集]">核潜密令[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　核潜密令 Trinity◉　年　　代　2026◉　产　　地　美国 / 英国◉　类　　别　剧情 / 惊悚◉　语　　言　英语◉　片　　长　60分钟◉　上映日期　2026-12-                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-02</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30116.html#respond" title="《核潜密令[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30113.html" class="zoom" rel="bookmark" title="鲸口脱险">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4904.jpg" alt="鲸口脱险" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30113.html" rel="bookmark" title="鲸口脱险">鲸口脱险</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　鲸口脱险◉　译　　名　逃出鲸吞(台) / 鲸狱逃生(港) / 鲸落◉　年　　代　2026◉　产　　地　美国◉　类　　别　剧情 / 惊悚 / 冒险◉　语　　言　英语◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-02</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30113.html#respond" title="《鲸口脱险》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
     				</div>
                </div>
     		</li>
