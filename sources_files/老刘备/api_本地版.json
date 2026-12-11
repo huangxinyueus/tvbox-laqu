@@ -400,7 +400,7 @@
       "type": 3,
       "playerType": "2",
       "api": "csp_AppRZ",
-      "ext": "http://rzys.xyz/",
+      "ext": "./lib/ext_config.txt",
       "jar": "./libs/jar/Panda.jar"
     },
     {
@@ -857,7 +857,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/ext_config.txt"
+      "ext": "https://www.gsjtlxy.top/xgapp.php/v3/"
     },
     {
       "key": "骑骑影院",
@@ -868,7 +868,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/ext_config.txt"
+      "ext": "https://www.gsjtlxy.top/xgapp.php/v3/"
     },
     {
       "key": "圣城影视",
