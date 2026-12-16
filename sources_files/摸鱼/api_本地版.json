@@ -257,7 +257,7 @@
       "filterable": 1,
       "changeable": 1,
       "ext": {
-        "site": "https://kanju.ai",
+        "site": "./lib/kanju.ai",
         "playname": "ly"
       }
     },
