@@ -154,6 +154,22 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/ZongYi/30201.html'>
+            B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集            </a></li>
+                    <li><a href='/juqingpian/30199.html'>
+            纸老虎            </a></li>
+                    <li><a href='/juqingpian/30198.html'>
+            我演洛奇            </a></li>
+                    <li><a href='/dongzuopian/29599.html'>
+            奥德赛 诺兰版            </a></li>
+                    <li><a href='/kongbupian/29649.html'>
+            生化危机：爆发夜            </a></li>
+                    <li><a href='/xijupian/29060.html'>
+            惊声尖笑6            </a></li>
+                    <li><a href='/donghuapian/20991.html'>
+            遮天 动画版            </a></li>
+                    <li><a href='/donghuapian/15179.html'>
+            一念永恒 第四季            </a></li>
                     <li><a href='/donghuapian/30197.html'>
             疍家风云            </a></li>
                     <li><a href='/xijupian/30196.html'>
@@ -178,30 +194,24 @@ document.getElementById(obj).style.display="none";
             以他人之名            </a></li>
                     <li><a href='/juqingpian/30187.html'>
             我家有个孙悟空            </a></li>
-                    <li><a href='/xijupian/30186.html'>
-            超级倒霉日            </a></li>
-                    <li><a href='/kongbupian/30185.html'>
-            床下有人4            </a></li>
-                    <li><a href='/donghuapian/21958.html'>
-            仙逆            </a></li>
-                    <li><a href='/donghuapian/24756.html'>
-            牧神记            </a></li>
-                    <li><a href='/xijupian/30184.html'>
-            周媛黑白颠尤物之门性商课程            </a></li>
-                    <li><a href='/donghuapian/21575.html'>
-            镇魂街 第五季            </a></li>
-                    <li><a href='/donghuapian/13804.html'>
-            凡人修仙传            </a></li>
-                    <li><a href='/donghuapian/30149.html'>
-            火旺            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30200.html'>
+            燕双鹰6季全            </a></li>
+                    <li><a href='/dianshiju/guoju/30131.html'>
+            此刻的生活[全集]            </a></li>
+                    <li><a href='/dianshiju/rihanju/30160.html'>
+            第二个信号            </a></li>
+                    <li><a href='/dianshiju/guoju/30158.html'>
+            云初令            </a></li>
+                    <li><a href='/dianshiju/guoju/30104.html'>
+            古乐风华录            </a></li>
+                    <li><a href='/dianshiju/guoju/30183.html'>
+            火场追凶            </a></li>
                     <li><a href='/dianshiju/oumeiju/17645.html'>
             镀金时代[第四季]            </a></li>
                     <li><a href='/dianshiju/oumeiju/24321.html'>
             上帝之城：斗争蔓延[第二季全]            </a></li>
-                    <li><a href='/dianshiju/rihanju/30160.html'>
-            第二个信号            </a></li>
                     <li><a href='/dianshiju/rihanju/30192.html'>
             天赋            </a></li>
                     <li><a href='/dianshiju/rihanju/29922.html'>
@@ -214,14 +224,6 @@ document.getElementById(obj).style.display="none";
             好搭档2            </a></li>
                     <li><a href='/dianshiju/guoju/30163.html'>
             有爱我们床上谈            </a></li>
-                    <li><a href='/dianshiju/guoju/30131.html'>
-            此刻的生活            </a></li>
-                    <li><a href='/dianshiju/guoju/30104.html'>
-            古乐风华录            </a></li>
-                    <li><a href='/dianshiju/guoju/30158.html'>
-            云初令            </a></li>
-                    <li><a href='/dianshiju/guoju/30183.html'>
-            火场追凶            </a></li>
                     <li><a href='/dianshiju/guoju/30148.html'>
             疾风劲草[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/30181.html'>
@@ -234,18 +236,32 @@ document.getElementById(obj).style.display="none";
             头条背后：琼贝妮·拉姆齐谋杀案[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/30177.html'>
             十二月风起时[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30176.html'>
-            叛侣同行：爱欲轮廓[全集]            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/donghuapian/30197.html'>
-            疍家风云            </a></li>
+                    <li><a href='/ZongYi/30201.html'>
+            B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集            </a></li>
+                    <li><a href='/dianshiju/guoju/30200.html'>
+            燕双鹰6季全            </a></li>
+                    <li><a href='/dianshiju/guoju/30131.html'>
+            此刻的生活[全集]            </a></li>
                     <li><a href='/dianshiju/rihanju/30160.html'>
             第二个信号            </a></li>
-                    <li><a href='/dianshiju/guoju/30163.html'>
-            有爱我们床上谈            </a></li>
+                    <li><a href='/juqingpian/30199.html'>
+            纸老虎            </a></li>
+                    <li><a href='/juqingpian/30198.html'>
+            我演洛奇            </a></li>
+                    <li><a href='/dongzuopian/29599.html'>
+            奥德赛 诺兰版            </a></li>
+                    <li><a href='/kongbupian/29649.html'>
+            生化危机：爆发夜            </a></li>
+                    <li><a href='/xijupian/29060.html'>
+            惊声尖笑6            </a></li>
                     <li><a href='/dianshiju/guoju/30158.html'>
             云初令            </a></li>
+                    <li><a href='/donghuapian/30197.html'>
+            疍家风云            </a></li>
+                    <li><a href='/dianshiju/guoju/30163.html'>
+            有爱我们床上谈            </a></li>
                     <li><a href='/dongzuopian/30191.html'>
             盛唐无邪            </a></li>
                     <li><a href='/dongzuopian/30190.html'>
@@ -262,22 +278,6 @@ document.getElementById(obj).style.display="none";
             周媛黑白颠尤物之门性商课程            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
-                    <li><a href='/dianshiju/guoju/30148.html'>
-            疾风劲草[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30181.html'>
-            午夜规则[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30177.html'>
-            十二月风起时[全集]            </a></li>
-                    <li><a href='/dianshiju/oumeiju/30173.html'>
-            铁窗风暴[全集]            </a></li>
-                    <li><a href='/dongzuopian/30171.html'>
-            干一票大的            </a></li>
-                    <li><a href='/donghuapian/30170.html'>
-            荒野丛林            </a></li>
-                    <li><a href='/xijupian/30159.html'>
-            什么意思夫妇            </a></li>
-                    <li><a href='/kehuanpian/30168.html'>
-            克拉拉与太阳            </a></li>
                   </ul>
       </div>
     </div>
@@ -307,6 +307,256 @@ document.getElementById(obj).style.display="none";
 							<li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
+                        <a href="/ZongYi/30201.html" class="zoom" rel="bookmark" title="B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集">
+                            
+								<img src="https://www.66tutup.com/2026/5153.jpg" alt="B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/ZongYi/30201.html" rel="bookmark" title="B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集">B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集【下载地址】B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp; 迅雷云盘链接：https://pan.xunlei.com/s/VP8uPzt                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/ZongYi/30201.html#respond" title="《B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/ZongYi/" title="查看综艺中的全部文章" rel="category tag">综艺</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30200.html" class="zoom" rel="bookmark" title="燕双鹰6季全">
+                            
+								<img src="https://img.dytt-tupian.com/upload/vod/20250726-1/285be8458625f4f7c695b4bf0d146203.jpg" alt="燕双鹰6季全" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30200.html" rel="bookmark" title="燕双鹰6季全">燕双鹰6季全</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;燕双鹰6季全 《燕双鹰》系列电视剧一共六部，第一部《英雄》(2001年)，第二部《猎鹰1949》(2009年)，第三部《飞虎神鹰》(2012年)，第四部《孤岛飞鹰(孤岛猎鹰)》(2012年)，第五部《                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30200.html#respond" title="《燕双鹰6季全》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30131.html" class="zoom" rel="bookmark" title="此刻的生活[全集]">
+                            
+								<img src="https://www.66tutup.com/2026/5009.jpg" alt="此刻的生活[全集]" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30131.html" rel="bookmark" title="此刻的生活[全集]">此刻的生活[全集]</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+◉　片　　名　此刻的生活◉　译　　名　Live in This Moment / 不理想的妻子◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情◉　语　　言　汉语普通话◉　片                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30131.html#respond" title="《此刻的生活[全集]》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/rihanju/30160.html" class="zoom" rel="bookmark" title="第二个信号">
+                            
+								<img src="https://www.66tutup.com/2026/5045.jpg" alt="第二个信号" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/rihanju/30160.html" rel="bookmark" title="第二个信号">第二个信号</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　第二个信号◉　译　　名　Second Signal / Signal Part2 / 信号 第二季 / 信号2 / 第二次信号 / 시그널 시즌 2◉　年　　代　2026◉　产　　地　韩国◉　                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/rihanju/30160.html#respond" title="《第二个信号》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/rihanju/" title="查看日韩剧中的全部文章" rel="category tag">日韩剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30199.html" class="zoom" rel="bookmark" title="纸老虎">
+                            
+								<img src="https://www.66tutup.com/2026/5143.jpg" alt="纸老虎" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30199.html" rel="bookmark" title="纸老虎">纸老虎</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　纸老虎 Paper Tiger◉　年　　代　2026◉　产　　地　法国 / 美国 / 波兰 / 意大利◉　类　　别　剧情 / 惊悚 / 犯罪◉　语　　言　英语◉　片　　长　115                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30199.html#respond" title="《纸老虎》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30198.html" class="zoom" rel="bookmark" title="我演洛奇">
+                            
+								<img src="https://www.66tutup.com/2026/5144.jpg" alt="我演洛奇" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30198.html" rel="bookmark" title="我演洛奇">我演洛奇</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　我演洛奇 I Play Rocky◉　译　　名　我就是洛基(台) / 我造洛奇(港)◉　年　　代　2026◉　产　　地　美国◉　类　　别　剧情 / 传记◉　语　　言　英语                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30198.html#respond" title="《我演洛奇》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/29599.html" class="zoom" rel="bookmark" title="奥德赛 诺兰版">
+                            
+								<img src="https://tu.66tutup.com:667/2026/2996.jpg" alt="奥德赛 诺兰版" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/29599.html" rel="bookmark" title="奥德赛 诺兰版">奥德赛 诺兰版</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎片　　名:　The Odyssey◎中 文 名:　奥德赛◎年　　代:　2026◎产　　地:　美国 / 加拿大 / 冰岛 / 新西兰 / 摩洛哥 / 英国◎类　　别:　动作 / 历史 / 奇幻 / 冒险◎                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/29599.html#respond" title="《奥德赛 诺兰版》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kongbupian/29649.html" class="zoom" rel="bookmark" title="生化危机：爆发夜">
+                            
+								<img src="https://tu.66tutup.com:667/2026/4358.jpg" alt="生化危机：爆发夜" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kongbupian/29649.html" rel="bookmark" title="生化危机：爆发夜">生化危机：爆发夜</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎片　　名:　Resident Evil◎中 文 名:　生化危机：爆发夜◎译　　名:　Resident Evil 0 / Resident Evil: The Umbrella Chronicles&amp;amp;lrm; / 恶灵古堡：爆发夜(台) / 生化危                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kongbupian/29649.html#respond" title="《生化危机：爆发夜》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kongbupian/" title="查看恐怖片中的全部文章" rel="category tag">恐怖片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/xijupian/29060.html" class="zoom" rel="bookmark" title="惊声尖笑6">
+                            
+								<img src="https://tu.66tutup.com:667/2026/1738.jpg" alt="惊声尖笑6" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/xijupian/29060.html" rel="bookmark" title="惊声尖笑6">惊声尖笑6</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+◎片　　名:　Scary Movie◎中 文 名:　惊声尖笑6◎译　　名:　Scary Movie 6&amp;amp;lrm; / Scary Movie Reboot / 恐怖电影6 / 惊声尖笑(台) / 惊声尖笑重启版 / 搞乜鬼夺命杂作6                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-16</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/xijupian/29060.html#respond" title="《惊声尖笑6》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/xijupian/" title="查看喜剧片中的全部文章" rel="category tag">喜剧片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30158.html" class="zoom" rel="bookmark" title="云初令">
+                            
+								<img src="https://img.dytt-tupian.com/upload/vod/20261209-1/528c9beda261c109b1a07a80a79ed084.webp" alt="云初令" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30158.html" rel="bookmark" title="云初令">云初令</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　云初令◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　古装◉　语　　言　汉语普通话◉　片　　长　45分钟◉　上映日期　2026-12-09(中国大陆)◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-15</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30158.html#respond" title="《云初令》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
                         <a href="/donghuapian/30197.html" class="zoom" rel="bookmark" title="疍家风云">
                             
 								<img src="https://www.66tutup.com/2026/5107.jpg" alt="疍家风云" />                                  
@@ -332,31 +582,6 @@ document.getElementById(obj).style.display="none";
     		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
-                        <a href="/dianshiju/rihanju/30160.html" class="zoom" rel="bookmark" title="第二个信号">
-                            
-								<img src="https://www.66tutup.com/2026/5045.jpg" alt="第二个信号" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/rihanju/30160.html" rel="bookmark" title="第二个信号">第二个信号</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　第二个信号◉　译　　名　Second Signal / Signal Part2 / 信号 第二季 / 信号2 / 第二次信号 / 시그널 시즌 2◉　年　　代　2026◉　产　　地　韩国◉　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-15</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/rihanju/30160.html#respond" title="《第二个信号》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/rihanju/" title="查看日韩剧中的全部文章" rel="category tag">日韩剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
                         <a href="/dianshiju/guoju/30163.html" class="zoom" rel="bookmark" title="有爱我们床上谈">
                             
 								<img src="https://www.66tutup.com/2026/5019.jpg" alt="有爱我们床上谈" />                                  
@@ -376,31 +601,6 @@ document.getElementById(obj).style.display="none";
                         <span class="info_date info_ico">2026-12-15</span>
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/guoju/30163.html#respond" title="《有爱我们床上谈》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30158.html" class="zoom" rel="bookmark" title="云初令">
-                            
-								<img src="https://img.dytt-tupian.com/upload/vod/20261209-1/528c9beda261c109b1a07a80a79ed084.webp" alt="云初令" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30158.html" rel="bookmark" title="云初令">云初令</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　云初令◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　古装◉　语　　言　汉语普通话◉　片　　长　45分钟◉　上映日期　2026-12-09(中国大陆)◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-14</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30158.html#respond" title="《云初令》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
@@ -554,212 +754,12 @@ document.getElementById(obj).style.display="none";
                         <span class="info_category info_ico"><a href="/kongbupian/" title="查看恐怖片中的全部文章" rel="category tag">恐怖片</a></span> 
     				</div>
                </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/xijupian/30184.html" class="zoom" rel="bookmark" title="周媛黑白颠尤物之门性商课程">
-                            
-								<img src="https://www.66tutup.com/2026/5087.jpg" alt="周媛黑白颠尤物之门性商课程" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/xijupian/30184.html" rel="bookmark" title="周媛黑白颠尤物之门性商课程">周媛黑白颠尤物之门性商课程</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
- 周媛黑白颠尤物之门性商课程内详【下载地址】夸克云盘链接：https://pan.quark.cn/s/4c6de8243330                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-13</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/xijupian/30184.html#respond" title="《周媛黑白颠尤物之门性商课程》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/xijupian/" title="查看喜剧片中的全部文章" rel="category tag">喜剧片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
-                            
-								<img src="https://tu.66tutup.com:667/2025/1945.jpg" alt="凡人修仙传" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/donghuapian/13804.html" rel="bookmark" title="凡人修仙传">凡人修仙传</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-平凡少年韩立出生贫困，为了让家人过上更好的生活，自愿前去七玄门参加入门考核，最终被墨大夫收入门下。 墨大夫一开始对韩立悉心培养、传授医术，让韩立对他非常感激，但随着一同入                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/donghuapian/13804.html#respond" title="《凡人修仙传》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30148.html" class="zoom" rel="bookmark" title="疾风劲草[全集]">
-                            
-								<img src="https://www.66tutup.com/2026/5010.jpg" alt="疾风劲草[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30148.html" rel="bookmark" title="疾风劲草[全集]">疾风劲草[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　疾风劲草◉　译　　名　Clandestine Mission / 隐者无形◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 悬疑 / 犯罪◉　语　　言　汉语普                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30148.html#respond" title="《疾风劲草[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/30181.html" class="zoom" rel="bookmark" title="午夜规则[全集]">
-                            
-								<img src="https://www.66tutup.com/2026/5055.jpg" alt="午夜规则[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/30181.html" rel="bookmark" title="午夜规则[全集]">午夜规则[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
- ◉　片　　名　午夜规则◉　译　　名　午夜后的规则 / 午夜法则 / 午夜的规则◉　年　　代　2026◉　产　　地　泰国◉　类　　别　剧情 / 恐怖◉　语　　言　泰语◉　片　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30181.html#respond" title="《午夜规则[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/30177.html" class="zoom" rel="bookmark" title="十二月风起时[全集]">
-                            
-								<img src="https://www.66tutup.com/2026/5054.jpg" alt="十二月风起时[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/30177.html" rel="bookmark" title="十二月风起时[全集]">十二月风起时[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　十二月风起时 En diciembre llegaban las brisas◉　译　　名　December Breeze / The Winds Blow in December◉　年　　代　2026◉　产　　地　哥伦比亚                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30177.html#respond" title="《十二月风起时[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/oumeiju/30173.html" class="zoom" rel="bookmark" title="铁窗风暴[全集]">
-                            
-								<img src="https://www.66tutup.com/2026/5056.jpg" alt="铁窗风暴[全集]" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/oumeiju/30173.html" rel="bookmark" title="铁窗风暴[全集]">铁窗风暴[全集]</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　铁窗风暴 Bunt◉　译　　名　The Riot◉　年　　代　2026◉　产　　地　波兰◉　类　　别　剧情 / 惊悚◉　语　　言　波兰语◉　片　　长　54分钟◉　上映                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30173.html#respond" title="《铁窗风暴[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30171.html" class="zoom" rel="bookmark" title="干一票大的">
-                            
-								<img src="https://www.66tutup.com/2026/5068.jpg" alt="干一票大的" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30171.html" rel="bookmark" title="干一票大的">干一票大的</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　干一票大的 How to Rob a Bank◉　译　　名　如何抢银行 / 带你抢银行 / 打劫银行是咁的(港) / 抢银行先修班(台)◉　年　　代　2026◉　产　　地　美国◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30171.html#respond" title="《干一票大的》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/donghuapian/30170.html" class="zoom" rel="bookmark" title="荒野丛林">
-                            
-								<img src="https://www.66tutup.com/2026/5051.jpg" alt="荒野丛林" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/donghuapian/30170.html" rel="bookmark" title="荒野丛林">荒野丛林</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　荒野丛林 Wildwood◉　译　　名　怀尔德伍德◉　年　　代　2026◉　产　　地　美国◉　类　　别　动作 / 动画 / 家庭◉　语　　言　英语◉　片　　长　132                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-12</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/donghuapian/30170.html#respond" title="《荒野丛林》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
     		</li>
 	    	</ul>
 		<div class="clear"></div>
 		</div>
 	</div>
-	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a>&nbsp;<a href="/index_6.html">6</a><a href="/index_2.html" class="next">下一页</a><a href="/index_6.html" class="next">尾页</a></div></div>
+	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a>&nbsp;<a href="/index_6.html">6</a>&nbsp;<a href="/index_7.html">7</a><a href="/index_2.html" class="next">下一页</a><a href="/index_7.html" class="next">尾页</a></div></div>
 <div class="clear"></div>
 
 
