@@ -400,7 +400,7 @@
       "type": 3,
       "playerType": "2",
       "api": "csp_AppRZ",
-      "ext": "http://rzys.xyz/",
+      "ext": "./lib/ext_config.txt",
       "jar": "./libs/jar/Panda.jar"
     },
     {
