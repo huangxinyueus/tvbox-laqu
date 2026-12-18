@@ -196,6 +196,12 @@ document.getElementById(obj).style.display="none";
             克隆惊梦            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30223.html'>
+            经典国剧4K合集            </a></li>
+                    <li><a href='/dianshiju/oumeiju/30222.html'>
+            小谢尔顿 全集            </a></li>
+                    <li><a href='/dianshiju/oumeiju/30221.html'>
+            废柴联盟 全集            </a></li>
                     <li><a href='/dianshiju/oumeiju/30220.html'>
             好汉两个半[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30215.html'>
@@ -230,12 +236,6 @@ document.getElementById(obj).style.display="none";
             天赋            </a></li>
                     <li><a href='/dianshiju/rihanju/29922.html'>
             不着边际的你[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/30072.html'>
-            代考风暴            </a></li>
-                    <li><a href='/dianshiju/rihanju/30161.html'>
-            神之珠            </a></li>
-                    <li><a href='/dianshiju/rihanju/30071.html'>
-            好搭档2            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/juqingpian/30218.html'>
