@@ -154,6 +154,18 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/juqingpian/30230.html'>
+            枕边秘密            </a></li>
+                    <li><a href='/juqingpian/30229.html'>
+            当日受害者            </a></li>
+                    <li><a href='/juqingpian/30228.html'>
+            狂人日记            </a></li>
+                    <li><a href='/juqingpian/30227.html'>
+            不如去死            </a></li>
+                    <li><a href='/jilupian/30226.html'>
+            第十四修正案            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
                     <li><a href='/donghuapian/18878.html'>
             诛仙动画[第四季全]            </a></li>
                     <li><a href='/donghuapian/30149.html'>
@@ -182,18 +194,6 @@ document.getElementById(obj).style.display="none";
             功夫2026            </a></li>
                     <li><a href='/donghuapian/23320.html'>
             逆天邪神[第二季]            </a></li>
-                    <li><a href='/donghuapian/21608.html'>
-            第一序列[第二季]            </a></li>
-                    <li><a href='/donghuapian/29236.html'>
-            东大高武学院            </a></li>
-                    <li><a href='/jilupian/30212.html'>
-            附带伤亡            </a></li>
-                    <li><a href='/juqingpian/30211.html'>
-            好时            </a></li>
-                    <li><a href='/dongzuopian/30210.html'>
-            冻土追击            </a></li>
-                    <li><a href='/dongzuopian/30209.html'>
-            鼓手男孩            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30104.html'>
@@ -238,6 +238,12 @@ document.getElementById(obj).style.display="none";
             云初令[全集]            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/juqingpian/30230.html'>
+            枕边秘密            </a></li>
+                    <li><a href='/juqingpian/30228.html'>
+            狂人日记            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
                     <li><a href='/dianshiju/guoju/30104.html'>
             古乐风华录[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30208.html'>
@@ -256,28 +262,22 @@ document.getElementById(obj).style.display="none";
             蜘蛛侠：崭新之日            </a></li>
                     <li><a href='/juqingpian/30218.html'>
             纽约最后的扒手            </a></li>
-                    <li><a href='/juqingpian/30217.html'>
-            我们仅有一次的人生            </a></li>
                     <li><a href='/donghuapian/29907.html'>
             忘却之岛            </a></li>
                     <li><a href='/dianshiju/guoju/30158.html'>
             云初令[全集]            </a></li>
-                    <li><a href='/juqingpian/30211.html'>
-            好时            </a></li>
                     <li><a href='/dongzuopian/30210.html'>
             冻土追击            </a></li>
                     <li><a href='/dongzuopian/30209.html'>
             鼓手男孩            </a></li>
                     <li><a href='/donghuapian/30206.html'>
             蝙蝠侠：骑士陨落 第二部            </a></li>
-                    <li><a href='/juqingpian/30205.html'>
-            老千4：别西卜之歌            </a></li>
-                    <li><a href='/juqingpian/30204.html'>
-            八旬老妪剿匪记            </a></li>
                     <li><a href='/xijupian/30203.html'>
             极速飞车·巅峰            </a></li>
                     <li><a href='/kehuanpian/30202.html'>
             克隆惊梦            </a></li>
+                    <li><a href='/ZongYi/30201.html'>
+            B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,81 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30230.html" class="zoom" rel="bookmark" title="枕边秘密">
+                            
+								<img src="https://www.66tutup.com/2026/4989.jpg" alt="枕边秘密" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30230.html" rel="bookmark" title="枕边秘密">枕边秘密</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+ ◉　片　　名　枕边秘密 Secrets◉　年　　代　2026◉　产　　地　印度尼西亚◉　类　　别　剧情◉　语　　言　印度尼西亚语◉　上映日期　2026-12-03(印度尼西亚网络)◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-19</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30230.html#respond" title="《枕边秘密》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/juqingpian/30228.html" class="zoom" rel="bookmark" title="狂人日记">
+                            
+								<img src="https://www.66tutup.com/2026/5178.jpg" alt="狂人日记" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/juqingpian/30228.html" rel="bookmark" title="狂人日记">狂人日记</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　狂人日记◉　译　　名　A Madman◉　年　　代　2026◉　产　　地　中国台湾◉　类　　别　剧情◉　语　　言　汉语普通话◉　片　　长　78分钟◉　上映日期                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-19</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/juqingpian/30228.html#respond" title="《狂人日记》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kehuanpian/30225.html" class="zoom" rel="bookmark" title="复联5">
+                            
+								<img src="https://www.66tutup.com/2026/5229.jpg" alt="复联5" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kehuanpian/30225.html" rel="bookmark" title="复联5">复联5</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　复仇者联盟5 Avengers: Doomsday◉　译　　名　Avengers 5&amp;amp;lrm; / Avengers: The Kang Dynasty&amp;amp;lrm; / 复仇者联盟5：康之王朝 / 复仇者联盟5：征服王朝 / 复仇                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-19</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kehuanpian/30225.html#respond" title="《复联5》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kehuanpian/" title="查看科幻片中的全部文章" rel="category tag">科幻片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/dianshiju/guoju/30104.html" class="zoom" rel="bookmark" title="古乐风华录[全集]">
@@ -532,31 +607,6 @@ document.getElementById(obj).style.display="none";
     		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
-                        <a href="/juqingpian/30217.html" class="zoom" rel="bookmark" title="我们仅有一次的人生">
-                            
-								<img src="https://www.66tutup.com/2026/5227.jpg" alt="我们仅有一次的人生" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30217.html" rel="bookmark" title="我们仅有一次的人生">我们仅有一次的人生</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　我们仅有一次的人生◉　译　　名　The Embers / 余烬 / 燃烧的雪天◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情◉　语　　言　汉语普通话                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-18</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30217.html#respond" title="《我们仅有一次的人生》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
                         <a href="/donghuapian/29907.html" class="zoom" rel="bookmark" title="忘却之岛">
                             
 								<img src="https://tu.66tutup.com:667/2026/4236.jpg" alt="忘却之岛" />                                  
@@ -602,31 +652,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/guoju/30158.html#respond" title="《云初令[全集]》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30211.html" class="zoom" rel="bookmark" title="好时">
-                            
-								<img src="https://www.66tutup.com/2026/5157.jpg" alt="好时" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30211.html" rel="bookmark" title="好时">好时</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　好时 Hershey◉　年　　代　2026◉　产　　地　美国◉　类　　别　剧情 / 传记◉　语　　言　英语◉　片　　长　110分钟◉　上映日期　2026-09-26(海法电                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-17</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30211.html#respond" title="《好时》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
     				</div>
                </div>
     		</li><li class="post box row fixed-hight">
@@ -707,42 +732,17 @@ document.getElementById(obj).style.display="none";
     		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
-                        <a href="/juqingpian/30205.html" class="zoom" rel="bookmark" title="老千4：别西卜之歌">
+                        <a href="/xijupian/30203.html" class="zoom" rel="bookmark" title="极速飞车·巅峰">
                             
-								<img src="https://www.66tutup.com/2026/5159.jpg" alt="老千4：别西卜之歌" />                                  
+								<img src="https://www.66tutup.com/2026/5195.jpg" alt="极速飞车·巅峰" />                                  
                         </a>
                     </div>
                     <div class="article">
-                        <h2><a href="/juqingpian/30205.html" rel="bookmark" title="老千4：别西卜之歌">老千4：别西卜之歌</a></h2>
+                        <h2><a href="/xijupian/30203.html" rel="bookmark" title="极速飞车·巅峰">极速飞车·巅峰</a></h2>
                                                      <div class="entry_post">
                                 <p>
                                 
-&nbsp;&nbsp;◉　片　　名　老千4：别西卜之歌◉　译　　名　Tazza4 / Tazza: The Song of Beelzebub / 老千4 / 老千：别西卜之歌 / 老千：恶魔之歌(台) / 타짜4◉　年　　代　2026◉　产　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-17</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30205.html#respond" title="《老千4：别西卜之歌》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30204.html" class="zoom" rel="bookmark" title="八旬老妪剿匪记">
-                            
-								<img src="https://www.66tutup.com/2026/5209.jpg" alt="八旬老妪剿匪记" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30204.html" rel="bookmark" title="八旬老妪剿匪记">八旬老妪剿匪记</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-◉　片　　名　八旬老妪剿匪记 Dona Vit&amp;amp;oacute;ria◉　译　　名　Vitoria◉　年　　代　2025◉　产　　地　巴西◉　类　　别　剧情 / 犯罪◉　语　　言　葡萄牙语◉　片　                            </p>
+&nbsp;&nbsp;◉　片　　名　极速飞车&amp;amp;middot;巅峰◉　译　　名　极速十八弯 / 极速飙车◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　喜剧 / 运动◉　语　　言　汉语普通话                            </p>
                             </div>
                                                 
                         <div class="arrow-catpanel-top">&nbsp;</div>
@@ -750,8 +750,8 @@ document.getElementById(obj).style.display="none";
     				<div class="info">
                         <span class="info_date info_ico">2026-12-16</span>
                     	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30204.html#respond" title="《八旬老妪剿匪记》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
+                        <span class="info_comment info_ico"><a href="/xijupian/30203.html#respond" title="《极速飞车·巅峰》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/xijupian/" title="查看喜剧片中的全部文章" rel="category tag">喜剧片</a></span> 
     				</div>
                </div>
     		</li>
@@ -759,7 +759,7 @@ document.getElementById(obj).style.display="none";
 		<div class="clear"></div>
 		</div>
 	</div>
-	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a>&nbsp;<a href="/index_6.html">6</a>&nbsp;<a href="/index_7.html">7</a><a href="/index_2.html" class="next">下一页</a><a href="/index_7.html" class="next">尾页</a></div></div>
+	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a><a href="/index_2.html" class="next">下一页</a><a href="/index_5.html" class="next">尾页</a></div></div>
 <div class="clear"></div>
 
 
