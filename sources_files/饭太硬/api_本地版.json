@@ -1,5 +1,5 @@
 {
-  "spider": "./lib/spider.jar;md5;e92ad96b0da5e4f352274fd3432d7206",
+  "spider": "./lib/spider.jar;md5;59126ce800be5972d1d4864b024aaabb",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
@@ -626,7 +626,7 @@
   ],
   "lives": [
     {
-      "name": "Supprise0901",
+      "name": "Supprise",
       "type": 0,
       "url": "./live/live.txt",
       "playerType": 2
