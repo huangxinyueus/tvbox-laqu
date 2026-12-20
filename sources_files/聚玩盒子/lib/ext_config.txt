@@ -154,6 +154,18 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/21958.html'>
+            仙逆            </a></li>
+                    <li><a href='/donghuapian/14194.html'>
+            武动乾坤动画版[第七季]            </a></li>
+                    <li><a href='/donghuapian/29199.html'>
+            择日飞升            </a></li>
+                    <li><a href='/donghuapian/24756.html'>
+            牧神记            </a></li>
+                    <li><a href='/donghuapian/30236.html'>
+            雪中悍刀行动画            </a></li>
+                    <li><a href='/donghuapian/27821.html'>
+            光阴之外            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
                     <li><a href='/donghuapian/30235.html'>
@@ -182,32 +194,20 @@ document.getElementById(obj).style.display="none";
             诛仙动画[第四季全]            </a></li>
                     <li><a href='/donghuapian/30149.html'>
             火旺            </a></li>
-                    <li><a href='/donghuapian/21341.html'>
-            斗罗大陆2：绝世唐门            </a></li>
-                    <li><a href='/donghuapian/21575.html'>
-            镇魂街 第五季            </a></li>
-                    <li><a href='/donghuapian/21959.html'>
-            大主宰年番            </a></li>
-                    <li><a href='/donghuapian/21328.html'>
-            沧元图 第三季            </a></li>
-                    <li><a href='/juqingpian/30224.html'>
-            心迷宫之三重罪            </a></li>
-                    <li><a href='/kehuanpian/zzx.html'>
-            蜘蛛侠：崭新之日            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/dianshiju/guoju/30104.html'>
-            古乐风华录[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30208.html'>
             新聊斋            </a></li>
                     <li><a href='/dianshiju/guoju/30215.html'>
             广州风云            </a></li>
                     <li><a href='/dianshiju/guoju/30213.html'>
             隐瞒之事            </a></li>
-                    <li><a href='/dianshiju/guoju/30207.html'>
-            请再好好活1次            </a></li>
                     <li><a href='/dianshiju/guoju/30183.html'>
             火场追凶            </a></li>
+                    <li><a href='/dianshiju/guoju/30207.html'>
+            请再好好活1次            </a></li>
+                    <li><a href='/dianshiju/guoju/30104.html'>
+            古乐风华录[全集]            </a></li>
                     <li><a href='/dianshiju/oumeiju/26282.html'>
             一杆入魂 第二季            </a></li>
                     <li><a href='/dianshiju/oumeiju/24218.html'>
@@ -238,6 +238,10 @@ document.getElementById(obj).style.display="none";
             云初令[全集]            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dianshiju/guoju/30208.html'>
+            新聊斋            </a></li>
+                    <li><a href='/dianshiju/guoju/30213.html'>
+            隐瞒之事            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
                     <li><a href='/donghuapian/30235.html'>
@@ -252,10 +256,6 @@ document.getElementById(obj).style.display="none";
             复联5            </a></li>
                     <li><a href='/dianshiju/guoju/30104.html'>
             古乐风华录[全集]            </a></li>
-                    <li><a href='/dianshiju/guoju/30208.html'>
-            新聊斋            </a></li>
-                    <li><a href='/dianshiju/guoju/30213.html'>
-            隐瞒之事            </a></li>
                     <li><a href='/dianshiju/oumeiju/29926.html'>
             夜曲 第一季            </a></li>
                     <li><a href='/dianshiju/oumeiju/30006.html'>
@@ -305,6 +305,56 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30208.html" class="zoom" rel="bookmark" title="新聊斋">
+                            
+								<img src="https://www.66tutup.com/2026/5180.jpg" alt="新聊斋" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30208.html" rel="bookmark" title="新聊斋">新聊斋</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　新聊斋◉　译　　名　聊斋 / 聊斋新编◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 奇幻◉　语　　言　汉语普通话◉　片　　长                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-21</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30208.html#respond" title="《新聊斋》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30213.html" class="zoom" rel="bookmark" title="隐瞒之事">
+                            
+								<img src="https://www.66tutup.com/2026/5230.jpg" alt="隐瞒之事" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30213.html" rel="bookmark" title="隐瞒之事">隐瞒之事</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　隐瞒之事◉　译　　名　隐瞒◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 悬疑◉　语　　言　汉语普通话◉　片　　长　45分钟◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-21</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30213.html#respond" title="《隐瞒之事》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
@@ -476,56 +526,6 @@ document.getElementById(obj).style.display="none";
                         <span class="info_date info_ico">2026-12-19</span>
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/guoju/30104.html#respond" title="《古乐风华录[全集]》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30208.html" class="zoom" rel="bookmark" title="新聊斋">
-                            
-								<img src="https://www.66tutup.com/2026/5180.jpg" alt="新聊斋" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30208.html" rel="bookmark" title="新聊斋">新聊斋</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　新聊斋◉　译　　名　聊斋 / 聊斋新编◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 奇幻◉　语　　言　汉语普通话◉　片　　长                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-19</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30208.html#respond" title="《新聊斋》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30213.html" class="zoom" rel="bookmark" title="隐瞒之事">
-                            
-								<img src="https://www.66tutup.com/2026/5230.jpg" alt="隐瞒之事" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dianshiju/guoju/30213.html" rel="bookmark" title="隐瞒之事">隐瞒之事</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　隐瞒之事◉　译　　名　隐瞒◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 悬疑◉　语　　言　汉语普通话◉　片　　长　45分钟◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-19</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30213.html#respond" title="《隐瞒之事》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
