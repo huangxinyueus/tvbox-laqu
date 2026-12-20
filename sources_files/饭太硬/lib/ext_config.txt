@@ -154,6 +154,18 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
+                    <li><a href='/donghuapian/30235.html'>
+            雷·古恩：黑暗星城            </a></li>
+                    <li><a href='/kehuanpian/30234.html'>
+            超凡战队2026            </a></li>
+                    <li><a href='/kehuanpian/30233.html'>
+            罗摩衍那：传奇崛起            </a></li>
+                    <li><a href='/juqingpian/30232.html'>
+            刺杀卡斯特罗            </a></li>
+                    <li><a href='/juqingpian/30231.html'>
+            上海女儿            </a></li>
                     <li><a href='/juqingpian/30230.html'>
             枕边秘密            </a></li>
                     <li><a href='/juqingpian/30229.html'>
@@ -182,18 +194,6 @@ document.getElementById(obj).style.display="none";
             心迷宫之三重罪            </a></li>
                     <li><a href='/kehuanpian/zzx.html'>
             蜘蛛侠：崭新之日            </a></li>
-                    <li><a href='/ZongYi/30219.html'>
-            中华古籍藏书合集12亿汉字，古籍藏书            </a></li>
-                    <li><a href='/juqingpian/30218.html'>
-            纽约最后的扒手            </a></li>
-                    <li><a href='/juqingpian/30217.html'>
-            我们仅有一次的人生            </a></li>
-                    <li><a href='/donghuapian/29907.html'>
-            忘却之岛            </a></li>
-                    <li><a href='/xijupian/30216.html'>
-            功夫2026            </a></li>
-                    <li><a href='/donghuapian/23320.html'>
-            逆天邪神[第二季]            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30104.html'>
@@ -238,6 +238,12 @@ document.getElementById(obj).style.display="none";
             云初令[全集]            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/donghuapian/13804.html'>
+            凡人修仙传            </a></li>
+                    <li><a href='/donghuapian/30235.html'>
+            雷·古恩：黑暗星城            </a></li>
+                    <li><a href='/kehuanpian/30233.html'>
+            罗摩衍那：传奇崛起            </a></li>
                     <li><a href='/juqingpian/30230.html'>
             枕边秘密            </a></li>
                     <li><a href='/juqingpian/30228.html'>
@@ -272,12 +278,6 @@ document.getElementById(obj).style.display="none";
             鼓手男孩            </a></li>
                     <li><a href='/donghuapian/30206.html'>
             蝙蝠侠：骑士陨落 第二部            </a></li>
-                    <li><a href='/xijupian/30203.html'>
-            极速飞车·巅峰            </a></li>
-                    <li><a href='/kehuanpian/30202.html'>
-            克隆惊梦            </a></li>
-                    <li><a href='/ZongYi/30201.html'>
-            B站妹子【徐珺大哥-收藏集-徐小秘】付费充电合集            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,81 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
+                            
+								<img src="https://tu.66tutup.com:667/2025/1945.jpg" alt="凡人修仙传" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/13804.html" rel="bookmark" title="凡人修仙传">凡人修仙传</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+平凡少年韩立出生贫困，为了让家人过上更好的生活，自愿前去七玄门参加入门考核，最终被墨大夫收入门下。 墨大夫一开始对韩立悉心培养、传授医术，让韩立对他非常感激，但随着一同入                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-20</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/13804.html#respond" title="《凡人修仙传》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/30235.html" class="zoom" rel="bookmark" title="雷·古恩：黑暗星城">
+                            
+								<img src="https://www.66tutup.com/2026/5277.jpg" alt="雷·古恩：黑暗星城" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/30235.html" rel="bookmark" title="雷·古恩：黑暗星城">雷·古恩：黑暗星城</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　雷&amp;amp;middot;古恩：黑暗星城 Ray Gunn◉　译　　名　雷&amp;amp;middot;冈恩 / 雷&amp;amp;middot;古恩 / 雷冈恩：黑暗星城◉　年　　代　2026◉　产　　地　美国 / 加拿大 / 西                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-20</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/30235.html#respond" title="《雷·古恩：黑暗星城》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kehuanpian/30233.html" class="zoom" rel="bookmark" title="罗摩衍那：传奇崛起">
+                            
+								<img src="https://www.66tutup.com/2026/5279.jpg" alt="罗摩衍那：传奇崛起" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kehuanpian/30233.html" rel="bookmark" title="罗摩衍那：传奇崛起">罗摩衍那：传奇崛起</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　罗摩衍那：传奇崛起◉　译　　名　Ramayana Part 1 / Ramayana, Our Truth, Our History / Ramayana: Part One / Ramayana: Rise of a Legend / 罗摩衍那 第                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-20</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kehuanpian/30233.html#respond" title="《罗摩衍那：传奇崛起》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kehuanpian/" title="查看科幻片中的全部文章" rel="category tag">科幻片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/juqingpian/30230.html" class="zoom" rel="bookmark" title="枕边秘密">
@@ -677,81 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dongzuopian/30210.html#respond" title="《冻土追击》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30209.html" class="zoom" rel="bookmark" title="鼓手男孩">
-                            
-								<img src="https://www.66tutup.com/2026/5173.jpg" alt="鼓手男孩" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30209.html" rel="bookmark" title="鼓手男孩">鼓手男孩</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　鼓手男孩 Drummer Boy◉　年　　代　2026◉　产　　地　澳大利亚◉　类　　别　动作 / 歌舞◉　语　　言　英语◉　片　　长　128分钟◉　上映日期　2026-1                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-17</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30209.html#respond" title="《鼓手男孩》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/donghuapian/30206.html" class="zoom" rel="bookmark" title="蝙蝠侠：骑士陨落 第二部">
-                            
-								<img src="https://www.66tutup.com/2026/5211.jpg" alt="蝙蝠侠：骑士陨落 第二部" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/donghuapian/30206.html" rel="bookmark" title="蝙蝠侠：骑士陨落 第二部">蝙蝠侠：骑士陨落 第二部</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　蝙蝠侠：骑士陨落 第二部 Batman: Knightfall, Part 2 - Knightquest◉　译　　名　蝙蝠侠：骑士陨落 第二部 骑士远征◉　年　　代　2026◉　产　　地　美国◉                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-17</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/donghuapian/30206.html#respond" title="《蝙蝠侠：骑士陨落 第二部》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/xijupian/30203.html" class="zoom" rel="bookmark" title="极速飞车·巅峰">
-                            
-								<img src="https://www.66tutup.com/2026/5195.jpg" alt="极速飞车·巅峰" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/xijupian/30203.html" rel="bookmark" title="极速飞车·巅峰">极速飞车·巅峰</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　极速飞车&amp;amp;middot;巅峰◉　译　　名　极速十八弯 / 极速飙车◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　喜剧 / 运动◉　语　　言　汉语普通话                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-16</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/xijupian/30203.html#respond" title="《极速飞车·巅峰》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/xijupian/" title="查看喜剧片中的全部文章" rel="category tag">喜剧片</a></span> 
     				</div>
                </div>
     		</li>

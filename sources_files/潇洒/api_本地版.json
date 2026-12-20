@@ -139,7 +139,7 @@
       "type": 3,
       "api": "csp_App99",
       "ext": {
-        "host": "http://124.221.3.182:19987/app/bn",
+        "host": "./lib/bn",
         "appkey": "d1f0c269eab74d93821fffc9befdbbba",
         "versionName": "1.2.0",
         "name": "剧圈圈",
@@ -805,7 +805,7 @@
       "name": "农民 • 影视",
       "type": 3,
       "api": "csp_Wwys",
-      "ext": "https://vip.wwgz.cn:5200"
+      "ext": "./lib/vip.wwgz.cn:5200"
     },
     {
       "key": "枫叶影视",
