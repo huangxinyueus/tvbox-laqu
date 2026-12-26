@@ -93,7 +93,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "./lib/api2.rinhome.com"
+      "ext": "http://api2.rinhome.com"
     },
     {
       "key": "csp_DiDuan",

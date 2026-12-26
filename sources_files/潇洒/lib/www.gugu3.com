@@ -1,210 +1,2782 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f8fa">
-  <meta name="description" content="咕咕番网站入口调整公告。">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2300aeec'/%3E%3Cpath d='M18 22h28v20H18z' fill='none' stroke='white' stroke-width='4'/%3E%3Cpath d='m28 26 12 6-12 6Z' fill='white'/%3E%3C/svg%3E">
-  <title>新网站引导 · 咕咕番</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --blue: #00aeec;
-      --blue-dark: #00658b;
-      --ink: #191c1d;
-      --muted: #6e7881;
-      --soft-ink: #3e4850;
-      --line: #e7e8e9;
-      --surface: #f3f4f5;
-      --pink: #a83159;
-    }
-
-    * { box-sizing: border-box; }
-    html { min-width: 320px; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      margin: 0;
-      color: var(--ink);
-      background: #f6f8fa;
-      font-family: "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    body::before {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      background:
-        radial-gradient(circle at 12% 17%, #c5e7ff88, transparent 30%),
-        radial-gradient(circle at 88% 84%, #ffd9e077, transparent 29%);
-      content: "";
-      pointer-events: none;
-    }
-    button { font: inherit; }
-    button:focus-visible { outline: 3px solid var(--blue-dark); outline-offset: 3px; }
-    .page { width: min(100% - 48px, 1120px); min-height: 100dvh; margin: 0 auto; display: flex; flex-direction: column; }
-    .topbar { min-height: 96px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
-    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 750; letter-spacing: -.04em; }
-    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; color: white; background: linear-gradient(145deg, #00aeec, #00658b); box-shadow: 0 8px 20px #00aeec33; }
-    .brand-mark svg { width: 22px; height: 22px; }
-    .top-note { display: inline-flex; align-items: center; gap: 7px; padding: 7px 12px; border: 1px solid #c5e7ff; border-radius: 999px; color: var(--blue-dark); background: #eaf8ff; font-size: 12px; line-height: 16px; font-weight: 700; white-space: nowrap; }
-    .top-note svg { width: 14px; height: 14px; }
-    main { flex: 1; display: grid; align-items: center; padding: 32px 0 56px; }
-    .card { width: min(100%, 860px); margin: 0 auto; overflow: hidden; border: 1px solid #e7e8e999; border-radius: 24px; background: #fffffff2; box-shadow: 0 25px 50px -12px #00000026, 0 8px 18px #191c1d0a; backdrop-filter: blur(24px); }
-    .card-head { position: relative; overflow: hidden; padding: 52px 56px 40px; border-bottom: 1px solid #edeeef; background: linear-gradient(127deg, #00aeec1c, #fc739a0d 57%, #fff 92%); }
-    .card-head::after { position: absolute; top: -93px; right: -54px; width: 300px; height: 300px; border: 1px solid #00aeec17; border-radius: 50%; box-shadow: 0 0 0 46px #00aeec0b, 0 0 0 92px #00aeec08; content: ""; pointer-events: none; }
-    .eyebrow { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 20px; color: var(--blue-dark); font-size: 12px; line-height: 18px; font-weight: 800; letter-spacing: .12em; }
-    .eyebrow-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 4px #00aeec20; }
-    h1 { position: relative; z-index: 1; max-width: 650px; margin: 0; font-size: clamp(34px, 5vw, 52px); line-height: 1.18; font-weight: 800; letter-spacing: -.055em; }
-    .lead { position: relative; z-index: 1; max-width: 640px; margin: 20px 0 0; color: var(--soft-ink); font-size: 16px; line-height: 1.9; }
-    .card-body { padding: 32px 56px 44px; }
-    .section-label { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 14px; color: var(--muted); font-size: 12px; line-height: 18px; font-weight: 700; letter-spacing: .08em; }
-    .section-label strong { display: inline-flex; align-items: center; gap: 7px; padding: 5px 9px; border-radius: 999px; background: var(--surface); color: var(--soft-ink); font-size: 11px; line-height: 15px; font-weight: 700; letter-spacing: 0; }
-    .section-label strong::before { width: 6px; height: 6px; border-radius: 50%; background: #aeb8c1; content: ""; }
-    .ready .section-label strong { background: #e8f9f3; color: #147b5e; }
-    .ready .section-label strong::before { background: #10b981; }
-    .route { display: grid; grid-template-columns: minmax(0, 1fr) 38px minmax(0, 1fr); align-items: center; gap: 12px; padding: 16px; border: 1px solid #e9eff3; border-radius: 16px; background: var(--surface); }
-    .route-item { min-width: 0; padding: 10px 14px; }
-    .route-item.new { border: 1px solid #b9e8fa; border-radius: 12px; background: #f7fdff; }
-    .route-item span { display: block; margin-bottom: 6px; color: var(--muted); font-size: 11px; line-height: 16px; font-weight: 700; }
-    .route-item strong { display: block; overflow-wrap: anywhere; color: var(--soft-ink); font-size: 16px; line-height: 22px; font-weight: 700; }
-    .route-item.new strong { color: var(--blue-dark); }
-    .route-arrow { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: white; color: var(--blue-dark); box-shadow: 0 2px 8px #191c1d0b; font-size: 24px; line-height: 1; }
-    .address { min-height: 20px; margin: 13px 0 0; color: var(--muted); font-size: 12px; line-height: 20px; overflow-wrap: anywhere; }
-    .address strong { color: var(--soft-ink); font-weight: 600; }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
-    .primary, .secondary { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 0 22px; border-radius: 999px; border: 1px solid transparent; cursor: pointer; font-size: 14px; line-height: 20px; font-weight: 700; transition: transform .2s, background .2s, box-shadow .2s; }
-    .primary { color: white; background: var(--blue); box-shadow: 0 10px 15px -3px #00aeec40; }
-    .primary:not(:disabled):hover { background: var(--blue-dark); transform: translateY(-2px); box-shadow: 0 16px 25px -5px #00aeec44; }
-    .primary:disabled { color: #6e7881; background: #e7e8e9; box-shadow: none; cursor: not-allowed; }
-    .secondary { color: var(--blue-dark); background: white; border-color: #c5e7ff; }
-    .secondary:not(:disabled):hover { background: #eaf8ff; }
-    .secondary:disabled { color: #a5afb8; border-color: var(--line); cursor: not-allowed; }
-    .actions svg { width: 17px; height: 17px; flex: none; }
-    .hint { display: flex; align-items: flex-start; gap: 10px; margin-top: 32px; padding: 14px 16px; border-radius: 12px; color: var(--soft-ink); background: #f3f4f5; font-size: 12px; line-height: 19px; }
-    .hint svg { width: 17px; height: 17px; flex: none; margin-top: 1px; color: var(--blue-dark); }
-    .hint p { margin: 0; }
-    .hint strong { color: var(--ink); }
-    .footer { display: flex; justify-content: space-between; gap: 12px; padding: 0 0 28px; color: var(--muted); font-size: 11px; line-height: 16px; }
-    .toast { position: fixed; right: 24px; bottom: 24px; max-width: min(340px, calc(100vw - 32px)); padding: 12px 16px; border: 1px solid #c5e7ff; border-radius: 12px; color: var(--blue-dark); background: #fffffff2; box-shadow: 0 12px 30px #191c1d1a; font-size: 13px; font-weight: 600; opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .2s, transform .2s; }
-    .toast.visible { opacity: 1; transform: translateY(0); }
-    @media (max-width: 640px) {
-      .page { width: min(100% - 32px, 440px); }
-      .topbar { min-height: 78px; }
-      .brand { font-size: 16px; }
-      .brand-mark { width: 34px; height: 34px; border-radius: 10px; }
-      .top-note { padding: 6px 9px; font-size: 11px; }
-      main { align-items: start; padding: 12px 0 40px; }
-      .card { border-radius: 18px; }
-      .card-head { padding: 34px 24px 30px; }
-      .card-head::after { right: -170px; }
-      .eyebrow { margin-bottom: 16px; }
-      h1 { font-size: clamp(32px, 8.7vw, 40px); }
-      .lead { margin-top: 16px; font-size: 14px; line-height: 1.8; }
-      .card-body { padding: 24px 20px 28px; }
-      .route { grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 12px; }
-      .route-item { padding: 8px 10px; }
-      .route-arrow { width: 28px; height: 28px; margin-left: 10px; transform: rotate(90deg); font-size: 20px; }
-      .actions { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 24px; }
-      .primary, .secondary { width: 100%; }
-      .hint { margin-top: 24px; }
-      .footer { flex-direction: column; gap: 4px; }
-    }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
-  </style>
-</head>
-<body>
-  <div class="page">
-    <header class="topbar">
-      <div class="brand" aria-label="咕咕番">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 6.5h16v11H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/></svg></span>
-        <span>咕咕番</span>
-      </div>
-      <span class="top-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3.5 4 7v5c0 5.2 3.4 8.2 8 9.5 4.6-1.3 8-4.3 8-9.5V7l-8-3.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.7 12.3 2.2 2.2 4.5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>站点迁移公告</span>
-    </header>
-
-    <main>
-      <article class="card" aria-labelledby="page-title">
-        <div class="card-head">
-          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>GOGUGUFAN · A NEW HOME</p>
-          <h1 id="page-title">新的地址，<br>同样的咕咕番。</h1>
-          <p class="lead">网站访问入口已调整。请从这里前往新网站，继续追番与交流，并把新地址加入浏览器书签。</p>
-        </div>
-
-        <div class="card-body">
-          <div class="section-label"><span>访问入口</span><strong id="site-status">新站地址待公布</strong></div>
-          <div class="route" aria-label="网站地址迁移">
-            <div class="route-item"><span>原网站</span><strong id="old-site">当前站点</strong></div>
-            <span class="route-arrow" aria-hidden="true">→</span>
-            <div class="route-item new"><span>新网站</span><strong id="new-site">地址待公布</strong></div>
-          </div>
-          <p class="address">完整地址：<strong id="full-address">配置后将在这里显示</strong></p>
-
-          <div class="actions">
-            <button type="button" class="primary" id="go-button" disabled>地址待公布 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-            <button type="button" class="secondary" id="copy-button" disabled><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="8" y="8" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" stroke="currentColor" stroke-width="1.8"/></svg>复制新站地址</button>
-          </div>
-
-          <div class="hint"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 10.5v5m0-8h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><p><strong>温馨提示</strong>　请认准本站公布的新地址，前往新站后更新书签。输入账号信息前，请核对浏览器地址栏。</p></div>
-        </div>
-      </article>
-    </main>
-
-    <footer class="footer"><span>© 咕咕番 · 感谢你一路同行</span><span>好故事，换个地址继续看。</span></footer>
-  </div>
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg?v=2">
+  <link rel="icon" type="image/png" sizes="48x48" href="/static/favicon-48.png?v=2">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/favicon-192.png?v=2">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/apple-touch-icon.png?v=2">
+  <link rel="dns-prefetch" href="https://bgmimg.anibt.net">
+  <link rel="preconnect" href="https://bgmimg.anibt.net">
+  <meta name="format-detection" content="telephone=no, email=no, address=no">
+  
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0f19" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="color-scheme" content="light dark">
   <script>
-    // 部署前只需填写这一处，例如："https://new.example.com/"
-    const NEW_SITE_URL = "https://gugu.fan/";
-
-    const goButton = document.getElementById("go-button");
-    const copyButton = document.getElementById("copy-button");
-    const toast = document.getElementById("toast");
-    let toastTimer;
-    let target = null;
-
     try {
-      const parsed = new URL(NEW_SITE_URL);
-      if (parsed.protocol === "https:" && !parsed.username && !parsed.password) {
-        target = parsed;
-      }
-    } catch { /* 保持未配置状态 */ }
-
-    if (/^https?:$/.test(location.protocol) && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
-      document.getElementById("old-site").textContent = location.hostname;
-    }
-
-    if (target) {
-      document.documentElement.classList.add("ready");
-      document.getElementById("site-status").textContent = "新网站已启用";
-      document.getElementById("new-site").textContent = target.host;
-      document.getElementById("full-address").textContent = target.href;
-      goButton.firstChild.textContent = "前往新网站 ";
-      goButton.disabled = false;
-      copyButton.disabled = false;
-    }
-
-    function showToast(message) {
-      toast.textContent = message;
-      toast.classList.add("visible");
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("visible"), 3500);
-    }
-
-    goButton.addEventListener("click", () => {
-      if (target) location.assign(target.href);
-    });
-    copyButton.addEventListener("click", async () => {
-      if (!target) return;
-      try {
-        await navigator.clipboard.writeText(target.href);
-        showToast("新网站地址已复制");
-      } catch {
-        showToast("复制失败，请手动选择上方完整地址");
-      }
-    });
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (_) {}
   </script>
+  <title>AnimeX — 高清动漫在线观看、每日新番排期表与全集番剧库</title>
+  <meta name="description" content="AnimeX 是专注高清动漫在线观看与追番的极速原生番剧社区，精选日本新番、高分完结经典动画、国产动漫与欧美动画全集，聚合多条高清流畅无卡顿播放线路与实时弹幕互动，每日同步周一至周日新番更新排期表，提供云端追番进度同步、评分长短评、声优导演制作档案检索与多端跨设备无缝续播体验。">
+  
+  <meta name="keywords" content="AnimeX,动漫在线观看,免费看动漫,新番动漫,日本动漫,国产动漫,2026新番排期表,高清动漫全集,动漫追番">
+  
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <meta http-equiv="Cache-Control" content="no-siteapp">
+  
+  <link rel="canonical" href="https://animex.wang/">
+  
+  <link rel="alternate" hreflang="zh-CN" href="https://animex.wang/">
+  <link rel="alternate" hreflang="x-default" href="https://animex.wang/">
+  
+  
+  
+  
+  <link rel="alternate" type="application/rss+xml" title="AnimeX 最新动漫更新 RSS" href="https://animex.wang/rss.xml">
+  
+  <link rel="preload" as="image" href="https://tncache1-f1.v3mh.com/image/26-10-02/rkENqCpNc3.webp" fetchpriority="high" referrerpolicy="no-referrer">
+  
+
+  <meta name="google-site-verification" content="pgHvNnYTszImT5uQiBdbZ_nXLgri2rdACZlgkhchfZY">
+  <meta name="msvalidate.01" content="7192ae4254ef1da7f486ce10dcc70f7b">
+  
+  
+  
+  
+  
+
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="AnimeX">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AnimeX — 高清动漫在线观看、每日新番排期表与全集番剧库">
+  <meta property="og:description" content="AnimeX 是专注高清动漫在线观看与追番的极速原生番剧社区，精选日本新番、高分完结经典动画、国产动漫与欧美动画全集，聚合多条高清流畅无卡顿播放线路与实时弹幕互动，每日同步周一至周日新番更新排期表，提供云端追番进度同步、评分长短评、声优导演制作档案检索与多端跨设备无缝续播体验。">
+  
+  <meta property="og:url" content="https://animex.wang/">
+  
+  <meta property="og:image" content="https://tncache1-f1.v3mh.com/image/26-10-02/rkENqCpNc3.webp">
+  <meta property="og:image:alt" content="AnimeX 高清动漫在线观看">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AnimeX — 高清动漫在线观看、每日新番排期表与全集番剧库">
+  <meta name="twitter:description" content="AnimeX 是专注高清动漫在线观看与追番的极速原生番剧社区，精选日本新番、高分完结经典动画、国产动漫与欧美动画全集，聚合多条高清流畅无卡顿播放线路与实时弹幕互动，每日同步周一至周日新番更新排期表，提供云端追番进度同步、评分长短评、声优导演制作档案检索与多端跨设备无缝续播体验。">
+  <meta name="twitter:image" content="https://tncache1-f1.v3mh.com/image/26-10-02/rkENqCpNc3.webp">
+  <meta name="twitter:image:alt" content="AnimeX 高清动漫在线观看">
+
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/17/c7/554779_oPitO.jpg","name":"学生会也有洞！","position":3,"url":"https://animex.wang/anime/7"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/be/e7/567896_RWffW.jpg","name":"黑色五叶草 第二季","position":4,"url":"https://animex.wang/anime/58"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/88/899_REwVW.jpg","name":"名侦探柯南","position":5,"url":"https://animex.wang/anime/90"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0b/24/515759_qA1Zc.jpg","name":"葬送的芙莉莲 第二季","position":6,"url":"https://animex.wang/anime/2278"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/13/c5/400602_ZI8Y9.jpg","name":"葬送的芙莉莲","position":7,"url":"https://animex.wang/anime/1708"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/3a/11/568525_ovn2M.jpg","name":"朱色假面","position":8,"url":"https://animex.wang/anime/54"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/e8/30/701782_CGGYY.jpg","name":"苍蓝传承 威尔什\u0026榭达","position":9,"url":"https://animex.wang/anime/44"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/00/586255_FcfsN.jpg","name":"僵尸搜寻中","position":10,"url":"https://animex.wang/anime/59"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/d4/499474_bheyE.jpg","name":"东京复仇者 三天战争篇","position":11,"url":"https://animex.wang/anime/51"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/82/02/657656_z4b72.jpg","name":"装备我最强","position":12,"url":"https://animex.wang/anime/48"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
+  
+
+  <link rel="stylesheet" href="/static/css/app.css?v=20261227-1">
+  <script async src="https://01a2ac76-0998-7a85-9709-0cb7d02a52ca.spst2.com/ustat.js"></script>
+</head>
+<body data-logged-in="0">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand-logo" aria-label="AnimeX 首页">
+        
+        <span class="brand-wordmark">Anime<span class="brand-accent">X</span></span>
+        
+      </a>
+
+      <span class="header-brand-sep" aria-hidden="true"></span>
+
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="/" class="nav-link active" aria-current="page">首页</a>
+        <a href="/anime" class="nav-link">番剧库</a>
+        <a href="/season" class="nav-link">新番专题</a>
+        <a href="/schedule" class="nav-link">排期表</a>
+        <a href="/chat" rel="nofollow" class="nav-link">频道</a>
+        <a href="/download" class="nav-link nav-link-app">
+          <svg class="nav-link-app-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2.5"/><path d="M12 18h.01"/></svg>
+          <span class="nav-link-app-text">APP下载</span>
+        </a>
+      </nav>
+
+      <search class="search-wrap" id="searchWrap">
+        <div class="search-bar-row">
+          <form class="search-form" action="/search" method="get">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            </span>
+            <input
+              type="search"
+              name="q"
+              id="globalSearchInput"
+              class="search-input"
+              placeholder="搜索番剧名、别名或声优..."
+              autocomplete="off"
+              enterkeyhint="search"
+              aria-label="搜索番剧"
+            >
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </form>
+          <button type="button" class="search-mobile-cancel" id="mobileSearchCloseBtn">取消</button>
+        </div>
+        <div class="search-dropdown" id="searchDropdown" role="listbox" aria-label="搜索联想结果"></div>
+      </search>
+
+      <div class="header-actions">
+        <a href="/download" class="header-mobile-app-link">
+          <svg class="nav-link-app-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2.5"/><path d="M12 18h.01"/></svg>
+          <span class="nav-link-app-text">APP下载</span>
+        </a>
+        <button
+          type="button"
+          class="icon-btn header-mobile-search-btn"
+          id="mobileSearchOpenBtn"
+          aria-label="打开搜索"
+          aria-expanded="false"
+          aria-controls="searchWrap"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button
+          type="button"
+          class="icon-btn header-history-btn"
+          id="headerHistoryBtn"
+          popovertarget="headerHistoryPopover"
+          aria-label="继续观看与观看历史"
+          aria-expanded="false"
+          title="继续观看 / 观看历史"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+        </button>
+        <div
+          id="headerHistoryPopover"
+          popover="auto"
+          class="header-popover header-history-popover"
+          aria-label="最近观看与继续播放"
+        >
+          <div class="header-history-head">
+            <span class="header-history-title">继续观看</span>
+            <a href="/user/history" rel="nofollow" class="header-history-all link-more"><span>全部记录</span><svg class="ui-chevron ui-chevron-right" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+          </div>
+          <div class="header-history-list" id="headerHistoryList">
+            <div class="header-history-empty">加载最近观看记录...</div>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="icon-btn header-notif-btn"
+          id="headerNotifBtn"
+          popovertarget="headerNotifPopover"
+          aria-label="消息通知中心"
+          aria-expanded="false"
+          title="统一消息通知中心"
+          hidden
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <span class="header-notif-badge" id="headerNotifBadge" hidden>0</span>
+        </button>
+        <div
+          id="headerNotifPopover"
+          popover="auto"
+          class="header-popover header-notif-popover"
+          aria-label="统一消息中心"
+        >
+          <div class="header-history-head">
+            <span class="header-history-title">消息中心</span>
+            <div class="header-notif-head-ops">
+              <button type="button" class="header-notif-readall" id="headerNotifReadAllBtn">全部已读</button>
+              <a href="/user/notifications" rel="nofollow" class="header-history-all link-more"><span>全部</span><svg class="ui-chevron ui-chevron-right" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+            </div>
+          </div>
+          <div class="header-notif-tabs" role="tablist" aria-label="通知分类">
+            <button type="button" role="tab" class="header-notif-tab" aria-selected="true" data-notif-cat="all">全部 <span class="notif-tab-dot" data-notif-cat-count="all" hidden></span></button>
+            <button type="button" role="tab" class="header-notif-tab" aria-selected="false" tabindex="-1" data-notif-cat="system">系统 <span class="notif-tab-dot" data-notif-cat-count="system" hidden></span></button>
+            <button type="button" role="tab" class="header-notif-tab" aria-selected="false" tabindex="-1" data-notif-cat="episode">追番 <span class="notif-tab-dot" data-notif-cat-count="episode" hidden></span></button>
+            <button type="button" role="tab" class="header-notif-tab" aria-selected="false" tabindex="-1" data-notif-cat="interaction">互动 <span class="notif-tab-dot" data-notif-cat-count="interaction" hidden></span></button>
+            <button type="button" role="tab" class="header-notif-tab" aria-selected="false" tabindex="-1" data-notif-cat="mention">@提及 <span class="notif-tab-dot" data-notif-cat-count="mention" hidden></span></button>
+          </div>
+          <div class="header-notif-list" id="headerNotifList">
+            <div class="header-history-empty">加载通知中...</div>
+          </div>
+        </div>
+
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="切换浅色/暗黑模式">
+          <span class="theme-icon-to-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <span class="sr-only">切换到暗黑模式</span>
+          </span>
+          <span class="theme-icon-to-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span class="sr-only">切换到浅色模式</span>
+          </span>
+        </button>
+
+        <span class="header-actions-sep" aria-hidden="true"></span>
+
+        <div id="headerAuthArea">
+          
+          <button type="button" class="btn btn-primary btn-sm header-login-btn" data-open-auth="1">登录</button>
+          
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot">
+    
+<div class="container main-view">
+  <h1 class="sr-only">AnimeX 最新高画质动漫在线观看与新番排期表</h1>
+
+  
+  <section
+    class="hero-carousel"
+    id="heroCarousel"
+    role="region"
+    aria-roledescription="carousel"
+    aria-label="本季重磅推荐番剧"
+  >
+    <div class="hero-carousel-viewport">
+      
+      <div class="carousel-controls">
+        <button type="button" class="carousel-ctrl-btn" data-direction="previous" aria-label="上一张幻灯片">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button type="button" class="carousel-ctrl-btn" data-direction="next" aria-label="下一张幻灯片">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+      </div>
+      
+
+      <div class="carousel-track" tabindex="0" role="group" aria-label="精选番剧幻灯片">
+        
+        <article
+          class="hero-slide"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="第 1 张，共 2 张"
+          data-marker-name="跳转到第 1 张：药屋少女的呢喃 第三季"
+          data-slide-title="药屋少女的呢喃 第三季"
+        >
+          <img
+            class="hero-slide-bg"
+            src="https://tncache1-f1.v3mh.com/image/26-10-02/rkENqCpNc3.webp"
+            alt="药屋少女的呢喃 第三季宽幅背景图"
+            width="1200"
+            height="440"
+            referrerpolicy="no-referrer"
+            fetchpriority="high" decoding="async"
+          >
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-content">
+            <div class="hero-slide-info">
+              <div class="hero-eyebrow">
+                <span class="hero-eyebrow-status">
+                  <span class="hero-status-dot is-ongoing" aria-hidden="true"></span>
+                  本季热播 · 更新至第 12 集
+                </span>
+                <span class="hero-eyebrow-sep" aria-hidden="true">·</span>
+                <span class="hero-eyebrow-score">★ 7.3</span>
+                
+                <span class="hero-eyebrow-sep" aria-hidden="true">·</span>
+                <span>2026</span>
+                
+                
+                <span class="hero-eyebrow-sep hero-eyebrow-genres-sep" aria-hidden="true">·</span>
+                <span class="hero-eyebrow-genres">恋爱 / 日常</span>
+                
+              </div>
+              <h2 class="hero-slide-title">药屋少女的呢喃 第三季</h2>
+              
+              <div class="hero-slide-orig">薬屋のひとりごと 第3期</div>
+              
+              <p class="hero-slide-desc">子の一族が起こした反乱の後始末も落ち着き、
+猫猫は花街の薬師としての日常へと戻っていた。
+ある日、緑青館で出された朝餉をきっかけに、猫猫はとある“違和感”を覚え、
+その正体を探し始めていた。
+一方、本来の身分・皇弟であることを明かし、その責務に向き合い始めた壬氏は、
+楼蘭から最後に託された≪国を襲う災害の予兆≫に頭を悩ませていた。
+さらにそこへ、人々を惑わす謎の仙女の噂も飛び交いはじめ、
+茘国にはふたたび影が落ち始めていた。
+物語の舞台は後宮から市井、さらに隣国へと広がり、
+猫猫と壬氏には新たなる試練が待ち受ける。</p>
+              <div class="hero-slide-actions">
+                <a href="/watch/Kv56ayFHQ0pM" class="btn hero-btn-play">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+                  <span>立即播放 第 12 集</span>
+                </a>
+                <a href="/anime/31" class="btn hero-btn-glass">查看详情</a>
+                <button type="button" class="btn hero-btn-glass" data-follow-btn="31">
+                  ☆ 追番
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+        <article
+          class="hero-slide"
+          role="group"
+          aria-roledescription="slide"
+          aria-label="第 2 张，共 2 张"
+          data-marker-name="跳转到第 2 张：青之箱 第二季"
+          data-slide-title="青之箱 第二季"
+        >
+          <img
+            class="hero-slide-bg"
+            src="https://tncache1-f1.v3mh.com/image/26-10-02/nD4wbNk8qI.webp"
+            alt="青之箱 第二季宽幅背景图"
+            width="1200"
+            height="440"
+            referrerpolicy="no-referrer"
+            fetchpriority="low" loading="lazy" decoding="async"
+          >
+          <div class="hero-slide-scrim" aria-hidden="true"></div>
+          <div class="hero-slide-content">
+            <div class="hero-slide-info">
+              <div class="hero-eyebrow">
+                <span class="hero-eyebrow-status">
+                  <span class="hero-status-dot is-ongoing" aria-hidden="true"></span>
+                  本季热播 · 更新至第 11 集
+                </span>
+                <span class="hero-eyebrow-sep" aria-hidden="true">·</span>
+                <span class="hero-eyebrow-score">★ 6.3</span>
+                
+                <span class="hero-eyebrow-sep" aria-hidden="true">·</span>
+                <span>2026</span>
+                
+                
+                <span class="hero-eyebrow-sep hero-eyebrow-genres-sep" aria-hidden="true">·</span>
+                <span class="hero-eyebrow-genres">恋爱 / 校园</span>
+                
+              </div>
+              <h2 class="hero-slide-title">青之箱 第二季</h2>
+              
+              <div class="hero-slide-orig">アオのハコ Season 2</div>
+              
+              <p class="hero-slide-desc">每天早上都想见到她——
+
+猪股大喜是初高中一体的体育强校——荣明高中男子羽毛球队的成员。
+他喜欢上了每天晨练时都会见到的高二学姐鹿野千夏。
+突然有一天，因为父母去海外工作，千夏来到猪股家中寄居，二人的关系从晨练同伴逐渐升温。
+兼顾着社团活动、恋爱、和学习，让大喜无法忘记的崭新季节拉开了帷幕——</p>
+              <div class="hero-slide-actions">
+                <a href="/watch/2H7JYoEcceyY" class="btn hero-btn-play">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+                  <span>立即播放 第 11 集</span>
+                </a>
+                <a href="/anime/32" class="btn hero-btn-glass">查看详情</a>
+                <button type="button" class="btn hero-btn-glass" data-follow-btn="32">
+                  ☆ 追番
+                </button>
+              </div>
+            </div>
+          </div>
+        </article>
+        
+      </div>
+
+      
+      <div class="hero-dock">
+        <nav class="carousel-markers hero-thumb-nav" aria-label="选择推荐番剧">
+          
+          <button
+            type="button"
+            class="hero-thumb-card"
+            data-hero-marker="0"
+            aria-label="切换到第 1 张：药屋少女的呢喃 第三季"
+            aria-current="true"
+          >
+            <img
+              class="hero-thumb-img"
+              src="https://tncache1-f1.v3mh.com/image/26-10-02/rkENqCpNc3.webp"
+              alt=""
+              width="52"
+              height="32"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            <span class="hero-thumb-meta">
+              <span class="hero-thumb-title">药屋少女的呢喃 第三季</span>
+              <span class="hero-thumb-sub">更新至第 12 集</span>
+            </span>
+            <span class="hero-thumb-progress" aria-hidden="true"></span>
+          </button>
+          
+          <button
+            type="button"
+            class="hero-thumb-card"
+            data-hero-marker="1"
+            aria-label="切换到第 2 张：青之箱 第二季"
+            
+          >
+            <img
+              class="hero-thumb-img"
+              src="https://tncache1-f1.v3mh.com/image/26-10-02/nD4wbNk8qI.webp"
+              alt=""
+              width="52"
+              height="32"
+              loading="lazy" decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            <span class="hero-thumb-meta">
+              <span class="hero-thumb-title">青之箱 第二季</span>
+              <span class="hero-thumb-sub">更新至第 11 集</span>
+            </span>
+            <span class="hero-thumb-progress" aria-hidden="true"></span>
+          </button>
+          
+        </nav>
+        <button
+          type="button"
+          class="carousel-autoplay-btn hero-dock-playbtn"
+          aria-pressed="false"
+          aria-label="暂停自动轮播"
+          title="暂停 / 开启自动轮播"
+        >
+          <svg class="hero-icon-pause" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+          <svg class="hero-icon-play" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+        </button>
+      </div>
+      
+    </div>
+
+    <p class="sr-only" role="status" aria-live="polite"></p>
+  </section>
+  
+
+  
+  <section class="home-ad-strip" aria-label="推广广告">
+    <div class="home-ad-grid">
+      
+      <div class="home-ad-slot">
+        
+        <a
+          class="home-ad-link"
+          href="https://heropartyai.com?rf=5231c8d0"
+          target="_blank" rel="sponsored noopener noreferrer nofollow"
+          aria-label="DZMM"
+        >
+          <img
+            class="home-ad-img"
+            src="/static/uploads/ads/202612/09daf275998474a6dc3d4fba.webp"
+            alt="DZMM"
+            width="640"
+            height="100"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="home-ad-badge">广告</span>
+        </a>
+        
+      </div>
+      
+      <div class="home-ad-slot">
+        
+        <a
+          class="home-ad-link"
+          href="https://ifengyue.online?ref_id=b20ea552-c0b7-4376-8009-9a03e612c263"
+          target="_blank" rel="sponsored noopener noreferrer nofollow"
+          aria-label="风月Ai"
+        >
+          <img
+            class="home-ad-img"
+            src="/static/uploads/ads/202612/4e471a7fd801e87fefefc282.webp"
+            alt="风月Ai"
+            width="640"
+            height="100"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="home-ad-badge">广告</span>
+        </a>
+        
+      </div>
+      
+      <div class="home-ad-slot">
+        
+        <a
+          class="home-ad-link"
+          href="https://tiktok.naooo.vip/1/gugu/index.html"
+          target="_blank" rel="sponsored noopener noreferrer nofollow"
+          aria-label="LoveNao"
+        >
+          <img
+            class="home-ad-img"
+            src="/static/uploads/ads/202612/ddbaeb47282f32c6e10b603d.webp"
+            alt="LoveNao"
+            width="640"
+            height="100"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="home-ad-badge">广告</span>
+        </a>
+        
+      </div>
+      
+      <div class="home-ad-slot">
+        
+        <a
+          class="home-ad-link"
+          href="https://l1.tytryty.com/dh1080"
+          target="_blank" rel="sponsored noopener noreferrer nofollow"
+          aria-label="拉哺拉哺"
+        >
+          <img
+            class="home-ad-img"
+            src="/static/uploads/ads/202612/cb49fd8c58b3fb42408b6cea.webp"
+            alt="拉哺拉哺"
+            width="640"
+            height="100"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="home-ad-badge">广告</span>
+        </a>
+        
+      </div>
+      
+    </div>
+  </section>
+  
+
+  <!-- Today's Quick Schedule Panel (Unified 14px card + Segmented Weekday Switcher) -->
+  <section class="home-sched-panel" id="homeSchedulePanel" aria-label="每日新番速览">
+    <div class="home-sched-head">
+      <div class="home-sched-title-wrap">
+        <h2 class="home-sched-title">每日新番</h2>
+        
+        <span class="home-sched-count" id="homeSchedDayCount">20 部</span>
+        
+      </div>
+
+      <div class="home-sched-seg" role="tablist" aria-label="按星期查看更新">
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-0"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="0"
+          data-day-count="10"
+          
+        ><span>周一</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-1"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="1"
+          data-day-count="7"
+          
+        ><span>周二</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-2"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="2"
+          data-day-count="8"
+          
+        ><span>周三</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-3"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="3"
+          data-day-count="5"
+          
+        ><span>周四</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-4"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="4"
+          data-day-count="9"
+          
+        ><span>周五</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-5"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
+          data-home-day-tab="5"
+          data-day-count="11"
+          
+        ><span>周六</span></button>
+        
+        <button
+          type="button"
+          role="tab"
+          id="homeSchedTab-6"
+          aria-selected="true"
+          tabindex="0"
+          class="home-sched-tab is-today"
+          data-home-day-tab="6"
+          data-day-count="20"
+          aria-label="今日（周日）" title="今日更新"
+        ><span class="home-sched-today-dot" aria-hidden="true"></span><span>周日</span></button>
+        
+      </div>
+
+      <div class="home-sched-links">
+        <a href="/season" class="home-sched-link">季度新番专题</a>
+        <span class="home-sched-link-sep" aria-hidden="true"></span>
+        <a href="/schedule" class="home-sched-link"><span>完整排期表</span><svg class="ui-chevron ui-chevron-right" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+      </div>
+    </div>
+
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-0"
+      data-home-day-panel="0"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/3S9kYoFYjCBY" class="home-sched-item" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 7 集</span>
+                
+              </div>
+              <div class="home-sched-name">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/YofL75BI883i" class="home-sched-item" title="来自远方">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/58/0c/636058_bDwNj.jpg" alt="来自远方" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">来自远方</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/lTfVT51XWODx" class="home-sched-item" title="女友的朋友">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/24/df/647220_cZZjY.jpg" alt="女友的朋友" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:05</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 8 集</span>
+                
+              </div>
+              <div class="home-sched-name">女友的朋友</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/HXcn1UqlVeM2" class="home-sched-item" title="黑暗召唤师在地下恋爱中">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg" alt="黑暗召唤师在地下恋爱中" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:20</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 10 集</span>
+                
+              </div>
+              <div class="home-sched-name">黑暗召唤师在地下恋爱中</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/EDyix8uGLIjj" class="home-sched-item" title="不擅交际的未亡人雪女与诅咒戒指">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg" alt="不擅交际的未亡人雪女与诅咒戒指" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:05</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 8 集</span>
+                
+              </div>
+              <div class="home-sched-name">不擅交际的未亡人雪女与诅咒戒指</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/gQwLKP1tH7J4" class="home-sched-item" title="青之芦苇 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/67/5a/555605_cLCw5.jpg" alt="青之芦苇 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">12:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">青之芦苇 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/5YpsfWouqjsH" class="home-sched-item" title="你好，我是受心上人所托来做恋爱药的魔女。">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/73/99/624923_4u99L.jpg" alt="你好，我是受心上人所托来做恋爱药的魔女。" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">你好，我是受心上人所托来做恋爱药的魔女。</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/R9MUgNmEdCSv" class="home-sched-item" title="转生哥布林有问题吗？">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/05/25/634587_8k4k7.jpg" alt="转生哥布林有问题吗？" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">转生哥布林有问题吗？</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Q1YS96tYgU8N" class="home-sched-item" title="罗梅莉亚战记">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/dc/f7/511936_XDkXO.jpg" alt="罗梅莉亚战记" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">罗梅莉亚战记</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/nmH01HrMzfdR" class="home-sched-item" title="PSYREN -决战游戏-">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/1b/1e/614640_ESMLl.jpg" alt="PSYREN -决战游戏-" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 9 集</span>
+                
+              </div>
+              <div class="home-sched-name">PSYREN -决战游戏-</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-1"
+      data-home-day-panel="1"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/iZVruipZy8lS" class="home-sched-item" title="魔法少女育成计划 restart">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/52/fe/418229_gcFij.jpg" alt="魔法少女育成计划 restart" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">魔法少女育成计划 restart</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/fmW7P813wfQa" class="home-sched-item" title="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg" alt="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:55</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/JTvyJ1DR1Ryy" class="home-sched-item" title="冷淡的佐藤同学只对我撒娇">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/39/84/634708_NnWAS.jpg" alt="冷淡的佐藤同学只对我撒娇" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">冷淡的佐藤同学只对我撒娇</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/jxRhKQy9BDDh" class="home-sched-item" title="超巡！超条前辈">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/c1/593565_nno0j.jpg" alt="超巡！超条前辈" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">超巡！超条前辈</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Xp6MweiATE8c" class="home-sched-item" title="幻想水浒传">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ee/12/541538_LxzAg.jpg" alt="幻想水浒传" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">幻想水浒传</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/UFKAGgUjbPh1" class="home-sched-item" title="战斗之魂[Re] 绝界之空">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/af/544378_j3ouu.jpg" alt="战斗之魂[Re] 绝界之空" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">战斗之魂[Re] 绝界之空</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/j9DH1aVLw4LV" class="home-sched-item" title="被放逐的作弊赋予魔术师享受随心所欲的第二人生。">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/3a/625799_ycox6.jpg" alt="被放逐的作弊赋予魔术师享受随心所欲的第二人生。" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">被放逐的作弊赋予魔术师享受随心所欲的第二人生。</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-2"
+      data-home-day-panel="2"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/ksLRIto19U4J" class="home-sched-item" title="弹珠汽水瓶里的千岁同学 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/83/49/584847_5nM0F.jpg" alt="弹珠汽水瓶里的千岁同学 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">弹珠汽水瓶里的千岁同学 第2部分</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/DcaN7jSNP6QV" class="home-sched-item" title="天是红河岸">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/11/b7/627648_huSQf.jpg" alt="天是红河岸" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:29</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">天是红河岸</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/24THP1uPHpMP" class="home-sched-item" title="暗机 DARK MACHINE">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/84/86/505550_OLQmz.jpg" alt="暗机 DARK MACHINE" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">02:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">暗机 DARK MACHINE</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/jJVNUWf7wX6e" class="home-sched-item" title="佐佐木与文鸟小哔 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/fc/aa/486456_XO5B0.jpg" alt="佐佐木与文鸟小哔 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">佐佐木与文鸟小哔 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/cCkwC3aPDuw3" class="home-sched-item" title="世界最强的魔女，就此开始">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/89/fc/646154_uQi81.jpg" alt="世界最强的魔女，就此开始" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">世界最强的魔女，就此开始</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/DSs0UlJysg4e" class="home-sched-item" title="侦探已经死了。 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/65/61/393010_EIOi9.jpg" alt="侦探已经死了。 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">侦探已经死了。 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/cAW3CODCCWq4" class="home-sched-item" title="魔法骑士雷阿斯">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/e1/6f/502123_IiVB6.jpg" alt="魔法骑士雷阿斯" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 10 集</span>
+                
+              </div>
+              <div class="home-sched-name">魔法骑士雷阿斯</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/O8WWiLIE5mTB" class="home-sched-item" title="转生就是剑 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ee/ed/412008_2PmNb.jpg" alt="转生就是剑 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">转生就是剑 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-3"
+      data-home-day-panel="3"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/E4PY5MDfh96M" class="home-sched-item" title="归还者的魔法要特别 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/1d/7c/471844_5G6H8.jpg" alt="归还者的魔法要特别 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">归还者的魔法要特别 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/RpzgA0kMCDXL" class="home-sched-item" title="新网球王子 U-17 世界杯 决赛成员选拔赛">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/58/86/586941_GOh8v.jpg" alt="新网球王子 U-17 世界杯 决赛成员选拔赛" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">新网球王子 U-17 世界杯 决赛成员选拔赛</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/FD8NLwKoJABL" class="home-sched-item" title="兽王武神丹帝拜恩">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/3b/a5/657778_7HXP5.jpg" alt="兽王武神丹帝拜恩" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">兽王武神丹帝拜恩</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/m0xHAFhlBLTO" class="home-sched-item" title="FX战士久留美">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/d3/99/622288_nmbC3.jpg" alt="FX战士久留美" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">FX战士久留美</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/9poMJFVJxKh7" class="home-sched-item" title="冰之城墙 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg" alt="冰之城墙 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">冰之城墙 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-4"
+      data-home-day-panel="4"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/xJ8rE4z05ssC" class="home-sched-item" title="遭到流放的转生重骑士凭借游戏知识大开无双">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/8f/47/511177_JOC1M.jpg" alt="遭到流放的转生重骑士凭借游戏知识大开无双" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 26 集</span>
+                
+              </div>
+              <div class="home-sched-name">遭到流放的转生重骑士凭借游戏知识大开无双</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/4jFUjNL0FxuP" class="home-sched-item" title="铁旅！meet with 铁道少女">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/b6/e8/590553_Xz5PO.jpg" alt="铁旅！meet with 铁道少女" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">铁旅！meet with 铁道少女</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/B0HX12W2qsBP" class="home-sched-item" title="黑化吧！圣女大人 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/77/63/650428_G3GgP.jpg" alt="黑化吧！圣女大人 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">黑化吧！圣女大人 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Lh3NLdCFhzOo" class="home-sched-item" title="冰剑的魔术师将要统一世界 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/2f/654294_ckrD9.jpg" alt="冰剑的魔术师将要统一世界 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:58</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">冰剑的魔术师将要统一世界 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/5UDKnx3FrmP5" class="home-sched-item" title="恶魔纹章">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/2d/77/612608_imf4d.jpg" alt="恶魔纹章" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 9 集</span>
+                
+              </div>
+              <div class="home-sched-name">恶魔纹章</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/WA0IkGWhcIiF" class="home-sched-item" title="苍蓝传承 威尔什&amp;榭达">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/e8/30/701782_CGGYY.jpg" alt="苍蓝传承 威尔什&amp;榭达" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:25</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">苍蓝传承 威尔什&amp;榭达</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Upb9DwNcDA1Y" class="home-sched-item" title="装备我最强">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/82/02/657656_z4b72.jpg" alt="装备我最强" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">装备我最强</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Kv56ayFHQ0pM" class="home-sched-item" title="药屋少女的呢喃 第三季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/55/e2/568244_e64dA.jpg" alt="药屋少女的呢喃 第三季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">药屋少女的呢喃 第三季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/4Vhd4bR4UAq1" class="home-sched-item" title="某暗部的少女共栖">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/1c/9b/537738_6rr67.jpg" alt="某暗部的少女共栖" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">某暗部的少女共栖</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-5"
+      data-home-day-panel="5"
+      hidden="until-found"
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/RENuVl560EmX" class="home-sched-item" title="萤火虫的出嫁">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/5c/04/621108_guUyJ.jpg" alt="萤火虫的出嫁" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">萤火虫的出嫁</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/SwIXPH27XrC1" class="home-sched-item" title="桃源暗鬼 ～日光・华严之泷篇～">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/70/c2/617948_Mm3mn.jpg" alt="桃源暗鬼 ～日光・华严之泷篇～" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">桃源暗鬼 ～日光・华严之泷篇～</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/8bI4XMURg9F8" class="home-sched-item" title="我家的弟弟们真是让您费心了">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/15/fb/613438_pJVpS.jpg" alt="我家的弟弟们真是让您费心了" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 24 集</span>
+                
+              </div>
+              <div class="home-sched-name">我家的弟弟们真是让您费心了</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/fXYPMHli8xAF" class="home-sched-item" title="东京复仇者 三天战争篇">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/0f/d4/499474_bheyE.jpg" alt="东京复仇者 三天战争篇" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">东京复仇者 三天战争篇</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/AT09LtHDij1W" class="home-sched-item" title="Keroro军曹☆">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/60/14/617273_dhFwZ.jpg" alt="Keroro军曹☆" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">09:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">Keroro军曹☆</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/QTR0RYIwkt3x" class="home-sched-item" title="朱色假面">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/3a/11/568525_ovn2M.jpg" alt="朱色假面" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">17:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">朱色假面</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/SF7mTlPgVyCi" class="home-sched-item" title="转生后的大圣女，极力隐瞒圣女的身份">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/61/81/542007_A8488.jpg" alt="转生后的大圣女，极力隐瞒圣女的身份" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">转生后的大圣女，极力隐瞒圣女的身份</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/XN82iOgF0xwW" class="home-sched-item" title="野生的大魔王出现了！第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/f9/ae/616808_F80Sl.jpg" alt="野生的大魔王出现了！第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">21:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">野生的大魔王出现了！第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/MB8TFRLGMU5y" class="home-sched-item" title="黑色五叶草 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/be/e7/567896_RWffW.jpg" alt="黑色五叶草 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">黑色五叶草 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/cGz81KsXSuHa" class="home-sched-item" title="僵尸搜寻中">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/00/586255_FcfsN.jpg" alt="僵尸搜寻中" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 10 集</span>
+                
+              </div>
+              <div class="home-sched-name">僵尸搜寻中</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/GVu92H7EA21B" class="home-sched-item" title="七叶树王国的七名骑士">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ed/4a/657084_PZj4J.jpg" alt="七叶树王国的七名骑士" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">七叶树王国的七名骑士</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+    <div
+      role="tabpanel"
+      aria-labelledby="homeSchedTab-6"
+      data-home-day-panel="6"
+      
+    >
+      <div class="home-sched-panel-inner">
+        
+        <div class="home-sched-grid">
+          
+          <a href="/watch/3TylfUHd9HC1" class="home-sched-item" title="至高之力">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/42/ae/636512_oOtDt.jpg" alt="至高之力" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">至高之力</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/KTMe3rfX8FPv" class="home-sched-item" title="魔法★探险家">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg" alt="魔法★探险家" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 13 集</span>
+                
+              </div>
+              <div class="home-sched-name">魔法★探险家</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/fJg3oucWKhI4" class="home-sched-item" title="乱马1/2 第三季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/7a/49/637802_YVTam.jpg" alt="乱马1/2 第三季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">00:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">乱马1/2 第三季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/wWdU9P1uMEPd" class="home-sched-item" title="学生会也有洞！">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" alt="学生会也有洞！" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">学生会也有洞！</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/9RhNSWSd8itH" class="home-sched-item" title="恐怖收集者">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/7b/a7/613256_fxVvG.jpg" alt="恐怖收集者" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">01:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">恐怖收集者</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Vk4JPDvlZ4JH" class="home-sched-item" title="用【循环利息】强制收回借出的魔力">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/15/11/606716_Om183.jpg" alt="用【循环利息】强制收回借出的魔力" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">02:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">用【循环利息】强制收回借出的魔力</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/RMm2BilUiE0H" class="home-sched-item" title="名侦探光之美少女！">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9a/85/611077_P5Pi5.jpg" alt="名侦探光之美少女！" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">09:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 36 集</span>
+                
+              </div>
+              <div class="home-sched-name">名侦探光之美少女！</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/2H7JYoEcceyY" class="home-sched-item" title="青之箱 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/f1/6c/548156_L3fC6.jpg" alt="青之箱 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">16:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">青之箱 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/WoBKMaRxwd0K" class="home-sched-item" title="夜樱家的大作战 第二季 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/95/5d/664389_zP36V.jpg" alt="夜樱家的大作战 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">16:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">夜樱家的大作战 第二季 第2部分</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/sBEev0rE0Wyn" class="home-sched-item" title="钻石王牌 act2 第二季 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/61/d5/664395_diPLi.jpg" alt="钻石王牌 act2 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">16:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">钻石王牌 act2 第二季 第2部分</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/K7X9naCCI0tL" class="home-sched-item" title="轻松优俊 Full Gate！">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/41/d3/697060_6ztHu.jpg" alt="轻松优俊 Full Gate！" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">20:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">轻松优俊 Full Gate！</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/89jEy6R6ESHM" class="home-sched-item" title="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/3e/fc/536270_51P45.jpg" alt="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/odiklcAOn0BM" class="home-sched-item" title="大叔喜欢可爱小玩意">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/d1/e7/605533_97NSn.jpg" alt="大叔喜欢可爱小玩意" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">大叔喜欢可爱小玩意</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/E4oALBCROhrW" class="home-sched-item" title="魔法姐妹露露特莉莉 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/44/ed/634210_O7aNK.jpg" alt="魔法姐妹露露特莉莉 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">魔法姐妹露露特莉莉 第2部分</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/esuJBBsTp3WN" class="home-sched-item" title="战车椅子">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/94/c9/636023_iF8j7.jpg" alt="战车椅子" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">战车椅子</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/9rWkYe8omV4P" class="home-sched-item" title="和没有信徒的女神大人一起攻略异世界">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/f9/621073_oFcZ3.jpg" alt="和没有信徒的女神大人一起攻略异世界" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">和没有信徒的女神大人一起攻略异世界</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/TO4AmJJOLZX4" class="home-sched-item" title="极致软弱千金小姐，不小心答应了精明未婚夫的赌局">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/39/bd/596771_y75Tw.jpg" alt="极致软弱千金小姐，不小心答应了精明未婚夫的赌局" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">极致软弱千金小姐，不小心答应了精明未婚夫的赌局</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/ALKfBOCoN9jc" class="home-sched-item" title="转生贵族凭鉴定技能扭转人生 第三季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/32/530104_8pzHh.jpg" alt="转生贵族凭鉴定技能扭转人生 第三季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:00</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">转生贵族凭鉴定技能扭转人生 第三季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/UEK5kRVMQIUX" class="home-sched-item" title="龙珠超 比鲁斯">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/0f/0f/623249_zCdly.jpg" alt="龙珠超 比鲁斯" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:15</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 11 集</span>
+                
+              </div>
+              <div class="home-sched-name">龙珠超 比鲁斯</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/DgeuTN6jD296" class="home-sched-item" title="杀手旅店 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/5d/8c/589775_QZq4Z.jpg" alt="杀手旅店 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">23:45</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">杀手旅店 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+        </div>
+        
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- Latest Updates Grid -->
+  <section class="section-block">
+    <div class="section-head">
+      <h2 class="section-title">最新更新</h2>
+      <a href="/anime" class="section-more"><span>全部番剧</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+    <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/7" title="学生会也有洞！">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/17/c7/554779_oPitO.jpg"
+              alt="学生会也有洞！海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 11 集</span>
+            <span class="badge-score">★ 7.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">学生会也有洞！</h3>
+            <div class="card-meta">2026 · 校园 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/58" title="黑色五叶草 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/be/e7/567896_RWffW.jpg"
+              alt="黑色五叶草 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 7.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">黑色五叶草 第二季</h3>
+            <div class="card-meta">2026 · 热血 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/90" title="名侦探柯南">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/01/88/899_REwVW.jpg"
+              alt="名侦探柯南海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 1284 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">名侦探柯南</h3>
+            <div class="card-meta">1996 · 推理 / 悬疑</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/2278" title="葬送的芙莉莲 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/0b/24/515759_qA1Zc.jpg"
+              alt="葬送的芙莉莲 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 10 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">葬送的芙莉莲 第二季</h3>
+            <div class="card-meta">2026 · 奇幻 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/1708" title="葬送的芙莉莲">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/13/c5/400602_ZI8Y9.jpg"
+              alt="葬送的芙莉莲海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 28 集</span>
+            <span class="badge-score">★ 8.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">葬送的芙莉莲</h3>
+            <div class="card-meta">2023 · 治愈 / 公路片</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/54" title="朱色假面">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/3a/11/568525_ovn2M.jpg"
+              alt="朱色假面海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">朱色假面</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/44" title="苍蓝传承 威尔什&amp;榭达">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e8/30/701782_CGGYY.jpg"
+              alt="苍蓝传承 威尔什&amp;榭达海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 4.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">苍蓝传承 威尔什&amp;榭达</h3>
+            <div class="card-meta">2026 · 奇幻 / 异世界</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/59" title="僵尸搜寻中">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/00/586255_FcfsN.jpg"
+              alt="僵尸搜寻中海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 10 集</span>
+            <span class="badge-score">★ 5.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">僵尸搜寻中</h3>
+            <div class="card-meta">2026 · 漫画改 / 末日</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/51" title="东京复仇者 三天战争篇">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/0f/d4/499474_bheyE.jpg"
+              alt="东京复仇者 三天战争篇海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 5.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">东京复仇者 三天战争篇</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/48" title="装备我最强">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/82/02/657656_z4b72.jpg"
+              alt="装备我最强海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">装备我最强</h3>
+            <div class="card-meta">2026 · 异世界 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/67" title="轻松优俊 Full Gate！">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/41/d3/697060_6ztHu.jpg"
+              alt="轻松优俊 Full Gate！海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">轻松优俊 Full Gate！</h3>
+            <div class="card-meta">2026 · 泡面番 / 搞笑</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/47" title="萤火虫的出嫁">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/5c/04/621108_guUyJ.jpg"
+              alt="萤火虫的出嫁海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">萤火虫的出嫁</h3>
+            <div class="card-meta">2026 · 恋爱 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+    </div>
+  </section>
+
+  <!-- Regional Curated Sections (SEO Internal Links) -->
+  <section class="section-block">
+    <div class="section-head">
+      <h2 class="section-title">日漫热播精选</h2>
+      <a href="/anime/jp" class="section-more"><span>更多日本动漫</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+    <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/7" title="学生会也有洞！">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" alt="学生会也有洞！海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 11 集</span>
+            <span class="badge-score">★ 7.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">学生会也有洞！</h3>
+            <div class="card-meta">2026 · 校园 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/14" title="不擅交际的未亡人雪女与诅咒戒指">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg" alt="不擅交际的未亡人雪女与诅咒戒指海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 8 集</span>
+            <span class="badge-score">★ 5.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">不擅交际的未亡人雪女与诅咒戒指</h3>
+            <div class="card-meta">2026 · 漫画改 / 泡面番</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/4" title="黑暗召唤师在地下恋爱中">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg" alt="黑暗召唤师在地下恋爱中海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 10 集</span>
+            <span class="badge-score">★ 6.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">黑暗召唤师在地下恋爱中</h3>
+            <div class="card-meta">2026 · 卖肉 / 恋爱</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/10" title="女友的朋友">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/24/df/647220_cZZjY.jpg" alt="女友的朋友海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 8 集</span>
+            <span class="badge-score">★ 4.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">女友的朋友</h3>
+            <div class="card-meta">2026 · 卖肉 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/8" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 7 集</span>
+            <span class="badge-score">★ 4.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</h3>
+            <div class="card-meta">2026 · 漫画改 / 僧侣档</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/38" title="遭到流放的转生重骑士凭借游戏知识大开无双">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/8f/47/511177_JOC1M.jpg" alt="遭到流放的转生重骑士凭借游戏知识大开无双海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 26 集</span>
+            <span class="badge-score">★ 4.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">遭到流放的转生重骑士凭借游戏知识大开无双</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+          </div>
+        </a>
+      </article>
+      
+    </div>
+  </section>
+
+  <section class="section-block">
+    <div class="section-head">
+      <h2 class="section-title">国漫高分佳作</h2>
+      <a href="/anime/cn" class="section-more"><span>更多国漫</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    </div>
+    <div class="anime-grid">
+      
+    </div>
+  </section>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="brand-logo footer-brand-logo" aria-label="AnimeX 首页">
+            
+            <span class="brand-wordmark">Anime<span class="brand-accent">X</span></span>
+            
+          </a>
+          <p class="footer-tagline">高清在线番剧与同好追番社区，聚合每日新番更新排期、实时弹幕互动与口碑点评。</p>
+        </div>
+
+        <nav class="footer-col" aria-label="番剧发现">
+          <div class="footer-col-title">番剧发现</div>
+          <ul class="footer-link-list">
+            <li><a href="/">首页推荐</a></li>
+            <li><a href="/anime">全部番剧库</a></li>
+            <li><a href="/season">季度新番专题</a></li>
+            <li><a href="/schedule">新番排期表</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="地区与榜单">
+          <div class="footer-col-title">地区与榜单</div>
+          <ul class="footer-link-list">
+            <li><a href="/anime/jp">日本动漫</a></li>
+            <li><a href="/anime/cn">国产动漫</a></li>
+            <li><a href="/anime/west">欧美动漫</a></li>
+            <li><a href="/anime?sort=plays" rel="nofollow">热门播放榜</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="索引与社区">
+          <div class="footer-col-title">索引与订阅</div>
+          <ul class="footer-link-list">
+            <li><a href="/sitemap.xml">Sitemap 站点地图</a></li>
+            <li><a href="/rss.xml">RSS 实时订阅</a></li>
+            <li><a href="/llms.txt">LLMs.txt 索引</a></li>
+            <li><a href="/download">APP 客户端下载</a></li>
+            <li><a href="/chat" rel="nofollow">社区频道</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-footer-bottom">
+        <div class="footer-copy">© AnimeX · animex.wang</div>
+        <div class="footer-meta-links">
+          <span class="footer-meta-note">支持亮暗主题自适应</span>
+          <span class="footer-meta-sep" aria-hidden="true">·</span>
+          <a href="/user" rel="nofollow">个人中心</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="mobile-bottom-nav" aria-label="移动端底部导航">
+    <a href="/" class="mobile-tab active" aria-current="page">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>首页</span>
+    </a>
+    <a href="/anime" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+      <span>番剧库</span>
+    </a>
+    <a href="/schedule" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+      <span>排期表</span>
+    </a>
+    <a href="/chat" rel="nofollow" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span>频道</span>
+    </a>
+    <a href="/user" rel="nofollow" class="mobile-tab">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      <span>我的</span>
+    </a>
+  </nav>
+
+  <!-- Native Modal Dialog (closedby="none": strictly closes only via X or Cancel button) -->
+  <dialog id="authDialog" class="auth-dialog" closedby="none" aria-labelledby="authDialogTitle">
+    <div class="dialog-head review-dialog-head">
+      <h2 id="authDialogTitle" class="dialog-title">登录 / 注册 AnimeX</h2>
+      <button type="button" class="review-dialog-close" id="closeAuthDialogBtn" aria-label="关闭登录弹窗">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="auth-mode-tabs" role="tablist" aria-label="登录方式">
+      <button type="button" class="auth-mode-tab active" id="authTabPwd" role="tab" aria-selected="true" aria-controls="authPwdPanel">账号密码</button>
+      <button type="button" class="auth-mode-tab" id="authTabQr" role="tab" aria-selected="false" aria-controls="authQrPanel">App 扫码登录</button>
+    </div>
+
+    <div class="auth-panels-stack">
+      <div id="authPwdPanel" class="auth-mode-panel" role="tabpanel" aria-labelledby="authTabPwd">
+        <p class="auth-intro">
+          未注册用户名将自动创建账号并分配随机昵称（可在个人中心修改），解锁<strong>实时弹幕、社区评论、云端追番同步</strong>。
+        </p>
+        <form id="authForm" class="auth-panel-form">
+          <div class="form-field">
+            <label class="form-label" for="authIdentifier">用户名</label>
+            <span id="authUsernameHint" class="form-hint">长度 4-16 位，支持中英文、数字、下划线或连字符</span>
+            <input
+              type="text"
+              id="authIdentifier"
+              name="username"
+              class="form-input"
+              minlength="4"
+              maxlength="16"
+              autocomplete="username"
+              spellcheck="false"
+              autocorrect="off"
+              autocapitalize="off"
+              enterkeyhint="next"
+              aria-describedby="authUsernameHint"
+              placeholder="输入 4-16 位用户名"
+              required
+            >
+            <div class="form-field-err">请输入 4-16 位有效用户名（不含空格）</div>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="authPassword">密码</label>
+            <span id="authPasswordHint" class="form-hint">长度 8-20 位，仅限英文字母、数字与常见符号（不含空格与中文）</span>
+            <div class="auth-pwd-wrap">
+              <input
+                type="password"
+                id="authPassword"
+                name="password"
+                class="form-input"
+                minlength="8"
+                maxlength="20"
+                autocomplete="current-password"
+                enterkeyhint="done"
+                aria-describedby="authPasswordHint"
+                placeholder="输入 8-20 位密码（不含中文与空格）"
+                required
+              >
+              <button
+                type="button"
+                class="auth-pwd-toggle"
+                id="authPwdToggleBtn"
+                aria-label="显示密码"
+                aria-pressed="false"
+                aria-controls="authPassword"
+              >
+                <svg class="auth-pwd-eye-show" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="auth-pwd-eye-hide" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"/><path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"/><path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"/><path d="m2 2 20 20"/></svg>
+              </button>
+            </div>
+            <div class="form-field-err">请输入 8-20 位密码（不含空格）</div>
+          </div>
+          <div id="authErrorMsg" class="auth-error-msg" role="alert"></div>
+          <div class="auth-panel-actions">
+            <button type="submit" class="review-dialog-btn is-primary auth-action-grow" id="authSubmitBtn">立即登录 / 注册</button>
+            <button type="button" class="review-dialog-btn" id="cancelAuthBtn">取消</button>
+          </div>
+        </form>
+      </div>
+
+      <div id="authQrPanel" class="auth-mode-panel auth-qr-panel is-hidden" role="tabpanel" aria-labelledby="authTabQr" inert>
+        <div class="auth-qr-body">
+          <div class="auth-qr-stage">
+            <div class="auth-qr-box" id="authQrBox">
+              <div id="authQrSvgMount" class="auth-qr-svg-mount">
+                <span class="auth-qr-loading">正在生成二维码…</span>
+              </div>
+              <div id="authQrScannerBox" class="auth-qr-scanner-overlay" hidden>
+                <span class="user-avatar auth-qr-scanner-avatar" id="authQrScannerAvatar">U</span>
+                <strong id="authQrScannerName" class="auth-qr-scanner-name">已扫码</strong>
+                <span class="auth-qr-scanner-hint">请在手机 App 点击确认</span>
+              </div>
+              <div id="authQrOverlay" class="auth-qr-overlay" hidden>
+                <div id="authQrOverlayText" class="auth-qr-overlay-text">二维码已过期</div>
+                <button type="button" class="auth-qr-overlay-btn" id="authQrRefreshBtn">刷新二维码</button>
+              </div>
+            </div>
+          </div>
+
+          <p id="authQrStatusText" class="auth-qr-status" role="status" aria-live="polite">
+            打开 AnimeX 手机客户端「扫一扫」，快捷安全登录网页端
+          </p>
+        </div>
+
+        <div class="auth-panel-actions">
+          <button type="button" class="review-dialog-btn auth-action-grow" id="authQrManualRefreshBtn">刷新二维码</button>
+          <button type="button" class="review-dialog-btn" id="cancelQrAuthBtn">取消</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Unified Styled Confirm / Notice Modal (replaces native browser confirm/alert site-wide) -->
+  <dialog id="appConfirmDialog" class="auth-dialog confirm-dialog" closedby="none" aria-labelledby="appConfirmTitle">
+    <div class="dialog-head review-dialog-head">
+      <h2 id="appConfirmTitle" class="dialog-title">操作确认</h2>
+      <button type="button" class="review-dialog-close" id="appConfirmCloseBtn" aria-label="关闭弹窗">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <p id="appConfirmMsg" class="confirm-dialog-msg"></p>
+    <div class="confirm-dialog-actions">
+      <button type="button" class="review-dialog-btn" id="appConfirmCancelBtn">取消</button>
+      <button type="button" class="review-dialog-btn is-primary" id="appConfirmOkBtn">确认</button>
+    </div>
+  </dialog>
+
+  <!-- Shared 5-State Follow Status Popover (plain button-group popover per modern-web-guidance) -->
+  <div id="followStatusPopover" popover="auto" class="follow-status-popover" aria-label="选择追番状态">
+    <div class="follow-popover-title">标记追番状态</div>
+    <button type="button" class="follow-popover-opt" data-follow-opt="watching"><span class="follow-dot is-watching" aria-hidden="true"></span><span>在看</span><span class="follow-opt-desc">追更提醒</span></button>
+    <button type="button" class="follow-popover-opt" data-follow-opt="want"><span class="follow-dot is-want" aria-hidden="true"></span><span>想看</span><span class="follow-opt-desc">加入计划</span></button>
+    <button type="button" class="follow-popover-opt" data-follow-opt="watched"><span class="follow-dot is-watched" aria-hidden="true"></span><span>看过</span><span class="follow-opt-desc">已补完归档</span></button>
+    <button type="button" class="follow-popover-opt" data-follow-opt="on_hold"><span class="follow-dot is-on-hold" aria-hidden="true"></span><span>搁置</span><span class="follow-opt-desc">暂时停看</span></button>
+    <button type="button" class="follow-popover-opt" data-follow-opt="dropped"><span class="follow-dot is-dropped" aria-hidden="true"></span><span>抛弃</span><span class="follow-opt-desc">不再追更</span></button>
+    <div class="follow-popover-divider" id="followPopoverRemoveDivider" hidden></div>
+    <button type="button" class="follow-popover-opt is-remove" id="followPopoverRemoveBtn" data-follow-opt="none" hidden><span>取消追番</span></button>
+  </div>
+
+  <!-- Global Unified 7-Target Community Report Dialog (Uses shadcn-select per AGENTS.md) -->
+  <dialog id="globalReportDialog" class="auth-dialog review-composer-dialog" closedby="none" aria-labelledby="globalReportTitle">
+    <div class="dialog-head review-dialog-head">
+      <h2 id="globalReportTitle" class="dialog-title">提交社区举报</h2>
+      <button type="button" class="review-dialog-close" id="globalReportCloseBtn" aria-label="关闭弹窗">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <form id="globalReportForm" class="client-dialog-form review-composer-form">
+      <input type="hidden" id="globalReportTargetType">
+      <input type="hidden" id="globalReportTargetId">
+      <input type="hidden" id="globalReportTargetUid">
+      <div class="report-target-preview" id="globalReportPreview" hidden></div>
+      <div class="form-field">
+        <label class="form-label" for="globalReportReason">举报原因</label>
+        <select id="globalReportReason" class="shadcn-select" aria-label="举报原因">
+          <button type="button"><selectedcontent></selectedcontent></button>
+          <option value="spoiler">剧透未打码（影响追番体验）</option>
+          <option value="spam">广告引流 / 无意义刷屏</option>
+          <option value="abuse">人身攻击 / 恶意引战辱骂</option>
+          <option value="nsfw">色情低俗 / 血腥暴力</option>
+          <option value="illegal">违法违规 / 涉政敏感内容</option>
+          <option value="impersonation">侵权 / 冒充官方或他人</option>
+          <option value="other">其他违规行为</option>
+        </select>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="globalReportDetail">补充说明（选填）</label>
+        <textarea id="globalReportDetail" class="form-input review-composer-input" rows="3" maxlength="240" placeholder="可简单说明具体违规情况，方便管理员快速核查；处理结果将通过系统通知告知"></textarea>
+      </div>
+      <div class="review-composer-foot">
+        <button type="button" class="review-dialog-btn" id="globalReportCancelBtn">取消</button>
+        <button type="submit" class="review-dialog-btn is-danger" id="globalReportSubmitBtn">提交举报</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Global System Announcement Modal (Matches Login Dialog; supports auto-popup & light-dismiss) -->
+  <dialog id="announcementViewerDialog" class="auth-dialog ann-viewer-dialog" closedby="any" aria-labelledby="annViewerTitle">
+    <div class="dialog-head review-dialog-head">
+      <div class="ann-viewer-head-meta">
+        <span class="notif-cat-badge is-cat-system" id="annViewerBadge">系统公告</span>
+        <h2 id="annViewerTitle" class="dialog-title">站内公告</h2>
+      </div>
+      <button type="button" class="review-dialog-close" id="annViewerCloseBtn" aria-label="关闭公告">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div class="ann-viewer-time" id="annViewerTime"></div>
+    <div class="ann-viewer-body" id="annViewerBody"></div>
+    <div class="ann-viewer-images" id="annViewerImages" hidden></div>
+    <div class="review-composer-foot ann-viewer-foot">
+      <button type="button" class="review-dialog-btn" id="annViewerLaterBtn" hidden>稍后再看</button>
+      <button type="button" class="review-dialog-btn is-brand" id="annViewerOkBtn" autofocus>我知道了</button>
+    </div>
+  </dialog>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  
+  <script src="/static/js/shadcn-select.js?v=20261208-4" defer></script>
+  <script src="/static/js/app.js?v=20261220-1" defer></script>
+  
 </body>
 </html>
