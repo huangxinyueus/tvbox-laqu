@@ -74,7 +74,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/17/c7/554779_oPitO.jpg","name":"学生会也有洞！","position":3,"url":"https://animex.wang/anime/7"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/be/e7/567896_RWffW.jpg","name":"黑色五叶草 第二季","position":4,"url":"https://animex.wang/anime/58"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/88/899_REwVW.jpg","name":"名侦探柯南","position":5,"url":"https://animex.wang/anime/90"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0b/24/515759_qA1Zc.jpg","name":"葬送的芙莉莲 第二季","position":6,"url":"https://animex.wang/anime/2278"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/13/c5/400602_ZI8Y9.jpg","name":"葬送的芙莉莲","position":7,"url":"https://animex.wang/anime/1708"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/3a/11/568525_ovn2M.jpg","name":"朱色假面","position":8,"url":"https://animex.wang/anime/54"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/e8/30/701782_CGGYY.jpg","name":"苍蓝传承 威尔什\u0026榭达","position":9,"url":"https://animex.wang/anime/44"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/00/586255_FcfsN.jpg","name":"僵尸搜寻中","position":10,"url":"https://animex.wang/anime/59"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/d4/499474_bheyE.jpg","name":"东京复仇者 三天战争篇","position":11,"url":"https://animex.wang/anime/51"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/82/02/657656_z4b72.jpg","name":"装备我最强","position":12,"url":"https://animex.wang/anime/48"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
   
 
-  <link rel="stylesheet" href="/static/css/app.css?v=20261227-1">
+  <link rel="stylesheet" href="/static/css/app.css?v=20261227-4">
   <script async src="https://01a2ac76-0998-7a85-9709-0cb7d02a52ca.spst2.com/ustat.js"></script>
 </head>
 <body data-logged-in="0">
@@ -447,93 +447,93 @@
   
 
   
-  <section class="home-ad-strip" aria-label="推广广告">
-    <div class="home-ad-grid">
+  <section class="home-showcase-strip" aria-label="精选推荐">
+    <div class="home-showcase-grid">
       
-      <div class="home-ad-slot">
+      <div class="home-showcase-item">
         
         <a
-          class="home-ad-link"
+          class="home-showcase-card"
           href="https://heropartyai.com?rf=5231c8d0"
           target="_blank" rel="sponsored noopener noreferrer nofollow"
           aria-label="DZMM"
         >
           <img
-            class="home-ad-img"
-            src="/static/uploads/ads/202612/09daf275998474a6dc3d4fba.webp"
+            class="home-showcase-img"
+            src="/static/uploads/showcase/202612/09daf275998474a6dc3d4fba.webp"
             alt="DZMM"
             width="640"
             height="100"
             loading="lazy"
             decoding="async"
           />
-          <span class="home-ad-badge">广告</span>
+          <span class="home-showcase-tag">广告</span>
         </a>
         
       </div>
       
-      <div class="home-ad-slot">
+      <div class="home-showcase-item">
         
         <a
-          class="home-ad-link"
+          class="home-showcase-card"
           href="https://ifengyue.online?ref_id=b20ea552-c0b7-4376-8009-9a03e612c263"
           target="_blank" rel="sponsored noopener noreferrer nofollow"
           aria-label="风月Ai"
         >
           <img
-            class="home-ad-img"
-            src="/static/uploads/ads/202612/4e471a7fd801e87fefefc282.webp"
+            class="home-showcase-img"
+            src="/static/uploads/showcase/202612/4e471a7fd801e87fefefc282.webp"
             alt="风月Ai"
             width="640"
             height="100"
             loading="lazy"
             decoding="async"
           />
-          <span class="home-ad-badge">广告</span>
+          <span class="home-showcase-tag">广告</span>
         </a>
         
       </div>
       
-      <div class="home-ad-slot">
+      <div class="home-showcase-item">
         
         <a
-          class="home-ad-link"
+          class="home-showcase-card"
           href="https://tiktok.naooo.vip/1/gugu/index.html"
           target="_blank" rel="sponsored noopener noreferrer nofollow"
           aria-label="LoveNao"
         >
           <img
-            class="home-ad-img"
-            src="/static/uploads/ads/202612/ddbaeb47282f32c6e10b603d.webp"
+            class="home-showcase-img"
+            src="/static/uploads/showcase/202612/ddbaeb47282f32c6e10b603d.webp"
             alt="LoveNao"
             width="640"
             height="100"
             loading="lazy"
             decoding="async"
           />
-          <span class="home-ad-badge">广告</span>
+          <span class="home-showcase-tag">广告</span>
         </a>
         
       </div>
       
-      <div class="home-ad-slot">
+      <div class="home-showcase-item">
         
         <a
-          class="home-ad-link"
+          class="home-showcase-card"
           href="https://l1.tytryty.com/dh1080"
           target="_blank" rel="sponsored noopener noreferrer nofollow"
           aria-label="拉哺拉哺"
         >
           <img
-            class="home-ad-img"
-            src="/static/uploads/ads/202612/cb49fd8c58b3fb42408b6cea.webp"
+            class="home-showcase-img"
+            src="/static/uploads/showcase/202612/cb49fd8c58b3fb42408b6cea.webp"
             alt="拉哺拉哺"
             width="640"
             height="100"
             loading="lazy"
             decoding="async"
           />
-          <span class="home-ad-badge">广告</span>
+          <span class="home-showcase-tag">广告</span>
         </a>
         
       </div>
@@ -1755,14 +1755,14 @@
             
           </a>
           
-          <a href="/watch/wWdU9P1uMEPd" class="home-sched-item" title="学生会也有洞！">
+          <a href="/watch/15GDqikaPLeZ" class="home-sched-item" title="学生会也有洞！">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" alt="学生会也有洞！" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">01:00</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
               <div class="home-sched-name">学生会也有洞！</div>
@@ -2107,7 +2107,7 @@
               referrerpolicy="no-referrer"
             >
             
-            <span class="badge-ep is-ongoing">更新至第 11 集</span>
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
             <span class="badge-score">★ 7.8</span>
           </div>
           <div class="card-body">
@@ -2397,7 +2397,7 @@
           <div class="poster-box">
             <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/17/c7/554779_oPitO.jpg" alt="学生会也有洞！海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             
-            <span class="badge-ep is-ongoing">更新至第 11 集</span>
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
             <span class="badge-score">★ 7.8</span>
           </div>
           <div class="card-body">
@@ -2418,6 +2418,21 @@
           <div class="card-body">
             <h3 class="card-title">不擅交际的未亡人雪女与诅咒戒指</h3>
             <div class="card-meta">2026 · 漫画改 / 泡面番</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/8" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 7 集</span>
+            <span class="badge-score">★ 4.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</h3>
+            <div class="card-meta">2026 · 漫画改 / 僧侣档</div>
           </div>
         </a>
       </article>
@@ -2453,31 +2468,16 @@
       </article>
       
       <article class="anime-card">
-        <a href="/anime/8" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
+        <a href="/anime/2296" title="茉莉花酱的好感度正在崩坏">
           <div class="poster-box">
-            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/50/ac/609183_hr8ZH.jpg" alt="茉莉花酱的好感度正在崩坏海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             
-            <span class="badge-ep is-ongoing">更新至第 7 集</span>
-            <span class="badge-score">★ 4.6</span>
+            <span class="badge-ep">全 8 集</span>
+            <span class="badge-score">★ 4.5</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</h3>
-            <div class="card-meta">2026 · 漫画改 / 僧侣档</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/38" title="遭到流放的转生重骑士凭借游戏知识大开无双">
-          <div class="poster-box">
-            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/8f/47/511177_JOC1M.jpg" alt="遭到流放的转生重骑士凭借游戏知识大开无双海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            
-            <span class="badge-ep is-ongoing">更新至第 26 集</span>
-            <span class="badge-score">★ 4.8</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">遭到流放的转生重骑士凭借游戏知识大开无双</h3>
-            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+            <h3 class="card-title">茉莉花酱的好感度正在崩坏</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
           </div>
         </a>
       </article>
@@ -2598,7 +2598,7 @@
         <form id="authForm" class="auth-panel-form">
           <div class="form-field">
             <label class="form-label" for="authIdentifier">用户名</label>
-            <span id="authUsernameHint" class="form-hint">长度 4-16 位，支持中英文、数字、下划线或连字符</span>
+            <span id="authUsernameHint" class="form-hint">长度 4-16 位，新注册仅支持英文字母、数字、下划线或连字符（原中文用户名可正常登录）</span>
             <input
               type="text"
               id="authIdentifier"
@@ -2776,7 +2776,7 @@
 
   
   <script src="/static/js/shadcn-select.js?v=20261208-4" defer></script>
-  <script src="/static/js/app.js?v=20261220-1" defer></script>
+  <script src="/static/js/app.js?v=20261227-2" defer></script>
   
 </body>
 </html>

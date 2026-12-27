@@ -154,6 +154,10 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/dongzuopian/30277.html'>
+            鬼影战士            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
                     <li><a href='/donghuapian/14194.html'>
@@ -190,10 +194,6 @@ document.getElementById(obj).style.display="none";
             最后，一根稻草托起了下巴            </a></li>
                     <li><a href='/juqingpian/30266.html'>
             一种浪潮            </a></li>
-                    <li><a href='/juqingpian/30265.html'>
-            云边孤桥            </a></li>
-                    <li><a href='/xijupian/30264.html'>
-            克里夫·布斯的惊险再冒险            </a></li>
                   </ul>
         <ul class="hide">
                     <li><a href='/dianshiju/guoju/30276.html'>
@@ -238,6 +238,10 @@ document.getElementById(obj).style.display="none";
             12 12 12 第一季全            </a></li>
                   </ul>
         <ul class="hide">
+                    <li><a href='/dongzuopian/30277.html'>
+            鬼影战士            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
                     <li><a href='/donghuapian/13804.html'>
             凡人修仙传            </a></li>
                     <li><a href='/dianshiju/guoju/30276.html'>
@@ -274,10 +278,6 @@ document.getElementById(obj).style.display="none";
             瞒天劫2            </a></li>
                     <li><a href='/juqingpian/30248.html'>
             寒夜怪谈            </a></li>
-                    <li><a href='/dianshiju/rihanju/30244.html'>
-            国民Quiz[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/30160.html'>
-            第二个信号            </a></li>
                   </ul>
       </div>
     </div>
@@ -305,6 +305,56 @@ document.getElementById(obj).style.display="none";
 <script src="/lightbox.js"></script>
 <ul id="post_container" class="masonry clearfix">
 							<li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dongzuopian/30277.html" class="zoom" rel="bookmark" title="鬼影战士">
+                            
+								<img src="https://www.66tutup.com/2026/5373.jpg" alt="鬼影战士" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dongzuopian/30277.html" rel="bookmark" title="鬼影战士">鬼影战士</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　鬼影战士 Ghost Soldier◉　译　　名　Archangel / 大天使 / 幽灵天使 / 鬼影杀神(港)◉　年　　代　2026◉　产　　地　美国◉　类　　别　剧情 / 动作◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-27</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dongzuopian/30277.html#respond" title="《鬼影战士》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/kehuanpian/30225.html" class="zoom" rel="bookmark" title="复联5">
+                            
+								<img src="https://www.66tutup.com/2026/5229.jpg" alt="复联5" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/kehuanpian/30225.html" rel="bookmark" title="复联5">复联5</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　复仇者联盟5 Avengers: Doomsday◉　译　　名　Avengers 5&amp;amp;lrm; / Avengers: The Kang Dynasty&amp;amp;lrm; / 复仇者联盟5：康之王朝 / 复仇者联盟5：征服王朝 / 复仇                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2026-12-27</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/kehuanpian/30225.html#respond" title="《复联5》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kehuanpian/" title="查看科幻片中的全部文章" rel="category tag">科幻片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
                         <a href="/donghuapian/13804.html" class="zoom" rel="bookmark" title="凡人修仙传">
@@ -702,56 +752,6 @@ document.getElementById(obj).style.display="none";
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/oumeiju/30255.html#respond" title="《反常的世界[全集]》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/oumeiju/" title="查看欧美剧中的全部文章" rel="category tag">欧美剧</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30249.html" class="zoom" rel="bookmark" title="瞒天劫2">
-                            
-								<img src="https://www.66tutup.com/2026/5310.jpg" alt="瞒天劫2" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30249.html" rel="bookmark" title="瞒天劫2">瞒天劫2</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　瞒天劫2 Chor Nikal Ke Bhaga 2◉　译　　名　Chor Nikal Ke Bhaga sequel / चोर निकल के भागा २ / 瞒天劫续集◉　年　　代　2026◉　产　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-23</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30249.html#respond" title="《瞒天劫2》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30248.html" class="zoom" rel="bookmark" title="寒夜怪谈">
-                            
-								<img src="https://www.66tutup.com/2026/5302.jpg" alt="寒夜怪谈" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30248.html" rel="bookmark" title="寒夜怪谈">寒夜怪谈</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　寒夜怪谈 Ebenezer◉　译　　名　Ebenezer: A Christmas Carol / 圣诞惊奇夜(台) / 埃比尼泽 / 埃比尼泽：圣诞颂歌 / 衰鬼圣诞颂(港)◉　年　　代　2026◉　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-23</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30248.html#respond" title="《寒夜怪谈》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
     				</div>
                </div>
     		</li>
