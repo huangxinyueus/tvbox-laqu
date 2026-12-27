@@ -71,10 +71,10 @@
   <meta name="twitter:image:alt" content="AnimeX 高清动漫在线观看">
 
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/17/c7/554779_oPitO.jpg","name":"学生会也有洞！","position":3,"url":"https://animex.wang/anime/7"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/be/e7/567896_RWffW.jpg","name":"黑色五叶草 第二季","position":4,"url":"https://animex.wang/anime/58"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/88/899_REwVW.jpg","name":"名侦探柯南","position":5,"url":"https://animex.wang/anime/90"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0b/24/515759_qA1Zc.jpg","name":"葬送的芙莉莲 第二季","position":6,"url":"https://animex.wang/anime/2278"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/13/c5/400602_ZI8Y9.jpg","name":"葬送的芙莉莲","position":7,"url":"https://animex.wang/anime/1708"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/3a/11/568525_ovn2M.jpg","name":"朱色假面","position":8,"url":"https://animex.wang/anime/54"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/e8/30/701782_CGGYY.jpg","name":"苍蓝传承 威尔什\u0026榭达","position":9,"url":"https://animex.wang/anime/44"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/00/586255_FcfsN.jpg","name":"僵尸搜寻中","position":10,"url":"https://animex.wang/anime/59"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/d4/499474_bheyE.jpg","name":"东京复仇者 三天战争篇","position":11,"url":"https://animex.wang/anime/51"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/82/02/657656_z4b72.jpg","name":"装备我最强","position":12,"url":"https://animex.wang/anime/48"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/ec/f9/621073_oFcZ3.jpg","name":"和没有信徒的女神大人一起攻略异世界","position":3,"url":"https://animex.wang/anime/74"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/3e/fc/536270_51P45.jpg","name":"一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活","position":4,"url":"https://animex.wang/anime/68"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/61/d5/664395_diPLi.jpg","name":"钻石王牌 act2 第二季 第2部分","position":5,"url":"https://animex.wang/anime/66"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/95/5d/664389_zP36V.jpg","name":"夜樱家的大作战 第二季 第2部分","position":6,"url":"https://animex.wang/anime/65"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/ed/4a/657084_PZj4J.jpg","name":"七叶树王国的七名骑士","position":7,"url":"https://animex.wang/anime/55"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/17/c7/554779_oPitO.jpg","name":"学生会也有洞！","position":8,"url":"https://animex.wang/anime/7"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/be/e7/567896_RWffW.jpg","name":"黑色五叶草 第二季","position":9,"url":"https://animex.wang/anime/58"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/88/899_REwVW.jpg","name":"名侦探柯南","position":10,"url":"https://animex.wang/anime/90"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0b/24/515759_qA1Zc.jpg","name":"葬送的芙莉莲 第二季","position":11,"url":"https://animex.wang/anime/2278"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/13/c5/400602_ZI8Y9.jpg","name":"葬送的芙莉莲","position":12,"url":"https://animex.wang/anime/1708"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
   
 
-  <link rel="stylesheet" href="/static/css/app.css?v=20261227-4">
+  <link rel="stylesheet" href="/static/css/app.css?v=20261227-5">
   <script async src="https://01a2ac76-0998-7a85-9709-0cb7d02a52ca.spst2.com/ustat.js"></script>
 </head>
 <body data-logged-in="0">
@@ -338,7 +338,7 @@
               <div class="hero-eyebrow">
                 <span class="hero-eyebrow-status">
                   <span class="hero-status-dot is-ongoing" aria-hidden="true"></span>
-                  本季热播 · 更新至第 11 集
+                  本季热播 · 更新至第 12 集
                 </span>
                 <span class="hero-eyebrow-sep" aria-hidden="true">·</span>
                 <span class="hero-eyebrow-score">★ 6.3</span>
@@ -362,9 +362,9 @@
 突然有一天，因为父母去海外工作，千夏来到猪股家中寄居，二人的关系从晨练同伴逐渐升温。
 兼顾着社团活动、恋爱、和学习，让大喜无法忘记的崭新季节拉开了帷幕——</p>
               <div class="hero-slide-actions">
-                <a href="/watch/2H7JYoEcceyY" class="btn hero-btn-play">
+                <a href="/watch/1syRXMI3vO3x" class="btn hero-btn-play">
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
-                  <span>立即播放 第 11 集</span>
+                  <span>立即播放 第 12 集</span>
                 </a>
                 <a href="/anime/32" class="btn hero-btn-glass">查看详情</a>
                 <button type="button" class="btn hero-btn-glass" data-follow-btn="32">
@@ -422,7 +422,7 @@
             >
             <span class="hero-thumb-meta">
               <span class="hero-thumb-title">青之箱 第二季</span>
-              <span class="hero-thumb-sub">更新至第 11 集</span>
+              <span class="hero-thumb-sub">更新至第 12 集</span>
             </span>
             <span class="hero-thumb-progress" aria-hidden="true"></span>
           </button>
@@ -548,7 +548,7 @@
       <div class="home-sched-title-wrap">
         <h2 class="home-sched-title">每日新番</h2>
         
-        <span class="home-sched-count" id="homeSchedDayCount">20 部</span>
+        <span class="home-sched-count" id="homeSchedDayCount">10 部</span>
         
       </div>
 
@@ -558,13 +558,13 @@
           type="button"
           role="tab"
           id="homeSchedTab-0"
-          aria-selected="false"
-          tabindex="-1"
-          class="home-sched-tab"
+          aria-selected="true"
+          tabindex="0"
+          class="home-sched-tab is-today"
           data-home-day-tab="0"
           data-day-count="10"
-          
-        ><span>周一</span></button>
+          aria-label="今日（周一）" title="今日更新"
+        ><span class="home-sched-today-dot" aria-hidden="true"></span><span>周一</span></button>
         
         <button
           type="button"
@@ -630,13 +630,13 @@
           type="button"
           role="tab"
           id="homeSchedTab-6"
-          aria-selected="true"
-          tabindex="0"
-          class="home-sched-tab is-today"
+          aria-selected="false"
+          tabindex="-1"
+          class="home-sched-tab"
           data-home-day-tab="6"
           data-day-count="20"
-          aria-label="今日（周日）" title="今日更新"
-        ><span class="home-sched-today-dot" aria-hidden="true"></span><span>周日</span></button>
+          
+        ><span>周日</span></button>
         
       </div>
 
@@ -652,7 +652,7 @@
       role="tabpanel"
       aria-labelledby="homeSchedTab-0"
       data-home-day-panel="0"
-      hidden="until-found"
+      
     >
       <div class="home-sched-panel-inner">
         
@@ -1664,14 +1664,14 @@
             
           </a>
           
-          <a href="/watch/GVu92H7EA21B" class="home-sched-item" title="七叶树王国的七名骑士">
+          <a href="/watch/ulLjW2hlRUoO" class="home-sched-item" title="七叶树王国的七名骑士">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ed/4a/657084_PZj4J.jpg" alt="七叶树王国的七名骑士" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">23:00</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
               <div class="home-sched-name">七叶树王国的七名骑士</div>
@@ -1692,7 +1692,7 @@
       role="tabpanel"
       aria-labelledby="homeSchedTab-6"
       data-home-day-panel="6"
-      
+      hidden="until-found"
     >
       <div class="home-sched-panel-inner">
         
@@ -1831,14 +1831,14 @@
             
           </a>
           
-          <a href="/watch/2H7JYoEcceyY" class="home-sched-item" title="青之箱 第二季">
+          <a href="/watch/1syRXMI3vO3x" class="home-sched-item" title="青之箱 第二季">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/f1/6c/548156_L3fC6.jpg" alt="青之箱 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">16:00</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
               <div class="home-sched-name">青之箱 第二季</div>
@@ -1850,17 +1850,17 @@
             
           </a>
           
-          <a href="/watch/WoBKMaRxwd0K" class="home-sched-item" title="夜樱家的大作战 第二季 第2部分">
-            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/95/5d/664389_zP36V.jpg" alt="夜樱家的大作战 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <a href="/watch/m5mTZMpLV7Pr" class="home-sched-item" title="钻石王牌 act2 第二季 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/61/d5/664395_diPLi.jpg" alt="钻石王牌 act2 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">16:30</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
-              <div class="home-sched-name">夜樱家的大作战 第二季 第2部分</div>
+              <div class="home-sched-name">钻石王牌 act2 第二季 第2部分</div>
             </div>
             
             <span class="home-sched-play" aria-hidden="true">
@@ -1869,17 +1869,17 @@
             
           </a>
           
-          <a href="/watch/sBEev0rE0Wyn" class="home-sched-item" title="钻石王牌 act2 第二季 第2部分">
-            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/61/d5/664395_diPLi.jpg" alt="钻石王牌 act2 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+          <a href="/watch/rXIJK37Nt9hh" class="home-sched-item" title="夜樱家的大作战 第二季 第2部分">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/95/5d/664389_zP36V.jpg" alt="夜樱家的大作战 第二季 第2部分" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">16:30</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
-              <div class="home-sched-name">钻石王牌 act2 第二季 第2部分</div>
+              <div class="home-sched-name">夜樱家的大作战 第二季 第2部分</div>
             </div>
             
             <span class="home-sched-play" aria-hidden="true">
@@ -1907,14 +1907,14 @@
             
           </a>
           
-          <a href="/watch/89jEy6R6ESHM" class="home-sched-item" title="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活">
+          <a href="/watch/5xkPytCKCt99" class="home-sched-item" title="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/3e/fc/536270_51P45.jpg" alt="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">22:00</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 12 集</span>
+                <span class="home-sched-ep is-live">第 13 集</span>
                 
               </div>
               <div class="home-sched-name">一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活</div>
@@ -1964,6 +1964,25 @@
             
           </a>
           
+          <a href="/watch/xlWWSihU9WUB" class="home-sched-item" title="和没有信徒的女神大人一起攻略异世界">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/f9/621073_oFcZ3.jpg" alt="和没有信徒的女神大人一起攻略异世界" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">和没有信徒的女神大人一起攻略异世界</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
           <a href="/watch/esuJBBsTp3WN" class="home-sched-item" title="战车椅子">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/94/c9/636023_iF8j7.jpg" alt="战车椅子" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
@@ -1975,25 +1994,6 @@
                 
               </div>
               <div class="home-sched-name">战车椅子</div>
-            </div>
-            
-            <span class="home-sched-play" aria-hidden="true">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
-            </span>
-            
-          </a>
-          
-          <a href="/watch/9rWkYe8omV4P" class="home-sched-item" title="和没有信徒的女神大人一起攻略异世界">
-            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/f9/621073_oFcZ3.jpg" alt="和没有信徒的女神大人一起攻略异世界" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            <div class="home-sched-body">
-              <div class="home-sched-top">
-                <span class="home-sched-time">22:30</span>
-                <span class="home-sched-sep" aria-hidden="true">·</span>
-                
-                <span class="home-sched-ep is-live">第 11 集</span>
-                
-              </div>
-              <div class="home-sched-name">和没有信徒的女神大人一起攻略异世界</div>
             </div>
             
             <span class="home-sched-play" aria-hidden="true">
@@ -2085,6 +2085,313 @@
     
   </section>
 
+  <!-- Personalized "For You" Shelf (SSR curated fallback for SEO/CLS=0 + progressive client upgrade) -->
+  
+  <section class="section-block" id="homeForYouSection" data-home-for-you aria-label="猜你喜欢">
+    <div class="section-head">
+      <div class="home-foryou-head-left">
+        <h2 class="section-title">猜你喜欢</h2>
+        <span class="home-foryou-sub" id="homeForYouSub">口碑精选</span>
+      </div>
+      <button type="button" class="home-foryou-refresh" id="homeForYouRefreshBtn" title="换一批推荐">
+        <svg class="home-foryou-refresh-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+        <span>换一批</span>
+      </button>
+    </div>
+    <div class="anime-grid" id="homeForYouGrid">
+      
+      <article class="anime-card" data-foryou-id="50">
+        <a href="/anime/50" title="飙马野郎 JOJO的奇妙冒险 第二&amp;第三赛段">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ab/4f/639938_2JKQ7.jpg"
+              alt="飙马野郎 JOJO的奇妙冒险 第二&amp;第三赛段海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 11 集</span>
+            <span class="badge-score">★ 7.2</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">飙马野郎 JOJO的奇妙冒险 第二&amp;第三赛段</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="4">
+        <a href="/anime/4" title="黑暗召唤师在地下恋爱中">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg"
+              alt="黑暗召唤师在地下恋爱中海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 10 集</span>
+            <span class="badge-score">★ 6.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">黑暗召唤师在地下恋爱中</h3>
+            <div class="card-meta">2026 · 卖肉 / 恋爱</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="2">
+        <a href="/anime/2" title="寒蝉鸣泣之时">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/83/9a/289_h0nz0.jpg"
+              alt="寒蝉鸣泣之时海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 26 集</span>
+            <span class="badge-score">★ 8.0</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">寒蝉鸣泣之时</h3>
+            <div class="card-meta">2006 · 校园 / 悬疑</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="14">
+        <a href="/anime/14" title="不擅交际的未亡人雪女与诅咒戒指">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg"
+              alt="不擅交际的未亡人雪女与诅咒戒指海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 8 集</span>
+            <span class="badge-score">★ 5.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">不擅交际的未亡人雪女与诅咒戒指</h3>
+            <div class="card-meta">2026 · 漫画改 / 泡面番</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="2306">
+        <a href="/anime/2306" title="穹庐下的魔女">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/28/41/552533_E9DF9.jpg"
+              alt="穹庐下的魔女海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 7.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">穹庐下的魔女</h3>
+            <div class="card-meta">2026 · 漫画改 / 漫改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="2314">
+        <a href="/anime/2314" title="碧蓝之海 第三季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/f1/bf/569116_n6dPq.jpg"
+              alt="碧蓝之海 第三季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 7.0</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">碧蓝之海 第三季</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="5">
+        <a href="/anime/5" title="青之芦苇 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/67/5a/555605_cLCw5.jpg"
+              alt="青之芦苇 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 7.4</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">青之芦苇 第二季</h3>
+            <div class="card-meta">2026 · 运动 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="17">
+        <a href="/anime/17" title="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg"
+              alt="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 6.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录</h3>
+            <div class="card-meta">2026 · 萝莉 / 奇幻</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="15">
+        <a href="/anime/15" title="死神 千年血战篇-祸进谭-">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ad/f9/530725_CAqWC.jpg"
+              alt="死神 千年血战篇-祸进谭-海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 10 集</span>
+            <span class="badge-score">★ 6.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">死神 千年血战篇-祸进谭-</h3>
+            <div class="card-meta">2026 · 漫画改 / 漫改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="62">
+        <a href="/anime/62" title="魔法★探险家">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/f5/6b/456078_jtjPi.jpg"
+              alt="魔法★探险家海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 6.2</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">魔法★探险家</h3>
+            <div class="card-meta">2026 · 后宫 / 轻小说改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="52">
+        <a href="/anime/52" title="飙马野郎 JOJO的奇妙冒险 第一赛段">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/31/06/551918_k5ppS.jpg"
+              alt="飙马野郎 JOJO的奇妙冒险 第一赛段海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 1 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">飙马野郎 JOJO的奇妙冒险 第一赛段</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="37">
+        <a href="/anime/37" title="冰之城墙 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg"
+              alt="冰之城墙 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">冰之城墙 第二季</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
+          </div>
+        </a>
+      </article>
+      
+    </div>
+  </section>
+  
+
   <!-- Latest Updates Grid -->
   <section class="section-block">
     <div class="section-head">
@@ -2092,6 +2399,150 @@
       <a href="/anime" class="section-more"><span>全部番剧</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
     </div>
     <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/32" title="青之箱 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/f1/6c/548156_L3fC6.jpg"
+              alt="青之箱 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 6.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">青之箱 第二季</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/74" title="和没有信徒的女神大人一起攻略异世界">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/f9/621073_oFcZ3.jpg"
+              alt="和没有信徒的女神大人一起攻略异世界海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">和没有信徒的女神大人一起攻略异世界</h3>
+            <div class="card-meta">2026 · 异世界 / 轻小说改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/68" title="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/3e/fc/536270_51P45.jpg"
+              alt="一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 5.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">一觉醒来就有了最强装备跟太空船 决定以自家独栋建筑为目标当佣兵自由过活</h3>
+            <div class="card-meta">2026 · 后宫 / 科幻</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/66" title="钻石王牌 act2 第二季 第2部分">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/61/d5/664395_diPLi.jpg"
+              alt="钻石王牌 act2 第二季 第2部分海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 6.2</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">钻石王牌 act2 第二季 第2部分</h3>
+            <div class="card-meta">2026 · 校园 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/65" title="夜樱家的大作战 第二季 第2部分">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/95/5d/664389_zP36V.jpg"
+              alt="夜樱家的大作战 第二季 第2部分海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 6.0</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">夜樱家的大作战 第二季 第2部分</h3>
+            <div class="card-meta">2026 · 恋爱 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/55" title="七叶树王国的七名骑士">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ed/4a/657084_PZj4J.jpg"
+              alt="七叶树王国的七名骑士海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 5.8</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">七叶树王国的七名骑士</h3>
+            <div class="card-meta">2026 · 漫画改 / 奇幻</div>
+          </div>
+        </a>
+      </article>
       
       <article class="anime-card">
         <a href="/anime/7" title="学生会也有洞！">
@@ -2237,150 +2688,6 @@
         </a>
       </article>
       
-      <article class="anime-card">
-        <a href="/anime/44" title="苍蓝传承 威尔什&amp;榭达">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e8/30/701782_CGGYY.jpg"
-              alt="苍蓝传承 威尔什&amp;榭达海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 4.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">苍蓝传承 威尔什&amp;榭达</h3>
-            <div class="card-meta">2026 · 奇幻 / 异世界</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/59" title="僵尸搜寻中">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/00/586255_FcfsN.jpg"
-              alt="僵尸搜寻中海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 10 集</span>
-            <span class="badge-score">★ 5.5</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">僵尸搜寻中</h3>
-            <div class="card-meta">2026 · 漫画改 / 末日</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/51" title="东京复仇者 三天战争篇">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/0f/d4/499474_bheyE.jpg"
-              alt="东京复仇者 三天战争篇海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 13 集</span>
-            <span class="badge-score">★ 5.8</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">东京复仇者 三天战争篇</h3>
-            <div class="card-meta">2026 · 漫画改 / 战斗</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/48" title="装备我最强">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/82/02/657656_z4b72.jpg"
-              alt="装备我最强海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 5.6</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">装备我最强</h3>
-            <div class="card-meta">2026 · 异世界 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/67" title="轻松优俊 Full Gate！">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/41/d3/697060_6ztHu.jpg"
-              alt="轻松优俊 Full Gate！海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 5.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">轻松优俊 Full Gate！</h3>
-            <div class="card-meta">2026 · 泡面番 / 搞笑</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/47" title="萤火虫的出嫁">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/5c/04/621108_guUyJ.jpg"
-              alt="萤火虫的出嫁海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 5.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">萤火虫的出嫁</h3>
-            <div class="card-meta">2026 · 恋爱 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
     </div>
   </section>
 
@@ -2468,16 +2775,16 @@
       </article>
       
       <article class="anime-card">
-        <a href="/anime/2296" title="茉莉花酱的好感度正在崩坏">
+        <a href="/anime/38" title="遭到流放的转生重骑士凭借游戏知识大开无双">
           <div class="poster-box">
-            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/50/ac/609183_hr8ZH.jpg" alt="茉莉花酱的好感度正在崩坏海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/8f/47/511177_JOC1M.jpg" alt="遭到流放的转生重骑士凭借游戏知识大开无双海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             
-            <span class="badge-ep">全 8 集</span>
-            <span class="badge-score">★ 4.5</span>
+            <span class="badge-ep is-ongoing">更新至第 26 集</span>
+            <span class="badge-score">★ 4.8</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">茉莉花酱的好感度正在崩坏</h3>
-            <div class="card-meta">2026 · 恋爱 / 校园</div>
+            <h3 class="card-title">遭到流放的转生重骑士凭借游戏知识大开无双</h3>
+            <div class="card-meta">2026 · 漫画改 / 战斗</div>
           </div>
         </a>
       </article>
@@ -2776,7 +3083,7 @@
 
   
   <script src="/static/js/shadcn-select.js?v=20261208-4" defer></script>
-  <script src="/static/js/app.js?v=20261227-2" defer></script>
+  <script src="/static/js/app.js?v=20261227-4" defer></script>
   
 </body>
 </html>
