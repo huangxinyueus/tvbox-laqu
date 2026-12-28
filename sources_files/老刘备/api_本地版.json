@@ -237,7 +237,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://www.zxzjhd.com/"
+      "ext": "./lib/ext_config.txt"
     },
     {
       "key": "低端",
@@ -2754,7 +2754,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "vodPic": "https://up.mediy.cn/033_喜欢_adf390021f221477b26a94f5eaf02643.png",
+        "vodPic": "./lib/033_喜欢_adf390021f221477b26a94f5eaf02643.png",
         "drives": [
           {
             "name": "Ecve",
