@@ -250,7 +250,7 @@
       "api": "csp_Jianpian",
       "type": 3,
       "playerType": "2",
-      "ext": "./lib/api.ztcgi.com"
+      "ext": "https://api.ztcgi.com"
     },
     {
       "key": "csp_SaoHuo",

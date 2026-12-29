@@ -71,7 +71,7 @@
   <meta name="twitter:image:alt" content="AnimeX 高清动漫在线观看">
 
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/1e/614640_ESMLl.jpg","name":"PSYREN -决战游戏-","position":3,"url":"https://animex.wang/anime/13"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/75/542603_KZT1m.jpg","name":"暗黑灯火","position":4,"url":"https://animex.wang/anime/2307"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a7/0a/621843_5tN5J.jpg","name":"岩元前辈的推荐","position":5,"url":"https://animex.wang/anime/2305"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/b9/ac/563745_YI26V.jpg","name":"鬼的新娘","position":6,"url":"https://animex.wang/anime/2308"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f4/19/568572_z7obB.jpg","name":"黄泉使者","position":7,"url":"https://animex.wang/anime/2294"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/bd/74/602733_X0NNo.jpg","name":"才女的侍从 在满是高岭之花的贵族学校暗中照顾（毫无生活自理能力的）学院第一大小姐","position":8,"url":"https://animex.wang/anime/2310"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/28/41/552533_E9DF9.jpg","name":"穹庐下的魔女","position":9,"url":"https://animex.wang/anime/2306"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/93/8f/535669_4zoHG.jpg","name":"冰之城墙","position":10,"url":"https://animex.wang/anime/134"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/0f/623249_zCdly.jpg","name":"龙珠超 比鲁斯","position":11,"url":"https://animex.wang/anime/72"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/00/586255_FcfsN.jpg","name":"僵尸搜寻中","position":12,"url":"https://animex.wang/anime/59"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1c/e4/583729_KxOZV.jpg","name":"BanG Dream! YUME∞MITA","position":3,"url":"https://animex.wang/anime/2301"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/04/e4/558064_ApStA.jpg","name":"女主角？圣女？不，我是杂役女仆（自豪）！","position":4,"url":"https://animex.wang/anime/2299"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a2/a1/571895_0KwUw.jpg","name":"从0位居民开始的边境领主大人","position":5,"url":"https://animex.wang/anime/2303"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/8f/627136_hb0Jd.jpg","name":"从后面来的神威先生","position":6,"url":"https://animex.wang/anime/2304"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/8b/c0/545917_GoNvI.jpg","name":"画完这个再去死","position":7,"url":"https://animex.wang/anime/2302"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/1e/614640_ESMLl.jpg","name":"PSYREN -决战游戏-","position":8,"url":"https://animex.wang/anime/13"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/75/542603_KZT1m.jpg","name":"暗黑灯火","position":9,"url":"https://animex.wang/anime/2307"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a7/0a/621843_5tN5J.jpg","name":"岩元前辈的推荐","position":10,"url":"https://animex.wang/anime/2305"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/b9/ac/563745_YI26V.jpg","name":"鬼的新娘","position":11,"url":"https://animex.wang/anime/2308"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f4/19/568572_z7obB.jpg","name":"黄泉使者","position":12,"url":"https://animex.wang/anime/2294"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
   
 
   <link rel="stylesheet" href="/static/css/app.css?v=20261228-1">
@@ -2244,30 +2244,6 @@
         </a>
       </article>
       
-      <article class="anime-card" data-foryou-id="14">
-        <a href="/anime/14" title="不擅交际的未亡人雪女与诅咒戒指">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg"
-              alt="不擅交际的未亡人雪女与诅咒戒指海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 8 集</span>
-            <span class="badge-score">★ 5.3</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">不擅交际的未亡人雪女与诅咒戒指</h3>
-            <div class="card-meta">2026 · 漫画改 / 泡面番</div>
-          </div>
-        </a>
-      </article>
-      
       <article class="anime-card" data-foryou-id="2278">
         <a href="/anime/2278" title="葬送的芙莉莲 第二季">
           <div class="poster-box">
@@ -2288,6 +2264,30 @@
           <div class="card-body">
             <h3 class="card-title">葬送的芙莉莲 第二季</h3>
             <div class="card-meta">2026 · 奇幻 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="14">
+        <a href="/anime/14" title="不擅交际的未亡人雪女与诅咒戒指">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/7e/656083_B22Yt.jpg"
+              alt="不擅交际的未亡人雪女与诅咒戒指海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 8 集</span>
+            <span class="badge-score">★ 5.3</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">不擅交际的未亡人雪女与诅咒戒指</h3>
+            <div class="card-meta">2026 · 漫画改 / 泡面番</div>
           </div>
         </a>
       </article>
@@ -2340,30 +2340,6 @@
         </a>
       </article>
       
-      <article class="anime-card" data-foryou-id="90">
-        <a href="/anime/90" title="名侦探柯南">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/01/88/899_REwVW.jpg"
-              alt="名侦探柯南海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 1284 集</span>
-            <span class="badge-score">★ 7.5</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">名侦探柯南</h3>
-            <div class="card-meta">1996 · 推理 / 悬疑</div>
-          </div>
-        </a>
-      </article>
-      
       <article class="anime-card" data-foryou-id="5">
         <a href="/anime/5" title="青之芦苇 第二季">
           <div class="poster-box">
@@ -2388,6 +2364,30 @@
         </a>
       </article>
       
+      <article class="anime-card" data-foryou-id="90">
+        <a href="/anime/90" title="名侦探柯南">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/01/88/899_REwVW.jpg"
+              alt="名侦探柯南海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 1284 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">名侦探柯南</h3>
+            <div class="card-meta">1996 · 推理 / 悬疑</div>
+          </div>
+        </a>
+      </article>
+      
     </div>
   </section>
   
@@ -2399,6 +2399,126 @@
       <a href="/anime" class="section-more"><span>全部番剧</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
     </div>
     <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/2301" title="BanG Dream! YUME∞MITA">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/1c/e4/583729_KxOZV.jpg"
+              alt="BanG Dream! YUME∞MITA海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 13 集</span>
+            <span class="badge-score">★ 4.7</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">BanG Dream! YUME∞MITA</h3>
+            <div class="card-meta">2026 · 校园 / 日常</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/2299" title="女主角？圣女？不，我是杂役女仆（自豪）！">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/04/e4/558064_ApStA.jpg"
+              alt="女主角？圣女？不，我是杂役女仆（自豪）！海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 5.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">女主角？圣女？不，我是杂役女仆（自豪）！</h3>
+            <div class="card-meta">2026 · 校园 / 日常</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/2303" title="从0位居民开始的边境领主大人">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/a2/a1/571895_0KwUw.jpg"
+              alt="从0位居民开始的边境领主大人海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 5.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">从0位居民开始的边境领主大人</h3>
+            <div class="card-meta">2026 · 恋爱 / 日常</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/2304" title="从后面来的神威先生">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/01/8f/627136_hb0Jd.jpg"
+              alt="从后面来的神威先生海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 5.4</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">从后面来的神威先生</h3>
+            <div class="card-meta">2026 · 漫画改 / 漫改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/2302" title="画完这个再去死">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/8b/c0/545917_GoNvI.jpg"
+              alt="画完这个再去死海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 8.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">画完这个再去死</h3>
+            <div class="card-meta">2026 · 校园 / 漫画改</div>
+          </div>
+        </a>
+      </article>
       
       <article class="anime-card">
         <a href="/anime/13" title="PSYREN -决战游戏-">
@@ -2568,126 +2688,6 @@
         </a>
       </article>
       
-      <article class="anime-card">
-        <a href="/anime/134" title="冰之城墙">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/93/8f/535669_4zoHG.jpg"
-              alt="冰之城墙海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep">全 14 集</span>
-            <span class="badge-score">★ 7.3</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">冰之城墙</h3>
-            <div class="card-meta">2026 · 恋爱 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/72" title="龙珠超 比鲁斯">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/0f/0f/623249_zCdly.jpg"
-              alt="龙珠超 比鲁斯海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 6.8</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">龙珠超 比鲁斯</h3>
-            <div class="card-meta">2026 · 战斗 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/59" title="僵尸搜寻中">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/00/586255_FcfsN.jpg"
-              alt="僵尸搜寻中海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 11 集</span>
-            <span class="badge-score">★ 5.5</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">僵尸搜寻中</h3>
-            <div class="card-meta">2026 · 漫画改 / 末日</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/2318" title="喜欢本大爷的竟然就你一个？">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/22/d7/262943_Kk8nT.jpg"
-              alt="喜欢本大爷的竟然就你一个？海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep">全 12 集</span>
-            <span class="badge-score">★ 6.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">喜欢本大爷的竟然就你一个？</h3>
-            <div class="card-meta">2019 · 恋爱 / 搞笑</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/2319" title="喜欢本大爷的竟然就你一个？～我们的比赛结束～">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/b1/a2/297225_0XpzA.jpg"
-              alt="喜欢本大爷的竟然就你一个？～我们的比赛结束～海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep">全 1 集</span>
-            <span class="badge-score">★ 6.5</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">喜欢本大爷的竟然就你一个？～我们的比赛结束～</h3>
-            <div class="card-meta">2020 · 搞笑 / 恋爱</div>
-          </div>
-        </a>
-      </article>
-      
     </div>
   </section>
 
@@ -2745,21 +2745,6 @@
       </article>
       
       <article class="anime-card">
-        <a href="/anime/10" title="女友的朋友">
-          <div class="poster-box">
-            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/24/df/647220_cZZjY.jpg" alt="女友的朋友海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            
-            <span class="badge-ep is-ongoing">更新至第 8 集</span>
-            <span class="badge-score">★ 4.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">女友的朋友</h3>
-            <div class="card-meta">2026 · 卖肉 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
         <a href="/anime/4" title="黑暗召唤师在地下恋爱中">
           <div class="poster-box">
             <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg" alt="黑暗召唤师在地下恋爱中海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
@@ -2770,6 +2755,21 @@
           <div class="card-body">
             <h3 class="card-title">黑暗召唤师在地下恋爱中</h3>
             <div class="card-meta">2026 · 卖肉 / 恋爱</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/10" title="女友的朋友">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/24/df/647220_cZZjY.jpg" alt="女友的朋友海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 8 集</span>
+            <span class="badge-score">★ 4.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">女友的朋友</h3>
+            <div class="card-meta">2026 · 卖肉 / 漫画改</div>
           </div>
         </a>
       </article>
