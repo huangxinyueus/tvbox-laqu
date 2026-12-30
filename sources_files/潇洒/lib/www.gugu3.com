@@ -71,7 +71,7 @@
   <meta name="twitter:image:alt" content="AnimeX 高清动漫在线观看">
 
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1c/e4/583729_KxOZV.jpg","name":"BanG Dream! YUME∞MITA","position":3,"url":"https://animex.wang/anime/2301"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/04/e4/558064_ApStA.jpg","name":"女主角？圣女？不，我是杂役女仆（自豪）！","position":4,"url":"https://animex.wang/anime/2299"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a2/a1/571895_0KwUw.jpg","name":"从0位居民开始的边境领主大人","position":5,"url":"https://animex.wang/anime/2303"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/8f/627136_hb0Jd.jpg","name":"从后面来的神威先生","position":6,"url":"https://animex.wang/anime/2304"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/8b/c0/545917_GoNvI.jpg","name":"画完这个再去死","position":7,"url":"https://animex.wang/anime/2302"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/1e/614640_ESMLl.jpg","name":"PSYREN -决战游戏-","position":8,"url":"https://animex.wang/anime/13"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/75/542603_KZT1m.jpg","name":"暗黑灯火","position":9,"url":"https://animex.wang/anime/2307"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a7/0a/621843_5tN5J.jpg","name":"岩元前辈的推荐","position":10,"url":"https://animex.wang/anime/2305"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/b9/ac/563745_YI26V.jpg","name":"鬼的新娘","position":11,"url":"https://animex.wang/anime/2308"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f4/19/568572_z7obB.jpg","name":"黄泉使者","position":12,"url":"https://animex.wang/anime/2294"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/ec/af/544378_j3ouu.jpg","name":"战斗之魂[Re] 绝界之空","position":3,"url":"https://animex.wang/anime/20"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1c/e4/583729_KxOZV.jpg","name":"BanG Dream! YUME∞MITA","position":4,"url":"https://animex.wang/anime/2301"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/04/e4/558064_ApStA.jpg","name":"女主角？圣女？不，我是杂役女仆（自豪）！","position":5,"url":"https://animex.wang/anime/2299"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a2/a1/571895_0KwUw.jpg","name":"从0位居民开始的边境领主大人","position":6,"url":"https://animex.wang/anime/2303"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/01/8f/627136_hb0Jd.jpg","name":"从后面来的神威先生","position":7,"url":"https://animex.wang/anime/2304"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/8b/c0/545917_GoNvI.jpg","name":"画完这个再去死","position":8,"url":"https://animex.wang/anime/2302"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/1e/614640_ESMLl.jpg","name":"PSYREN -决战游戏-","position":9,"url":"https://animex.wang/anime/13"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/1b/75/542603_KZT1m.jpg","name":"暗黑灯火","position":10,"url":"https://animex.wang/anime/2307"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/a7/0a/621843_5tN5J.jpg","name":"岩元前辈的推荐","position":11,"url":"https://animex.wang/anime/2305"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/b9/ac/563745_YI26V.jpg","name":"鬼的新娘","position":12,"url":"https://animex.wang/anime/2308"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
   
 
   <link rel="stylesheet" href="/static/css/app.css?v=20261229-2">
@@ -958,14 +958,14 @@
             
           </a>
           
-          <a href="/watch/UFKAGgUjbPh1" class="home-sched-item" title="战斗之魂[Re] 绝界之空">
+          <a href="/watch/rCEZiB9ppZ41" class="home-sched-item" title="战斗之魂[Re] 绝界之空">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/af/544378_j3ouu.jpg" alt="战斗之魂[Re] 绝界之空" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
               <div class="home-sched-top">
                 <span class="home-sched-time">22:30</span>
                 <span class="home-sched-sep" aria-hidden="true">·</span>
                 
-                <span class="home-sched-ep is-live">第 11 集</span>
+                <span class="home-sched-ep is-live">第 12 集</span>
                 
               </div>
               <div class="home-sched-name">战斗之魂[Re] 绝界之空</div>
@@ -2244,6 +2244,30 @@
         </a>
       </article>
       
+      <article class="anime-card" data-foryou-id="2306">
+        <a href="/anime/2306" title="穹庐下的魔女">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/28/41/552533_E9DF9.jpg"
+              alt="穹庐下的魔女海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 7.9</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">穹庐下的魔女</h3>
+            <div class="card-meta">2026 · 漫画改 / 漫改</div>
+          </div>
+        </a>
+      </article>
+      
       <article class="anime-card" data-foryou-id="2278">
         <a href="/anime/2278" title="葬送的芙莉莲 第二季">
           <div class="poster-box">
@@ -2316,30 +2340,6 @@
         </a>
       </article>
       
-      <article class="anime-card" data-foryou-id="5">
-        <a href="/anime/5" title="青之芦苇 第二季">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/67/5a/555605_cLCw5.jpg"
-              alt="青之芦苇 第二季海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 7.4</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">青之芦苇 第二季</h3>
-            <div class="card-meta">2026 · 运动 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
       <article class="anime-card" data-foryou-id="2314">
         <a href="/anime/2314" title="碧蓝之海 第三季">
           <div class="poster-box">
@@ -2364,13 +2364,13 @@
         </a>
       </article>
       
-      <article class="anime-card" data-foryou-id="17">
-        <a href="/anime/17" title="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录">
+      <article class="anime-card" data-foryou-id="5">
+        <a href="/anime/5" title="青之芦苇 第二季">
           <div class="poster-box">
             <img
               class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/c6/8d/624085_5dXDL.jpg"
-              alt="乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录海报"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/67/5a/555605_cLCw5.jpg"
+              alt="青之芦苇 第二季海报"
               width="300"
               height="400"
               loading="lazy"
@@ -2379,11 +2379,11 @@
             >
             
             <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 6.8</span>
+            <span class="badge-score">★ 7.4</span>
           </div>
           <div class="card-body">
-            <h3 class="card-title">乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录</h3>
-            <div class="card-meta">2026 · 萝莉 / 奇幻</div>
+            <h3 class="card-title">青之芦苇 第二季</h3>
+            <div class="card-meta">2026 · 运动 / 漫画改</div>
           </div>
         </a>
       </article>
@@ -2399,6 +2399,30 @@
       <a href="/anime" class="section-more"><span>全部番剧</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
     </div>
     <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/20" title="战斗之魂[Re] 绝界之空">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/af/544378_j3ouu.jpg"
+              alt="战斗之魂[Re] 绝界之空海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 12 集</span>
+            <span class="badge-score">★ 4.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">战斗之魂[Re] 绝界之空</h3>
+            <div class="card-meta">2026 · 原创 / 卡牌</div>
+          </div>
+        </a>
+      </article>
       
       <article class="anime-card">
         <a href="/anime/2301" title="BanG Dream! YUME∞MITA">
@@ -2660,30 +2684,6 @@
           <div class="card-body">
             <h3 class="card-title">才女的侍从 在满是高岭之花的贵族学校暗中照顾（毫无生活自理能力的）学院第一大小姐</h3>
             <div class="card-meta">2026 · 恋爱 / 校园</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/2306" title="穹庐下的魔女">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/28/41/552533_E9DF9.jpg"
-              alt="穹庐下的魔女海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep">全 12 集</span>
-            <span class="badge-score">★ 7.9</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">穹庐下的魔女</h3>
-            <div class="card-meta">2026 · 漫画改 / 漫改</div>
           </div>
         </a>
       </article>
