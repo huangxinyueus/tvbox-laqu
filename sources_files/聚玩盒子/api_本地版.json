@@ -69,7 +69,7 @@
       "playerType": 2,
       "api": "csp_Mogg",
       "ext": {
-        "site": "./lib/tv.214521.xyz"
+        "site": "https://tv.214521.xyz"
       }
     },
     {
@@ -504,7 +504,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "url": "./lib/app.95112475.xyz",
+        "url": "https://app.95112475.xyz",
         "dataKey": "http://xhztv.top/5a9w6x58dsq6z3a6",
         "dataIv": "http://xhztv.top/5a9w6x58dsq6z3a6"
       }
