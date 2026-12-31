@@ -810,25 +810,6 @@
             
           </a>
           
-          <a href="/watch/Q1YS96tYgU8N" class="home-sched-item" title="罗梅莉亚战记">
-            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/dc/f7/511936_XDkXO.jpg" alt="罗梅莉亚战记" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            <div class="home-sched-body">
-              <div class="home-sched-top">
-                <span class="home-sched-time">22:30</span>
-                <span class="home-sched-sep" aria-hidden="true">·</span>
-                
-                <span class="home-sched-ep is-live">第 12 集</span>
-                
-              </div>
-              <div class="home-sched-name">罗梅莉亚战记</div>
-            </div>
-            
-            <span class="home-sched-play" aria-hidden="true">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
-            </span>
-            
-          </a>
-          
           <a href="/watch/qmxO8pVV67DD" class="home-sched-item" title="PSYREN -决战游戏-">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/1b/1e/614640_ESMLl.jpg" alt="PSYREN -决战游戏-" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
@@ -840,6 +821,25 @@
                 
               </div>
               <div class="home-sched-name">PSYREN -决战游戏-</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/Q1YS96tYgU8N" class="home-sched-item" title="罗梅莉亚战记">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/dc/f7/511936_XDkXO.jpg" alt="罗梅莉亚战记" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">罗梅莉亚战记</div>
             </div>
             
             <span class="home-sched-play" aria-hidden="true">
@@ -939,25 +939,6 @@
             
           </a>
           
-          <a href="/watch/jxRhKQy9BDDh" class="home-sched-item" title="超巡！超条前辈">
-            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/c1/593565_nno0j.jpg" alt="超巡！超条前辈" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            <div class="home-sched-body">
-              <div class="home-sched-top">
-                <span class="home-sched-time">22:30</span>
-                <span class="home-sched-sep" aria-hidden="true">·</span>
-                
-                <span class="home-sched-ep is-live">第 12 集</span>
-                
-              </div>
-              <div class="home-sched-name">超巡！超条前辈</div>
-            </div>
-            
-            <span class="home-sched-play" aria-hidden="true">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
-            </span>
-            
-          </a>
-          
           <a href="/watch/rCEZiB9ppZ41" class="home-sched-item" title="战斗之魂[Re] 绝界之空">
             <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/af/544378_j3ouu.jpg" alt="战斗之魂[Re] 绝界之空" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <div class="home-sched-body">
@@ -969,6 +950,25 @@
                 
               </div>
               <div class="home-sched-name">战斗之魂[Re] 绝界之空</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
+          <a href="/watch/jxRhKQy9BDDh" class="home-sched-item" title="超巡！超条前辈">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/af/c1/593565_nno0j.jpg" alt="超巡！超条前辈" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">22:30</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">超巡！超条前辈</div>
             </div>
             
             <span class="home-sched-play" aria-hidden="true">
@@ -2340,6 +2340,30 @@
         </a>
       </article>
       
+      <article class="anime-card" data-foryou-id="37">
+        <a href="/anime/37" title="冰之城墙 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg"
+              alt="冰之城墙 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">冰之城墙 第二季</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
+          </div>
+        </a>
+      </article>
+      
       <article class="anime-card" data-foryou-id="5">
         <a href="/anime/5" title="青之芦苇 第二季">
           <div class="poster-box">
@@ -2360,30 +2384,6 @@
           <div class="card-body">
             <h3 class="card-title">青之芦苇 第二季</h3>
             <div class="card-meta">2026 · 运动 / 漫画改</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card" data-foryou-id="2314">
-        <a href="/anime/2314" title="碧蓝之海 第三季">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/f1/bf/569116_n6dPq.jpg"
-              alt="碧蓝之海 第三季海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep">全 12 集</span>
-            <span class="badge-score">★ 7.0</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">碧蓝之海 第三季</h3>
-            <div class="card-meta">2026 · 恋爱 / 校园</div>
           </div>
         </a>
       </article>
