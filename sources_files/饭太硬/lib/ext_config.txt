@@ -154,16 +154,30 @@ document.getElementById(obj).style.display="none";
       </div>
       <div id="tab-content">
         <ul class="">
+                    <li><a href='/donghuapian/30307.html'>
+            三体短篇集：平行之境            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
+                    <li><a href='/donghuapian/21341.html'>
+            斗罗大陆2：绝世唐门            </a></li>
+                    <li><a href='/donghuapian/30149.html'>
+            火旺            </a></li>
+                    <li><a href='/donghuapian/30302.html'>
+            三国第一部：争洛阳            </a></li>
+                    <li><a href='/donghuapian/21328.html'>
+            沧元图 第三季            </a></li>
+                    <li><a href='/donghuapian/21575.html'>
+            镇魂街 第五季            </a></li>
+                    <li><a href='/donghuapian/21959.html'>
+            大主宰年番            </a></li>
                     <li><a href='/donghuapian/15719.html'>
             完美世界动画版            </a></li>
                     <li><a href='/donghuapian/21608.html'>
             第一序列[第二季]            </a></li>
-                    <li><a href='/donghuapian/30302.html'>
-            三国第一部：争洛阳            </a></li>
                     <li><a href='/donghuapian/23320.html'>
             逆天邪神[第二季]            </a></li>
                     <li><a href='/donghuapian/29236.html'>
-            东大高武学院            </a></li>
+            东大高武学院[全集]            </a></li>
                     <li><a href='/donghuapian/29600.html'>
             灵境行者            </a></li>
                     <li><a href='/donghuapian/30236.html'>
@@ -180,28 +194,22 @@ document.getElementById(obj).style.display="none";
             High Korea：药瘾者            </a></li>
                     <li><a href='/xijupian/30165.html'>
             挖掘者            </a></li>
-                    <li><a href='/donghuapian/20991.html'>
-            遮天 动画版            </a></li>
-                    <li><a href='/donghuapian/15179.html'>
-            一念永恒 第四季            </a></li>
-                    <li><a href='/kongbupian/30294.html'>
-            洗净            </a></li>
-                    <li><a href='/kongbupian/30293.html'>
-            不洁之夜            </a></li>
-                    <li><a href='/kongbupian/30292.html'>
-            三只凶猪            </a></li>
-                    <li><a href='/xijupian/30291.html'>
-            不灭之光            </a></li>
-                    <li><a href='/donghuapian/30290.html'>
-            在浪中            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/dianshiju/guoju/30268.html'>
-            明日乐园            </a></li>
-                    <li><a href='/dianshiju/guoju/30213.html'>
-            隐瞒之事            </a></li>
+                    <li><a href='/dianshiju/guoju/30304.html'>
+            美顺与长生            </a></li>
+                    <li><a href='/dianshiju/guoju/30303.html'>
+            士兵荣耀            </a></li>
                     <li><a href='/dianshiju/guoju/30208.html'>
             新聊斋            </a></li>
+                    <li><a href='/dianshiju/guoju/30306.html'>
+            警是个大佬            </a></li>
+                    <li><a href='/dianshiju/guoju/30305.html'>
+            我们生活在南京            </a></li>
+                    <li><a href='/dianshiju/guoju/30213.html'>
+            隐瞒之事[全集]            </a></li>
+                    <li><a href='/dianshiju/guoju/30268.html'>
+            明日乐园            </a></li>
                     <li><a href='/dianshiju/guoju/30207.html'>
             请再好好活1次[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30237.html'>
@@ -228,22 +236,22 @@ document.getElementById(obj).style.display="none";
             伦敦只有谋杀 第六季            </a></li>
                     <li><a href='/dianshiju/rihanju/30243.html'>
             家族计划 第二季            </a></li>
-                    <li><a href='/dianshiju/rihanju/30160.html'>
-            第二个信号[全集]            </a></li>
-                    <li><a href='/dianshiju/rihanju/30106.html'>
-            朝九晚六            </a></li>
-                    <li><a href='/dianshiju/rihanju/30295.html'>
-            重返你的球场            </a></li>
-                    <li><a href='/dianshiju/rihanju/30192.html'>
-            天赋            </a></li>
                   </ul>
         <ul class="hide">
-                    <li><a href='/donghuapian/30302.html'>
-            三国第一部：争洛阳            </a></li>
-                    <li><a href='/dianshiju/guoju/30213.html'>
-            隐瞒之事            </a></li>
+                    <li><a href='/donghuapian/30307.html'>
+            三体短篇集：平行之境            </a></li>
+                    <li><a href='/kehuanpian/30225.html'>
+            复联5            </a></li>
+                    <li><a href='/dianshiju/guoju/30304.html'>
+            美顺与长生            </a></li>
                     <li><a href='/dianshiju/guoju/30208.html'>
             新聊斋            </a></li>
+                    <li><a href='/donghuapian/30302.html'>
+            三国第一部：争洛阳            </a></li>
+                    <li><a href='/dianshiju/guoju/30305.html'>
+            我们生活在南京            </a></li>
+                    <li><a href='/dianshiju/guoju/30213.html'>
+            隐瞒之事[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30237.html'>
             心诉[全集]            </a></li>
                     <li><a href='/dianshiju/guoju/30269.html'>
@@ -270,14 +278,6 @@ document.getElementById(obj).style.display="none";
             生化危机：爆发夜            </a></li>
                     <li><a href='/juqingpian/30248.html'>
             寒夜怪谈            </a></li>
-                    <li><a href='/dongzuopian/30273.html'>
-            无名火之歃血同盟            </a></li>
-                    <li><a href='/xijupian/30263.html'>
-            铁达妮的号            </a></li>
-                    <li><a href='/dongzuopian/30277.html'>
-            鬼影战士            </a></li>
-                    <li><a href='/kehuanpian/30225.html'>
-            复联5            </a></li>
                   </ul>
       </div>
     </div>
@@ -307,50 +307,75 @@ document.getElementById(obj).style.display="none";
 							<li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
-                        <a href="/donghuapian/30302.html" class="zoom" rel="bookmark" title="三国第一部：争洛阳">
+                        <a href="/donghuapian/30307.html" class="zoom" rel="bookmark" title="三体短篇集：平行之境">
                             
-								<img src="https://www.66tutup.com/2026/5532.jpg" alt="三国第一部：争洛阳" />                                  
+								<img src="https://www.66tutup.com/2026/5509.jpg" alt="三体短篇集：平行之境" />                                  
                         </a>
                     </div>
                     <div class="article">
-                        <h2><a href="/donghuapian/30302.html" rel="bookmark" title="三国第一部：争洛阳">三国第一部：争洛阳</a></h2>
+                        <h2><a href="/donghuapian/30307.html" rel="bookmark" title="三体短篇集：平行之境">三体短篇集：平行之境</a></h2>
                                                      <div class="entry_post">
                                 <p>
                                 
-◎片　　名　三国第一部：争洛阳◎译　　名　Three Kingdoms: The Beginning◎年　　代　2026◎产　　地　中国大陆◎类　　别　动画 / 历史◎语　　言　汉语普通话◎上映日期                            </p>
+&nbsp;&nbsp;◉　片　　名　三体短篇集：平行之境◉　译　　名　三体短篇集◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　科幻 / 动画 / 奇幻◉　语　　言　汉语普通话◉　片                            </p>
                             </div>
                                                 
                         <div class="arrow-catpanel-top">&nbsp;</div>
                     </div>
     				<div class="info">
-                        <span class="info_date info_ico">2026-12-31</span>
+                        <span class="info_date info_ico">2027-01-02</span>
                     	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/donghuapian/30302.html#respond" title="《三国第一部：争洛阳》上的评论">评论</a></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/30307.html#respond" title="《三体短篇集：平行之境》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
     				</div>
                </div>
     		</li><li class="post box row fixed-hight">
             	<div class="post_hover">
                 	                    <div class="thumbnail">
-                        <a href="/dianshiju/guoju/30213.html" class="zoom" rel="bookmark" title="隐瞒之事">
+                        <a href="/kehuanpian/30225.html" class="zoom" rel="bookmark" title="复联5">
                             
-								<img src="https://www.66tutup.com/2026/5230.jpg" alt="隐瞒之事" />                                  
+								<img src="https://www.66tutup.com/2026/5229.jpg" alt="复联5" />                                  
                         </a>
                     </div>
                     <div class="article">
-                        <h2><a href="/dianshiju/guoju/30213.html" rel="bookmark" title="隐瞒之事">隐瞒之事</a></h2>
+                        <h2><a href="/kehuanpian/30225.html" rel="bookmark" title="复联5">复联5</a></h2>
                                                      <div class="entry_post">
                                 <p>
                                 
-&nbsp;&nbsp;◉　片　　名　隐瞒之事◉　译　　名　隐瞒◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 悬疑◉　语　　言　汉语普通话◉　片　　长　45分钟◉                            </p>
+&nbsp;&nbsp;◉　片　　名　复仇者联盟5 Avengers: Doomsday◉　译　　名　Avengers 5&amp;amp;lrm; / Avengers: The Kang Dynasty&amp;amp;lrm; / 复仇者联盟5：康之王朝 / 复仇者联盟5：征服王朝 / 复仇                            </p>
                             </div>
                                                 
                         <div class="arrow-catpanel-top">&nbsp;</div>
                     </div>
     				<div class="info">
-                        <span class="info_date info_ico">2026-12-31</span>
+                        <span class="info_date info_ico">2027-01-01</span>
                     	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30213.html#respond" title="《隐瞒之事》上的评论">评论</a></span>
+                        <span class="info_comment info_ico"><a href="/kehuanpian/30225.html#respond" title="《复联5》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/kehuanpian/" title="查看科幻片中的全部文章" rel="category tag">科幻片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30304.html" class="zoom" rel="bookmark" title="美顺与长生">
+                            
+								<img src="https://www.66tutup.com/2026/5434.jpg" alt="美顺与长生" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30304.html" rel="bookmark" title="美顺与长生">美顺与长生</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　美顺与长生◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情◉　语　　言　汉语普通话◉　片　　长　45分钟◉　上映日期　2026-12-28(中国大                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2027-01-01</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30304.html#respond" title="《美顺与长生》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
@@ -373,9 +398,84 @@ document.getElementById(obj).style.display="none";
                         <div class="arrow-catpanel-top">&nbsp;</div>
                     </div>
     				<div class="info">
-                        <span class="info_date info_ico">2026-12-31</span>
+                        <span class="info_date info_ico">2027-01-01</span>
                     	<span class="info_views info_ico"></span>
                         <span class="info_comment info_ico"><a href="/dianshiju/guoju/30208.html#respond" title="《新聊斋》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/donghuapian/30302.html" class="zoom" rel="bookmark" title="三国第一部：争洛阳">
+                            
+								<img src="https://www.66tutup.com/2026/5532.jpg" alt="三国第一部：争洛阳" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/donghuapian/30302.html" rel="bookmark" title="三国第一部：争洛阳">三国第一部：争洛阳</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+◎片　　名　三国第一部：争洛阳◎译　　名　Three Kingdoms: The Beginning◎年　　代　2026◎产　　地　中国大陆◎类　　别　动画 / 历史◎语　　言　汉语普通话◎上映日期                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2027-01-01</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/donghuapian/30302.html#respond" title="《三国第一部：争洛阳》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/donghuapian/" title="查看动画片中的全部文章" rel="category tag">动画片</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30305.html" class="zoom" rel="bookmark" title="我们生活在南京">
+                            
+								<img src="https://www.66tutup.com/2026/5531.jpg" alt="我们生活在南京" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30305.html" rel="bookmark" title="我们生活在南京">我们生活在南京</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◎片　　名　我们生活在南京◎译　　名　Echoes of Encounter / We Live in Nanjing / 我们生活在南京(剧版)◎年　　代　2026◎产　　地　中国大陆◎类　　别　剧情 / 科                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2027-01-01</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30305.html#respond" title="《我们生活在南京》上的评论">评论</a></span>
+                        <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
+    				</div>
+               </div>
+    		</li><li class="post box row fixed-hight">
+            	<div class="post_hover">
+                	                    <div class="thumbnail">
+                        <a href="/dianshiju/guoju/30213.html" class="zoom" rel="bookmark" title="隐瞒之事[全集]">
+                            
+								<img src="https://www.66tutup.com/2026/5230.jpg" alt="隐瞒之事[全集]" />                                  
+                        </a>
+                    </div>
+                    <div class="article">
+                        <h2><a href="/dianshiju/guoju/30213.html" rel="bookmark" title="隐瞒之事[全集]">隐瞒之事[全集]</a></h2>
+                                                     <div class="entry_post">
+                                <p>
+                                
+&nbsp;&nbsp;◉　片　　名　隐瞒之事◉　译　　名　隐瞒◉　年　　代　2026◉　产　　地　中国大陆◉　类　　别　剧情 / 爱情 / 悬疑◉　语　　言　汉语普通话◉　片　　长　45分钟◉                            </p>
+                            </div>
+                                                
+                        <div class="arrow-catpanel-top">&nbsp;</div>
+                    </div>
+    				<div class="info">
+                        <span class="info_date info_ico">2027-01-01</span>
+                    	<span class="info_views info_ico"></span>
+                        <span class="info_comment info_ico"><a href="/dianshiju/guoju/30213.html#respond" title="《隐瞒之事[全集]》上的评论">评论</a></span>
                         <span class="info_category info_ico"><a href="/dianshiju/guoju/" title="查看国剧中的全部文章" rel="category tag">国剧</a></span> 
     				</div>
                </div>
@@ -654,112 +754,12 @@ document.getElementById(obj).style.display="none";
                         <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
     				</div>
                </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/kongbupian/29649.html" class="zoom" rel="bookmark" title="生化危机：爆发夜">
-                            
-								<img src="https://tu.66tutup.com:667/2026/4358.jpg" alt="生化危机：爆发夜" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/kongbupian/29649.html" rel="bookmark" title="生化危机：爆发夜">生化危机：爆发夜</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◎片　　名:　Resident Evil◎中 文 名:　生化危机：爆发夜◎译　　名:　Resident Evil 0 / Resident Evil: The Umbrella Chronicles&amp;amp;lrm; / 恶灵古堡：爆发夜(台) / 生化危                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-29</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/kongbupian/29649.html#respond" title="《生化危机：爆发夜》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/kongbupian/" title="查看恐怖片中的全部文章" rel="category tag">恐怖片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/juqingpian/30248.html" class="zoom" rel="bookmark" title="寒夜怪谈">
-                            
-								<img src="https://www.66tutup.com/2026/5302.jpg" alt="寒夜怪谈" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/juqingpian/30248.html" rel="bookmark" title="寒夜怪谈">寒夜怪谈</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　寒夜怪谈 Ebenezer◉　译　　名　Ebenezer: A Christmas Carol / 圣诞惊奇夜(台) / 埃比尼泽 / 埃比尼泽：圣诞颂歌 / 衰鬼圣诞颂(港)◉　年　　代　2026◉　                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-28</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/juqingpian/30248.html#respond" title="《寒夜怪谈》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/juqingpian/" title="查看剧情片中的全部文章" rel="category tag">剧情片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/dongzuopian/30273.html" class="zoom" rel="bookmark" title="无名火之歃血同盟">
-                            
-								<img src="https://www.66tutup.com/2026/5349.jpg" alt="无名火之歃血同盟" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/dongzuopian/30273.html" rel="bookmark" title="无名火之歃血同盟">无名火之歃血同盟</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　无名火之歃血同盟◉　译　　名　Without Remorse◉　年　　代　2026◉　产　　地　中国香港◉　类　　别　动作◉　语　　言　粤语◉　上映日期　2026-12-2                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-28</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/dongzuopian/30273.html#respond" title="《无名火之歃血同盟》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/dongzuopian/" title="查看动作片中的全部文章" rel="category tag">动作片</a></span> 
-    				</div>
-               </div>
-    		</li><li class="post box row fixed-hight">
-            	<div class="post_hover">
-                	                    <div class="thumbnail">
-                        <a href="/xijupian/30263.html" class="zoom" rel="bookmark" title="铁达妮的号">
-                            
-								<img src="https://www.66tutup.com/2026/5331.jpg" alt="铁达妮的号" />                                  
-                        </a>
-                    </div>
-                    <div class="article">
-                        <h2><a href="/xijupian/30263.html" rel="bookmark" title="铁达妮的号">铁达妮的号</a></h2>
-                                                     <div class="entry_post">
-                                <p>
-                                
-&nbsp;&nbsp;◉　片　　名　铁达妮的号◉　译　　名　Mon c&amp;amp;oelig;ur continuera &amp;amp;agrave; battre sans cesse / My heart will go on and on◉　年　　代　2026◉　产　　地　中国大                            </p>
-                            </div>
-                                                
-                        <div class="arrow-catpanel-top">&nbsp;</div>
-                    </div>
-    				<div class="info">
-                        <span class="info_date info_ico">2026-12-28</span>
-                    	<span class="info_views info_ico"></span>
-                        <span class="info_comment info_ico"><a href="/xijupian/30263.html#respond" title="《铁达妮的号》上的评论">评论</a></span>
-                        <span class="info_category info_ico"><a href="/xijupian/" title="查看喜剧片中的全部文章" rel="category tag">喜剧片</a></span> 
-    				</div>
-               </div>
     		</li>
 	    	</ul>
 		<div class="clear"></div>
 		</div>
 	</div>
-	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a>&nbsp;<a href="/index_5.html">5</a><a href="/index_2.html" class="next">下一页</a><a href="/index_5.html" class="next">尾页</a></div></div>
+	<div class="navigation container"><div class='pagination'>&nbsp;<a class='current'>1</a>&nbsp;<a href="/index_2.html">2</a>&nbsp;<a href="/index_3.html">3</a>&nbsp;<a href="/index_4.html">4</a><a href="/index_2.html" class="next">下一页</a><a href="/index_4.html" class="next">尾页</a></div></div>
 <div class="clear"></div>
 
 

@@ -2,11 +2,12 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8">
-    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" href="/favicon.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="/assets/pansou-logo-DLMg5yna.svg" sizes="any">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PanSou 盘搜</title>
-    <script type="module" crossorigin src="/assets/index-vxbwKiQu.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-oaxQeEy7.css">
+    <script type="module" crossorigin src="/assets/index-kEnuvOEm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CRJSMp1G.css">
   </head>
   <body>
     <div id="app"></div>
