@@ -2768,21 +2768,6 @@
       </article>
       
       <article class="anime-card">
-        <a href="/anime/8" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
-          <div class="poster-box">
-            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-            
-            <span class="badge-ep is-ongoing">更新至第 7 集</span>
-            <span class="badge-score">★ 4.6</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</h3>
-            <div class="card-meta">2026 · 漫画改 / 僧侣档</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
         <a href="/anime/4" title="黑暗召唤师在地下恋爱中">
           <div class="poster-box">
             <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/9e/b5/630160_tL25y.jpg" alt="黑暗召唤师在地下恋爱中海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
@@ -2793,6 +2778,21 @@
           <div class="card-body">
             <h3 class="card-title">黑暗召唤师在地下恋爱中</h3>
             <div class="card-meta">2026 · 卖肉 / 恋爱</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/8" title="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子">
+          <div class="poster-box">
+            <img class="poster-img" src="https://bgmimg.anibt.net/r/400/pic/cover/l/00/50/698032_1UUWe.jpg" alt="因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子海报" width="300" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            
+            <span class="badge-ep is-ongoing">更新至第 7 集</span>
+            <span class="badge-score">★ 4.6</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">因为鼠标光标似乎可以操控现实，所以我要疯狂点击女孩子</h3>
+            <div class="card-meta">2026 · 漫画改 / 僧侣档</div>
           </div>
         </a>
       </article>

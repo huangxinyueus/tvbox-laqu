@@ -1,5 +1,5 @@
 {
-  "spider": "./lib/spider.jar",
+  "spider": "http://150.158.52.248/tgyg/spider.jar",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "logo": "http://xhztv.top/xhz/logo.png",
   "sites": [
@@ -120,7 +120,7 @@
       "playerType": 2,
       "api": "csp_Mogg",
       "ext": {
-        "site": "http://38.76.197.172:12521/"
+        "site": "./lib/site.txt"
       }
     },
     {
