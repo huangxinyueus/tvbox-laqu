@@ -71,7 +71,7 @@
   <meta name="twitter:image:alt" content="AnimeX 高清动漫在线观看">
 
   
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/2d/00/567936_vPsvZ.jpg","name":"物语系列 外传季\u0026怪物季 业物语 火怜逢我","position":3,"url":"https://animex.wang/anime/2325"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/0f/623249_zCdly.jpg","name":"龙珠超 比鲁斯","position":4,"url":"https://animex.wang/anime/72"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/b5/630160_tL25y.jpg","name":"黑暗召唤师在地下恋爱中","position":5,"url":"https://animex.wang/anime/4"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/30/3e/627283_r38zB.jpg","name":"转生为胖恶女后，不知为何被最终BOSS王子大人迷恋","position":6,"url":"https://animex.wang/anime/2324"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9f/d6/663525_8xI2E.jpg","name":"启程的魔王城","position":7,"url":"https://animex.wang/anime/2321"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/83/49/584847_5nM0F.jpg","name":"弹珠汽水瓶里的千岁同学 第2部分","position":8,"url":"https://animex.wang/anime/23"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/e5/ba/524988_9g34i.jpg","name":"迪士尼 扭曲仙境 EPISODE of SAVANACLAW","position":9,"url":"https://animex.wang/anime/2322"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/7b/a7/613256_fxVvG.jpg","name":"恐怖收集者","position":10,"url":"https://animex.wang/anime/63"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/fd/f7/630163_yyAc7.jpg","name":"落第贤者的学院无双～第二次转生的S级开外挂魔术师冒险录～","position":11,"url":"https://animex.wang/anime/209"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/14/a6/269090_600EK.jpg","name":"你好 世界","position":12,"url":"https://animex.wang/anime/2320"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://animex.wang/#organization","@type":"Organization","logo":{"@type":"ImageObject","height":512,"url":"https://animex.wang/static/logo-512.png","width":512},"name":"AnimeX","url":"https://animex.wang/"},{"@id":"https://animex.wang/#website","@type":"WebSite","alternateName":"AnimeX动漫网","inLanguage":"zh-CN","name":"AnimeX","potentialAction":{"@type":"SearchAction","query-input":"required name=search_term_string","target":{"@type":"EntryPoint","urlTemplate":"https://animex.wang/search?q={search_term_string}"}},"publisher":{"@id":"https://animex.wang/#organization"},"url":"https://animex.wang/"},{"@type":"ItemList","itemListElement":[{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/55/e2/568244_e64dA.jpg","name":"药屋少女的呢喃 第三季","position":1,"url":"https://animex.wang/anime/31"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/f1/6c/548156_L3fC6.jpg","name":"青之箱 第二季","position":2,"url":"https://animex.wang/anime/32"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/78/c9/55770_HsJfh.jpg","name":"进击的巨人","position":3,"url":"https://animex.wang/anime/624"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0e/ca/212293_J3Bv5.jpg","name":"进击的巨人 第二季","position":4,"url":"https://animex.wang/anime/955"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/2d/00/567936_vPsvZ.jpg","name":"物语系列 外传季\u0026怪物季 业物语 火怜逢我","position":5,"url":"https://animex.wang/anime/2325"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/0f/0f/623249_zCdly.jpg","name":"龙珠超 比鲁斯","position":6,"url":"https://animex.wang/anime/72"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9e/b5/630160_tL25y.jpg","name":"黑暗召唤师在地下恋爱中","position":7,"url":"https://animex.wang/anime/4"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/30/3e/627283_r38zB.jpg","name":"转生为胖恶女后，不知为何被最终BOSS王子大人迷恋","position":8,"url":"https://animex.wang/anime/2324"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/9f/d6/663525_8xI2E.jpg","name":"启程的魔王城","position":9,"url":"https://animex.wang/anime/2321"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/83/49/584847_5nM0F.jpg","name":"弹珠汽水瓶里的千岁同学 第2部分","position":10,"url":"https://animex.wang/anime/23"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/e5/ba/524988_9g34i.jpg","name":"迪士尼 扭曲仙境 EPISODE of SAVANACLAW","position":11,"url":"https://animex.wang/anime/2322"},{"@type":"ListItem","image":"https://bgmimg.anibt.net/pic/cover/l/7b/a7/613256_fxVvG.jpg","name":"恐怖收集者","position":12,"url":"https://animex.wang/anime/63"}],"itemListOrder":"https://schema.org/ItemListOrderDescending","name":"AnimeX 最新热播动漫推荐","numberOfItems":12}]}</script>
   
 
   <link rel="stylesheet" href="/static/css/app.css?v=20261229-2">
@@ -548,7 +548,7 @@
       <div class="home-sched-title-wrap">
         <h2 class="home-sched-title">每日新番</h2>
         
-        <span class="home-sched-count" id="homeSchedDayCount">11 部</span>
+        <span class="home-sched-count" id="homeSchedDayCount">12 部</span>
         
       </div>
 
@@ -622,7 +622,7 @@
           tabindex="0"
           class="home-sched-tab is-today"
           data-home-day-tab="5"
-          data-day-count="11"
+          data-day-count="12"
           aria-label="今日（周六）" title="今日更新"
         ><span class="home-sched-today-dot" aria-hidden="true"></span><span>周六</span></button>
         
@@ -1740,6 +1740,25 @@
             
           </a>
           
+          <a href="/watch/BMSzTHroe2er" class="home-sched-item" title="进击的巨人 第二季">
+            <img class="home-sched-poster" src="https://bgmimg.anibt.net/r/400/pic/cover/l/0e/ca/212293_J3Bv5.jpg" alt="进击的巨人 第二季" width="46" height="62" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <div class="home-sched-body">
+              <div class="home-sched-top">
+                <span class="home-sched-time">待定</span>
+                <span class="home-sched-sep" aria-hidden="true">·</span>
+                
+                <span class="home-sched-ep is-live">第 12 集</span>
+                
+              </div>
+              <div class="home-sched-name">进击的巨人 第二季</div>
+            </div>
+            
+            <span class="home-sched-play" aria-hidden="true">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.75a1.25 1.25 0 0 1 1.9-.1l12.25 7.25a1.25 1.25 0 0 1 0 2.15L7.9 21.3A1.25 1.25 0 0 1 6 20.23V4.75Z"/></svg>
+            </span>
+            
+          </a>
+          
         </div>
         
       </div>
@@ -2349,30 +2368,6 @@
         </a>
       </article>
       
-      <article class="anime-card" data-foryou-id="37">
-        <a href="/anime/37" title="冰之城墙 第二季">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg"
-              alt="冰之城墙 第二季海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 13 集</span>
-            <span class="badge-score">★ 7.5</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">冰之城墙 第二季</h3>
-            <div class="card-meta">2026 · 恋爱 / 校园</div>
-          </div>
-        </a>
-      </article>
-      
       <article class="anime-card" data-foryou-id="2302">
         <a href="/anime/2302" title="画完这个再去死">
           <div class="poster-box">
@@ -2393,6 +2388,30 @@
           <div class="card-body">
             <h3 class="card-title">画完这个再去死</h3>
             <div class="card-meta">2026 · 校园 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card" data-foryou-id="37">
+        <a href="/anime/37" title="冰之城墙 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/e4/41/665390_UCHPM.jpg"
+              alt="冰之城墙 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep is-ongoing">更新至第 13 集</span>
+            <span class="badge-score">★ 7.5</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">冰之城墙 第二季</h3>
+            <div class="card-meta">2026 · 恋爱 / 校园</div>
           </div>
         </a>
       </article>
@@ -2456,6 +2475,54 @@
       <a href="/anime" class="section-more"><span>全部番剧</span><svg class="ui-chevron ui-chevron-right" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
     </div>
     <div class="anime-grid">
+      
+      <article class="anime-card">
+        <a href="/anime/624" title="进击的巨人">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/78/c9/55770_HsJfh.jpg"
+              alt="进击的巨人海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 25 集</span>
+            <span class="badge-score">★ 8.2</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">进击的巨人</h3>
+            <div class="card-meta">2013 · 热血 / 漫画改</div>
+          </div>
+        </a>
+      </article>
+      
+      <article class="anime-card">
+        <a href="/anime/955" title="进击的巨人 第二季">
+          <div class="poster-box">
+            <img
+              class="poster-img"
+              src="https://bgmimg.anibt.net/r/400/pic/cover/l/0e/ca/212293_J3Bv5.jpg"
+              alt="进击的巨人 第二季海报"
+              width="300"
+              height="400"
+              loading="lazy"
+              decoding="async"
+              referrerpolicy="no-referrer"
+            >
+            
+            <span class="badge-ep">全 12 集</span>
+            <span class="badge-score">★ 8.1</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">进击的巨人 第二季</h3>
+            <div class="card-meta">2017 · 热血 / 战斗</div>
+          </div>
+        </a>
+      </article>
       
       <article class="anime-card">
         <a href="/anime/2325" title="物语系列 外传季&amp;怪物季 业物语 火怜逢我">
@@ -2693,54 +2760,6 @@
           <div class="card-body">
             <h3 class="card-title">你好 世界</h3>
             <div class="card-meta">2019 · 恋爱 / 科幻</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/28" title="侦探已经死了。 第二季">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/65/61/393010_EIOi9.jpg"
-              alt="侦探已经死了。 第二季海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 13 集</span>
-            <span class="badge-score">★ 5.1</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">侦探已经死了。 第二季</h3>
-            <div class="card-meta">2026 · 轻小说改 / 悬疑</div>
-          </div>
-        </a>
-      </article>
-      
-      <article class="anime-card">
-        <a href="/anime/20" title="战斗之魂[Re] 绝界之空">
-          <div class="poster-box">
-            <img
-              class="poster-img"
-              src="https://bgmimg.anibt.net/r/400/pic/cover/l/ec/af/544378_j3ouu.jpg"
-              alt="战斗之魂[Re] 绝界之空海报"
-              width="300"
-              height="400"
-              loading="lazy"
-              decoding="async"
-              referrerpolicy="no-referrer"
-            >
-            
-            <span class="badge-ep is-ongoing">更新至第 12 集</span>
-            <span class="badge-score">★ 4.6</span>
-          </div>
-          <div class="card-body">
-            <h3 class="card-title">战斗之魂[Re] 绝界之空</h3>
-            <div class="card-meta">2026 · 原创 / 卡牌</div>
           </div>
         </a>
       </article>
