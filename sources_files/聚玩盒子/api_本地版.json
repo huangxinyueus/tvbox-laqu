@@ -120,7 +120,7 @@
       "playerType": 2,
       "api": "csp_Mogg",
       "ext": {
-        "site": "http://38.76.197.172:12521/"
+        "site": "./lib/site.txt"
       }
     },
     {
